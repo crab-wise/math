@@ -11,8 +11,9 @@ Every entry in [`preprints/`](preprints/) passed `lake build` (0 sorry, standard
 - [`history.md`](history.md) logs additions and updates.
 - Each preprint also has a tagged GitHub Release with direct downloads for `paper.pdf`, the standalone Lean 4 tarball, and the Hexagon TeX ZIP.
 
-## Verified results (1)
+## Verified results (2)
 
 | Preprint | Domain | Result | PDF | Lean 4 Code & Archive | Source |
 |---|---|---|---|---|---|
+| [A uniform bound for extending partial isometries](https://github.com/crab-wise/math/tree/main/preprints/MetricIsometryBlowup) | math.MG | positive | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/MetricIsometryBlowup/paper.pdf) | [lean/](https://github.com/crab-wise/math/tree/main/preprints/MetricIsometryBlowup/lean) ([lean_package.tar.gz](https://github.com/crab-wise/math/releases/download/proof-MetricIsometryBlowup/lean_package.tar.gz)) | [paper](https://arxiv.org/abs/2009.08266) |
 | [An ensnaring wedge of two non-ensnaring graphs](https://github.com/crab-wise/math/tree/main/preprints/WedgeWinding) | math.CO | counterexample | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/WedgeWinding/paper.pdf) | [lean/](https://github.com/crab-wise/math/tree/main/preprints/WedgeWinding/lean) ([lean_package.tar.xz](https://github.com/crab-wise/math/releases/download/proof-WedgeWinding/lean_package.tar.xz)) | [paper](https://arxiv.org/abs/2502.06013) |

@@ -1,0 +1,3 @@
+VISUAL_CHECK: PASS
+
+Figure 1 correctly depicts the three-point metric \((1,R,R)\) and its six-vertex weighted product extension, with six blue unit edges and three teal edges of weight \(R-1\). The prism is a valid instance of Lean’s `weighted` and `witness_step` constructions, with the stated embedding and coordinate permutations. The verifier genuinely checks metric axioms, shortest paths, distance ties, and all 22 partial isometries at six sampled values of \(R\), while the generator separately checks exact coefficient pairs. The caption and accompanying prose agree with the rendered figure for every \(R>1\). All four PDF pages match their supplied renders pixel-for-pixel, with legible text, intact figures, and no clipping or overlap.

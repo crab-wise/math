@@ -1,0 +1,20 @@
+{
+  "schema": "astra-paper-gate-receipt/v1",
+  "certified_at": "2026-12-19T19:11:08Z",
+  "slug": "MetricIsometryBlowup",
+  "statement_sha256": "c0ccfc9dd737035026a35f576b70da0064b01c7434f8a71912090b336e8dfcfc",
+  "final_tex_sha256": "e9fc615748904f59d36b89049e94e1ca177834a175c12c8be2577c8ab7b4e4d4",
+  "final_pdf_sha256": "b600b8ff3a1377683a07b96eb080b40b2f93bafb274fc2099f222ae7aba29565",
+  "final_figures_sha256": "de4bb200b895e358a067121094bdad9443db7635d0fca62f2f32f0b82559f802",
+  "doublecheck_status": "PASS",
+  "doublecheck_tex_sha256": "e9fc615748904f59d36b89049e94e1ca177834a175c12c8be2577c8ab7b4e4d4",
+  "doublecheck_pdf_sha256": "b600b8ff3a1377683a07b96eb080b40b2f93bafb274fc2099f222ae7aba29565",
+  "visual_check_status": "PASS",
+  "visual_programmatic_ok": true,
+  "visual_check_figures_sha256": "de4bb200b895e358a067121094bdad9443db7635d0fca62f2f32f0b82559f802",
+  "visual_check_pdf_sha256": "b600b8ff3a1377683a07b96eb080b40b2f93bafb274fc2099f222ae7aba29565",
+  "clarity_status": "PASS",
+  "clarity_rounds": 2,
+  "static_code_leaks": [],
+  "static_slop_flags": []
+}

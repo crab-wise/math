@@ -1,0 +1,63 @@
+{
+  "checked_at": "2026-12-19T18:37:33Z",
+  "lean_toolchain": "leanprover/lean4:v4.34.1",
+  "external_dependencies": [
+    {
+      "name": "AllThoseEPPA",
+      "git": "https://github.com/shulda/lean_all_those_eppa_classes.git",
+      "rev": "cd358cde844d5419fd43f30c441511927e09142f"
+    }
+  ],
+  "statement_sha256_ok": true,
+  "lake_build_ok": true,
+  "leanchecker_ok": true,
+  "build_exit_code": 0,
+  "sorry_count": 0,
+  "lemma_count": 21,
+  "forbidden_hits": [],
+  "solved": true,
+  "direction": "positive",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "axioms_clean": true,
+  "compiler_tail": "Build completed successfully (1636 jobs). lake env leanchecker Problems.MetricIsometryBlowup.Proof PASS.",
+  "error": "",
+  "actual_statement_sha256": "c0ccfc9dd737035026a35f576b70da0064b01c7434f8a71912090b336e8dfcfc",
+  "lean_modules": [
+    {
+      "path": "Lemmas/Basic.lean",
+      "bytes": 1326
+    },
+    {
+      "path": "Lemmas/Bridge.lean",
+      "bytes": 1610
+    },
+    {
+      "path": "Lemmas/Decompose.lean",
+      "bytes": 5889
+    },
+    {
+      "path": "Lemmas/Product.lean",
+      "bytes": 3583
+    },
+    {
+      "path": "Lemmas/Quotient.lean",
+      "bytes": 3797
+    },
+    {
+      "path": "Lemmas/Rounding.lean",
+      "bytes": 4141
+    },
+    {
+      "path": "Proof.lean",
+      "bytes": 942
+    },
+    {
+      "path": "Statement.lean",
+      "bytes": 1974
+    }
+  ]
+}

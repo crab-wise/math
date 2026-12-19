@@ -1,0 +1,9 @@
+[
+  {
+    "id": "fig1",
+    "pdf": "figures/fig1.pdf",
+    "png": "figures/fig1.png",
+    "title": "A six-point extension for every aspect ratio above one",
+    "caption": "A six-point extension for $R>1$. Blue edges weigh $1$ and teal edges weigh $R-1$. Drawn lengths carry no metric information. Shortest paths give $d(a,b)=1$ and $d(a,c)=d(b,c)=R$. Every partial isometry of the filled vertices extends by permuting both triangles identically and possibly swapping them."
+  }
+]

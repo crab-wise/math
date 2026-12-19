@@ -1,0 +1,23 @@
+{
+  "id": "openai-bubeck-sellke-metric-blowup",
+  "slug": "MetricIsometryBlowup",
+  "title": "Finite vs. Infinite Blow-Up for Weakly Ultrahomogeneous Metric Extensions (Bubeck-Sellke Sec. 5)",
+  "paper_title": "A uniform bound for extending partial isometries",
+  "domain": "Metric Geometry / Structural Combinatorics (math.MG, cs.DS)",
+  "subject": "math.MG",
+  "source": "S. Bubeck, N. Buchbinder, C. Coester, and M. Sellke, Metrical Service Systems with Transformations, ITCS 2021 / arXiv:2009.08266 (Open Problem 2 / Sec. 5)",
+  "source_url": "https://arxiv.org/abs/2009.08266",
+  "direction": "positive",
+  "abstract": "Every n-point metric space embeds isometrically in a finite space of size bounded solely in terms of n, in which every partial isometry of the original space extends to a global isometry. This answers the finiteness question of Bubeck, Buchbinder, Coester, and Sellke (without giving an explicit quantitative formula for the bound). We decompose the metric into a positive linear combination of integer pseudometrics from a finite list depending only on n. Each summand preserves all equalities between the original distances, so partial isometries extend coordinatewise on a weighted product.",
+  "finished_at": "2026-12-19T19:11:08Z",
+  "pdf_pages": 4,
+  "lemma_count": 21,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "statement_sha256": "c0ccfc9dd737035026a35f576b70da0064b01c7434f8a71912090b336e8dfcfc",
+  "release_tag": "proof-MetricIsometryBlowup",
+  "tar_name": "lean_package.tar.gz"
+}

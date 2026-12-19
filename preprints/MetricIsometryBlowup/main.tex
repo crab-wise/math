@@ -1,0 +1,266 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=teal!60!black,urlcolor=blue!60!black}
+\hypersetup{pdftitle={A uniform bound for extending partial isometries},pdfauthor={Jesse Silver}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\title{A uniform bound for extending partial isometries}
+\author{Jesse Silver}
+
+\begin{document}
+\begin{abstract}
+Answering a question of Bubeck, Buchbinder, Coester, and Sellke, we prove
+that every $n$-point metric space has a weakly ultrahomogeneous extension
+of size bounded in terms of $n$ alone. For each $n$ we select finitely
+many integer pseudometrics so that every $n$-point metric is a positive
+linear combination of at most $n^3$ of them, each preserving all distance
+equalities of the metric. We obtain this decomposition by induction on
+the number of strict triangle inequalities. Taking products of the
+corresponding extensions gives the uniform bound.
+\end{abstract}
+\maketitle
+
+\section{The uniform bound}
+
+A \emph{partial isometry} of a metric space $(X,d)$ is a distance-preserving
+map $p\colon A\to X$ with $A\subseteq X$. An isometric embedding
+$\iota\colon X\hookrightarrow Y$ makes $Y$ a \emph{weakly ultrahomogeneous
+extension} of $X$ if every such $p$ admits a bijective isometry $g$ of $Y$
+with $g(\iota(x))=\iota(p(x))$ for all $x\in A$.
+Equivalently, take a total map $X\to X$ and test distances and agreement
+only on $A$. Values off $A$ are arbitrary, so one may use the identity
+there, even when $X=\varnothing$.
+
+Solecki and Vershik~\cite{S,V} proved that each finite $X$ has such a
+finite extension. In the construction of Hubi\v{c}ka, Kone\v{c}n\'y, and
+Ne\v{s}et\v{r}il~\cite{HKN,Tree}, the number of steps for $|X|\ge2$ depends
+on the aspect ratio, the largest distance divided by the smallest positive
+one. Let $B(n)$ be the supremum over $n$-point spaces of the minimum
+extension size. Bubeck et al.~\cite[Open Problem~2 and Section~5]{BBCS}
+asked whether this \emph{blow-up} is finite for each $n$.
+
+\begin{theorem}\label{thm:main}
+There exists a function $f\colon\mathbb{N}\to\mathbb{N}$ such that for
+every $n\ge 0$, every $n$-point metric space has a weakly
+ultrahomogeneous extension on at most $f(n)$ points.
+\end{theorem}
+
+\begin{figure}[htb]
+\centering
+\includegraphics[width=0.76\linewidth]{figures/fig1.pdf}
+\caption{A six-point extension for $R>1$. Blue edges weigh $1$ and teal edges
+weigh $R-1$. Drawn lengths carry no metric information. Shortest paths give
+$d(a,b)=1$ and $d(a,c)=d(b,c)=R$. Every partial isometry of the filled
+vertices extends by permuting both triangles identically and possibly swapping them.}
+\label{fig:fig1}
+\end{figure}
+
+Label the prism in Figure~\ref{fig:fig1} by $\{0,1,2\}\times\{0,1\}$
+with $a=(0,0)$, $b=(1,0)$ and $c=(2,1)$. Each differing coordinate
+must change and need change only once, so for $R>1$
+\[
+ D((i,j),(i',j'))=\mathbf{1}_{i\ne i'}+(R-1)\mathbf{1}_{j\ne j'}.
+\]
+On the filled vertices $i=i'$ exactly at distance $0$, and $j=j'$ exactly
+at distance $0$ or $1$. Each partial isometry therefore induces two partial
+injections. Extend each to a permutation of its coordinate set. Their
+product preserves $D$ and extends the given map.
+
+\section{Decomposition and proof of the theorem}
+
+Fix $X=\operatorname{Fin}(n)=\{i\in\mathbb N:i<n\}$. We allow pseudometrics, in which distinct
+points may have distance zero. For $t=(x,y,z)\in X^3$ write
+\[
+ s_d(t)=d(x,y)+d(y,z)-d(x,z),\qquad
+ P(d)=\{t\in X^3:s_d(t)>0\}.
+\]
+We include repeated points, so $s_d(x,y,x)=2d(x,y)$. In particular,
+nonnegative slacks imply nonnegative entries for any symmetric matrix
+with zero diagonal.
+
+\begin{lemma}\label{lem:decomp}
+For every pseudometric $d$ on $X$ there is an integer pseudometric $q$
+with $P(q)=P(d)$ preserving all ties of $d$, meaning that
+$d(x,y)=d(u,v)$ implies $q(x,y)=q(u,v)$.
+If $P(d)\ne\varnothing$, any such $q$ gives $d=cq+r$ with $c>0$
+and $r$ a pseudometric preserving all ties of $d$ with $P(r)\subsetneq P(d)$.
+\end{lemma}
+
+\begin{proof}
+Rounding can destroy tight triangles. We avoid this by subtracting two
+rounded multiples with identical carries. Since $P(d)$ is finite, choose
+$\lambda>0$ so large that $h=\lambda d$ satisfies $s_h(t)\ge4$ for all
+$t\in P(d)$. If $P(d)$ is empty, any $\lambda>0$ works.
+
+For each $k\in\mathbb N$ record the carry on every triple $t=(x,y,z)$,
+\[
+ C_k(t)=\lfloor kh(x,y)+kh(y,z)\rfloor
+ -\lfloor kh(x,y)\rfloor-\lfloor kh(y,z)\rfloor\in\{0,1\}.
+\]
+Only finitely many records occur, so $C_a=C_b$ for some $a<b$.
+Set $q=\lfloor bh\rfloor-\lfloor ah\rfloor$ entrywise.
+On a tight triple $h(x,y)+h(y,z)=h(x,z)$, so
+$s_q(t)=C_a(t)-C_b(t)=0$.
+Each entry of $q$ differs from that of $(b-a)h$ by less than one, hence
+\[
+ s_q(t)>(b-a)s_h(t)-3>0\qquad(t\in P(d)).
+\]
+Thus $P(q)=P(d)$. The matrix $q$ preserves ties, is symmetric with
+zero diagonal and consequently has nonnegative integer entries.
+
+For $P(d)\ne\varnothing$ put
+\[
+ c=\min_{t\in P(d)}\frac{s_d(t)}{s_q(t)}>0,\qquad r=d-cq.
+\]
+Since $s_r=s_d-cs_q$, all slacks remain nonnegative, tight triples
+stay tight and a minimizing triple becomes tight. Symmetry, the zero
+diagonal and all ties of $d$ persist in $r$.
+\end{proof}
+
+\begin{lemma}\label{lem:integer}
+Every finite metric space $(S,d)$ with integer distances at most
+$D\in\mathbb N$ has a finite weakly ultrahomogeneous extension with
+integer distances at most $D$.
+\end{lemma}
+
+\begin{proof}
+We recall Kone\v{c}n\'y's proof~\cite{KLean}, which also preserves the
+maximum size of a unit-distance clique. For $D=0$ there is at most one
+point and the identity suffices. For $D=1$ extend any partial isometry
+to a permutation by matching the unused points. All permutations preserve
+the sole possible positive distance.
+
+Let $D\ge2$. Encode each positive distance by a separate binary relation.
+These metric encodings admit finite amalgamation. Glue the two real
+metric spaces along their common subspace, using a metric disjoint union
+if it is empty. Replacing each distance $t$ by $\min(D,\lceil t\rceil)$
+preserves both original metrics and the triangle inequality by
+monotonicity and subadditivity.
+
+We need a relational extension in which every labelled configuration
+on at most $D$ vertices admits a metric realization preserving its labels.
+By the unrestricted faithful coherent EPPA theorem~\cite{Tree,KLean},
+the encoding of $S$ has a finite witness for the extension property
+for partial automorphisms (EPPA). Apply the restricted tree-like EPPA
+theorem to it with $\max(D,2)=D$.
+
+In the resulting finite faithful witness, each induced substructure on
+at most $D$ vertices maps homomorphically into a tree amalgam of copies
+of the encoding of $S$. The map embeds each irreducible substructure,
+one in which every pair of distinct vertices occurs in a relation.
+Since the encoding of $S$ is irreducible, finite amalgamation completes
+each tree to a $D$-bounded integer metric~\cite{Tree,KLean}. Composing
+the maps thus preserves all labels and embeds each irreducible substructure.
+
+On one or two vertices this ensures that labels are loop-free, symmetric
+and unique when present. Give unlabelled distinct pairs cost $D$ and take
+shortest-path distances. A path shorter than a label $\ell\le D$ would
+use only labelled edges and at most $\ell-1$ steps, hence at most $D$
+vertices. Their local map preserves the path labels and the endpoint
+label, contradicting the triangle inequality. Thus the completed metric
+contains $S$ isometrically.
+
+Partial isometries of $S$ are partial automorphisms of its encoding.
+Their extensions preserve costs and hence distances. Since $D>1$, no
+new unit edges arise, so by faithfulness an automorphism carries any
+unit clique into the copy of $S$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+A \emph{witness} for a pseudometric $d$ is a finite metric space $Y$
+and a distance-preserving map $\iota\colon X\to Y$ satisfying the same
+extension condition as above, allowing coincident images.
+
+Every integer pseudometric $q$ has a witness. Map $x$ to its row
+$\pi(x)=q(x,\cdot)$. Two rows coincide exactly when $q(x,y)=0$,
+by the triangle inequality and zero diagonal. Choosing representatives
+therefore gives a metric on the rows with distance $q(x,y)$ between
+$\pi(x)$ and $\pi(y)$. Choose a natural upper bound $D$ for its
+distances and apply Lemma~\ref{lem:integer}, regarding the resulting
+distances as real.
+
+Let $p\colon A\to X$ be a partial isometry of $q$. Since $p$ preserves
+zero distances, $\pi(x)\mapsto\pi(p(x))$ is well defined on $\pi(A)$.
+It preserves all row distances and hence is bijective onto its image.
+Its extension gives the required isometry for the row map followed by
+the embedding.
+
+The ties and $P(d)$ form a pattern on $X^4$ and $X^3$, respectively.
+For each of the finitely many realized patterns choose a realization,
+an integer representative $q$ from Lemma~\ref{lem:decomp} and a witness
+for $q$. Let $K$ be the supremum of these witness sizes. For any $d$
+the representative of its pattern preserves its ties and has $P(q)=P(d)$.
+
+We bound witness size for $|P(d)|\le j$ by $k_j$, where
+\[
+ k_0=1,\qquad k_{j+1}=\max(1,Kk_j).
+\]
+If $P(d)$ is empty, $s_d(x,y,x)=2d(x,y)$ forces $d=0$ and the constant
+map to a singleton suffices at every stage. Otherwise, for
+$|P(d)|\le j+1$, Lemma~\ref{lem:decomp} gives $d=cq+r$ with
+$|P(r)|\le j$. Take the selected witness $(U,M,i)$ for $q$ and an
+inductive witness $(V,N,l)$ for $r$. On $U\times V$ use
+\[
+ D'((u,v),(u',v'))=cM(u,u')+N(v,v'),\qquad
+ \iota(x)=(i(x),l(x)).
+\]
+Since $c>0$, this is a metric and $\iota$ realizes $d$. Every partial
+isometry of $d$ preserves both $q$ and $r$ by preservation of ties.
+The product of its extending isometries thus gives a witness of size
+at most $Kk_j\le k_{j+1}$.
+
+With $K_n=\max(1,K)$ the recurrence gives $k_j=K_n^j$.
+Since $|P(d)|\le n^3$, we may take $f(n)=K_n^{n^3}$, with $f(0)=1$.
+
+For a metric $d$ the witness map into $(Y,\rho)$ is injective.
+Put $m=|Y|\le f(n)$ and choose a bijection
+$e\colon Y\to\operatorname{Fin}(m)$. Use the metric
+$\widehat d(u,v)=\rho(e^{-1}u,e^{-1}v)$ and embedding $e\circ\iota$.
+Each extending isometry $g$ becomes $e\circ g\circ e^{-1}$, which
+preserves $\widehat d$ and agrees with the prescribed map on the
+embedded domain.
+\end{proof}
+
+Iterating the reduction expresses $d$ as a sum of at most $n^3$ positive
+multiples of the selected integer pseudometrics. Each summand preserves
+the original ties because each remainder does. This proves finiteness
+without determining the growth rate of $B(n)$.
+
+The reduction and theorem were verified in Lean~4 using Mat\v{e}j
+Kone\v{c}n\'y's formalization~\cite{KLean} of the integer case.
+
+\begin{thebibliography}{6}
+\bibitem{BBCS}
+S. Bubeck, N. Buchbinder, C. Coester, and M. Sellke,
+\href{https://doi.org/10.4230/LIPIcs.ITCS.2021.21}{\emph{Metrical service systems with transformations}},
+ITCS 2021, LIPIcs \textbf{185} (2021), 21:1--21:20.
+\href{https://arxiv.org/abs/2009.08266}{arXiv:2009.08266}.
+\bibitem{HKN}
+J. Hubi\v{c}ka, M. Kone\v{c}n\'y, and J. Ne\v{s}et\v{r}il,
+\href{https://arxiv.org/abs/1807.10976}{\emph{A combinatorial proof of the extension property for partial isometries}},
+Comment. Math. Univ. Carolin. \textbf{60} (2019), 39--47.
+\bibitem{Tree}
+J. Hubi\v{c}ka, M. Kone\v{c}n\'y, and J. Ne\v{s}et\v{r}il,
+\href{https://arxiv.org/abs/1902.03855}{\emph{All those EPPA classes (strengthenings of the Herwig--Lascar theorem)}},
+\href{https://arxiv.org/abs/1902.03855}{arXiv:1902.03855}.
+\bibitem{KLean}
+M. Kone\v{c}n\'y,
+\href{https://github.com/shulda/lean_all_those_eppa_classes}{\emph{All those EPPA classes: Lean~4 formalization}},\\
+GitHub repository, \href{https://github.com/shulda/lean_all_those_eppa_classes}{\texttt{github.com/shulda/lean\_all\_those\_eppa\_classes}}.
+\bibitem{S}
+S. Solecki, \href{https://doi.org/10.1007/BF02762385}{\emph{Extending partial isometries}},
+Israel J. Math. \textbf{150} (2005), 315--331.
+\bibitem{V}
+A. M. Vershik,
+\href{https://doi.org/10.1016/j.topol.2008.03.007}{\emph{Globalization of the partial isometries of metric spaces and local approximation of the group of isometries of Urysohn space}},
+Topology Appl. \textbf{155} (2008), 1618--1626.
+\end{thebibliography}
+\end{document}
