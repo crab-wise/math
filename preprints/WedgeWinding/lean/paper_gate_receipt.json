@@ -1,0 +1,20 @@
+{
+  "schema": "astra-paper-gate-receipt/v1",
+  "certified_at": "2026-12-19T21:33:12Z",
+  "slug": "WedgeWinding",
+  "statement_sha256": "91187d506955cde168b4f650e64ef85379289c9f63392a2a036489935cb53842",
+  "final_tex_sha256": "0d8f5641421f6fcc0508724bc846500346627896aea895458fa844226d9e4040",
+  "final_pdf_sha256": "f2f08efbad2c961dc3aead95d35060801ba6b9929dd60a541f37ea202752c7c7",
+  "final_figures_sha256": "712a8b6ba3032b44e41d83a17f7e04bfbad8ff9e284c838fada2f1d21d72a0be",
+  "doublecheck_status": "PASS",
+  "doublecheck_tex_sha256": "0d8f5641421f6fcc0508724bc846500346627896aea895458fa844226d9e4040",
+  "doublecheck_pdf_sha256": "f2f08efbad2c961dc3aead95d35060801ba6b9929dd60a541f37ea202752c7c7",
+  "visual_check_status": "PASS",
+  "visual_programmatic_ok": true,
+  "visual_check_figures_sha256": "712a8b6ba3032b44e41d83a17f7e04bfbad8ff9e284c838fada2f1d21d72a0be",
+  "visual_check_pdf_sha256": "f2f08efbad2c961dc3aead95d35060801ba6b9929dd60a541f37ea202752c7c7",
+  "clarity_status": "PASS",
+  "clarity_rounds": 2,
+  "static_code_leaks": [],
+  "static_slop_flags": []
+}

@@ -1,0 +1,3 @@
+VISUAL_CHECK: PASS
+
+The plotted curve matches all 7,305 cumulative displacement values from `Nine.orbit`, ending at 72 after 7,304 swaps, consistent with 975 positive and 903 negative moves. The wedge accurately depicts all 17 vertices and 44 edges of `Nine.doubleGraph`, with both copies sharing vertex 0 and using the caption’s local labels. The verifier independently checks the Lean adjacency mask, full-state return, wedge embeddings, and all 725,760 directed certificate moves, and passed an in-memory rendering comparison. All three PDF pages match fresh renders pixel for pixel, with legible labels, accurate captions, and no overlapping text, clipping, or broken floats.

@@ -21,19 +21,20 @@
 We disprove Conjecture 5.3 of Defant and Liu on combinatorial refraction
 billiards. A nine-vertex graph admits a return with nonzero winding.
 Gluing two copies at vertex zero forces all signed crossings of that
-vertex to cancel on every return.
+vertex to cancel on every return. Tracking how the two copies interleave
+around the circle shows that neither projection can complete a circuit
+with nonzero net crossings.
 \end{abstract}
 \maketitle
 
 \section{The counterexample}
 
-For a finite simple graph on $n$ vertices, a state $s=(\sigma,i,d)$ consists
-of a bijection $\sigma$ from clockwise slots $\Z/n\Z$ to the vertices, a slot
-$i$ and a direction $d=\pm1$. Swap $x=\sigma(i)$ and $y=\sigma(i+1)$, reverse
-$d$ exactly when $xy$ is an edge, then advance $i$ by the new $d$ modulo $n$.
-Write $s_t$ for the state after $t$ steps from $s_0$. The displacement $D_u$
-over $k$ steps sums the indicator differences $[x=u]-[y=u]$ in the pre-swap
-states $s_t$ for $0\le t<k$.
+For a finite simple graph on $n$ vertices, a state $(\sigma,i,d)$ gives
+a bijection $\sigma$ from clockwise slots $\Z/n\Z$ to vertices, a slot $i$
+and a direction $d=\pm1$. Swap $x=\sigma(i)$ and $y=\sigma(i+1)$, reverse
+$d$ exactly when $xy$ is an edge, then add the new $d$ to $i$ modulo $n$.
+Write $s_t$ for the state after $t$ steps. Sum $[x=u]-[y=u]$ in states
+$s_t$, $0\le t<k$, to get the displacement $D_u$.
 
 A \emph{return} has $k>0$ and $s_k=s_0$. A graph is \emph{non-ensnaring}
 if $n=2$ or if $n\ge3$ and some $s_0,k,u$ give a return with $D_u\ne0$.
@@ -70,7 +71,6 @@ after $7304$ swaps. Right, the wedge $K$ with labels local to each copy.}
 \label{fig:fig1}
 \end{figure}
 
-\clearpage
 \section{Cycles in one copy}
 
 The \emph{active} vertex occupies slot $i$ for $d=1$ and $i+1$ for $d=-1$.
@@ -88,7 +88,8 @@ disjoint undirected cycles, and continuing with $d'$ follows the cycle
 without backtracking. For $1\le u\le8$ the signed
 crossing of $u$ past $0$ is
 $c_u=d([x=u,y=0]-[x=0,y=u])$, since $d=-1$ reverses the slot order.
-Put $c=(c_1,\ldots,c_8)$.
+Put $c=(c_1,\ldots,c_8)$. We seek a height on each cycle such that every
+closed walk with nonzero total crossing must visit both extremes.
 
 \begin{lemma}\label{lem:cycles}
 There is a function $q$ on the words of $G$ with integer values in $[0,32]$,
@@ -102,10 +103,29 @@ $P_\pm(p')-P_\pm(p)=c$ whenever both words lie in that set.
 \end{lemma}
 
 \begin{proof}
-Both $c$ and the right side of \eqref{eq:q} change sign on reversal.
-Traversing the undirected graph on all $9!=362\,880$ words of $G$ decomposes it into $15\,832$ disjoint cycles. On every cycle, the right side of \eqref{eq:q} sums to zero. Starting from an arbitrary word on each cycle, accumulate partial sums $h$ along the cycle and translate them by $t-\max h$ to obtain $q$, where $t=32$ on cycles visiting a word with $p_0=0$ and $t=31$ otherwise; an exhaustive check confirms that every word satisfies $0\le q(p)\le 32$, with $q(p)\ge 1$ whenever $p_0=0$.
+Of the $15\,832$ cycles, only eight have nonzero total crossing vector.
+To obtain these counts, start at the lexicographically least unvisited
+word with $d=1$, sum $c$ around its cycle and repeat until all $9!$
+words have been visited.
 
-Of the $15\,832$ cycles, exactly eight have nonzero total crossing vector $c$. Each of those eight cycles visits both a word with $q(p)=0$ and $p_0\neq 0$ and a word with $q(p)=32$ and $p_0\neq 0$, so restricting to either $S_+$ or $S_-$ removes at least one word from each nonzero cycle and splits it into paths. On each resulting path, and on every cycle left intact, summing $c$ from a chosen starting word defines a potential $P_\pm\in\Z^8$, consistent on every intact cycle because its total $c$ vanishes. The accompanying script traverses each cycle in one orientation and checks the stated counts and bounds. Reversal gives the opposite orientation.
+On the same traversal, start at $h=0$ and add the right side of
+\eqref{eq:q} at each step. On every cycle $h$ returns to zero, and
+reversing a move negates the increment.
+Set $q=h-\max h+t$ on that cycle, with $t=32$ if some word begins
+with $0$ and $t=31$ otherwise. The enumeration gives
+$[p_0=0]\le q(p)\le32$ throughout.
+
+On each of the eight exceptional cycles, $q$ attains both $0$ and $32$
+at words with nonzero head. Thus restricting to either $S_+$ or $S_-$
+breaks all eight into paths. Since reversing a move negates $c$ and
+every surviving cycle has sum zero, summing $c$ from a fixed word in
+each component gives a well-defined potential $P_\pm$.
+
+Independently, Lean~4 checks all $2\cdot9!=725\,760$ directed moves
+by taking every ordered pair of distinct swap occupants, both directions
+and all $7!$ orders of the remaining letters. Writing $z(p)=32-q(p)$,
+it verifies $0\le z(p)\le32-[p_0=0]$ and \eqref{eq:q} on every move, and
+$P_\pm(p')-P_\pm(p)=c$ coordinatewise whenever $p,p'\in S_\pm$.
 \end{proof}
 
 \section{The wedge}
@@ -133,12 +153,16 @@ Set $a=q(p_A)$ and $b=q(p_B)$. At least one word begins with $0$, so
 $a+b\ge 1$. Read the colors clockwise starting just after $0$, skipping
 the active vertex if nonzero and appending its color at the end.
 The resulting word $W$ contains eight letters of each color.
-Let $N_A(k)$ count the $A$'s in the first $k$ letters of $W^4$.
-We claim that
+
+Since $0\le a+b-1\le63$, four copies of $W$ suffice.
+The prefix of $W^4$ of length $a+b-1$ meets exactly one of two targets,
+at least $a$ letters of color $A$ or at least $b$ of color $B$.
+The invariant records which target is met.
+Let $N_A(k)$ count the $A$'s in the first $k$ letters of $W^4$ and put
 \begin{equation}\label{eq:invariant}
- I=N_A(a+b-1)-a
+ I=N_A(a+b-1)-a.
 \end{equation}
-is invariant. The prefix length lies between $0$ and $63$.
+We show that the truth value of $I\ge0$ is invariant.
 
 If neither endpoint has active vertex $0$, \eqref{eq:q} leaves $a,b$
 unchanged. On a nonedge the moving active vertex is omitted from the
@@ -151,15 +175,19 @@ vertex now immediately precedes $0$, and if it becomes active we append
 its color anyway. By \eqref{eq:q}, only the value for copy $X$ decreases
 by one, and both values were positive. The new prefix is the old prefix
 with its first letter removed. Thus $N_A$ and $a$ decrease by the same
-amount. If $0$ is active and $d=-1$ on an edge, the last letter becomes
+amount.
+
+If $0$ is active and $d=-1$ on an edge, the last letter becomes
 the appended color, so $W,a,b$ are unchanged. All remaining cases are
-reversals of these moves, and \eqref{eq:invariant} ignores direction.
+reversals of these moves. Reversing direction while keeping the active
+vertex fixed preserves both projected words and $W$, and hence preserves $I$.
 
 At $a=0$ we have $I\ge 0$. At $a=32$ with $(p_A)_0\neq 0$, the active
 vertex has color $A$, so $W^4$ ends in $A$. Its first $63$ letters contain
-only $31$ copies of $A$, giving $I<0$. If $I\ge0$, the entire $A$-projection
-lies in $S_+$, since $a=32$ with nonzero head would force $I<0$.
-If $I<0$, it lies in $S_-$, since $a=0$ would force $I\ge0$.
+only $31$ copies of $A$, giving $I<0$.
+
+If $I\ge0$, the entire $A$-projection therefore lies in $S_+$.
+If $I<0$, it lies in $S_-$.
 The corresponding potential in Lemma~\ref{lem:cycles} telescopes along
 this closed walk, so its crossing sum is zero.
 By symmetry the same holds for $B$.
@@ -168,11 +196,8 @@ Finally, for $u\neq 0$ let $r$ be the least positive residue of the slot
 of $u$ minus the slot of $0$ modulo $17$. The difference of their step
 displacements equals $\Delta r+17C_u$, since $r$ wraps only when they
 swap with one another. Summing over a return gives $D_u-D_0=0$.
-Each swap preserves $\sum_u D_u=0$, so all displacements vanish.
+Each swap preserves the zero sum of all displacements, so all displacements vanish.
 \end{proof}
-
-\section*{Formal verification}
-Lean~4 verifies the local transition identities on all $2\cdot 9!=725\,760$ directed moves and proves Theorem~\ref{thm:wedge} using only standard foundations. The formal proof and standalone cycle-checking script accompany this paper in the verification bundle.
 
 \begin{thebibliography}{DL}
 \bibitem[DL]{DL}

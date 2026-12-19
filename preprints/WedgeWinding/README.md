@@ -8,6 +8,7 @@ Slopped this one out in Lean 4 with Astra 6.3. Below are the Lean files, the sho
 - Outcome: counterexample
 - Lean 4 check: compiles cleanly with 0 `sorry`, 102 lemmas, standard axioms only (`propext`, `Classical.choice`, `Quot.sound`), and passes `lake env leanchecker`
 - Writeup check: PDF (3 pages) checked against the Lean statement and proof
+- Figure check: computed figures checked against the Lean definitions and inspected visually
 - Statement SHA-256: `91187d506955cde168b4f650e64ef85379289c9f63392a2a036489935cb53842`
 
 ## Files

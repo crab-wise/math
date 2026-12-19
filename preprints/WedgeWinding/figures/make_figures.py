@@ -19,21 +19,24 @@ def factor():
     graph.add_edges_from((i, j) for i in range(9) for j in range(i)
                          if (bits >> (9 * i + j)) & 1)
     assert sum(1 << (9 * i + j) for i in graph for j in graph[i]) == bits
+    graph.graph["mask"] = str(bits)  # Preserve all 81 bits in JSON readers.
     return graph
 
 
-def trace(graph):
+def trace(graph, witness=None):
     """Track vertex 1 using the pre-swap increment and the updated direction."""
     start = [0, 1, 2, 3, 4, 7, 5, 6, 8]
     slots = start.copy()
     index, direction = 0, 1
+    vertex = 1
+    initial = dict(occupant=start, i=index, forward=direction == 1)
     positive = negative = 0
     counts = [0]
     for _ in range(7304):
         other = (index + 1) % len(slots)
         a, b = slots[index], slots[other]
-        positive += a == 1
-        negative += b == 1
+        positive += a == vertex
+        negative += b == vertex
         counts.append(positive - negative)
         if graph.has_edge(a, b):
             direction = -direction
@@ -41,6 +44,10 @@ def trace(graph):
         index = (index + direction) % len(slots)
     assert (slots, index, direction) == (start, 0, 1)
     assert (positive, negative) == (975, 903)
+    if witness is not None:
+        witness.update(vertex=vertex, initial=initial, positive=positive, negative=negative,
+                       final=dict(occupant=slots, i=index, forward=direction == 1),
+                       steps=len(counts) - 1, counts=counts)
     return counts
 
 
@@ -64,10 +71,12 @@ def draw_wedge(ax, graph):
     layout = [(0, 0), (1.16, .52), (2.56, -.52), (.50, 1.48), (2.56, .52),
               (1.16, -.52), (1.86, 0), (1.70, -1.48), (1.70, 1.48)]
     wedge = nx.Graph()
+    positions = {}
     for side, color in [(-1, BLUE), (1, TEAL)]:
         copy = nx.relabel_nodes(graph, lambda v: side * v)
         wedge.update(copy)
         pos = {side * v: (side * x, y) for v, (x, y) in enumerate(layout)}
+        positions.update(pos)
         nx.draw_networkx_edges(copy, pos, ax=ax, edge_color=color, width=0.9)
         nodes = [v for v in copy if v]
         nx.draw_networkx_nodes(copy, pos, ax=ax, nodelist=nodes, node_size=225,
@@ -80,11 +89,14 @@ def draw_wedge(ax, graph):
     ax.set(xlim=(-2.84, 2.84), ylim=(-1.76, 1.76), aspect="equal")
     ax.set_title(r"Two copies of $G$ glued at vertex $0$", pad=11)
     ax.set_axis_off()
+    return dict(positions=positions, edges=list(wedge.edges), xlim=ax.get_xlim(),
+                ylim=ax.get_ylim())
 
 
-def main():
+def main(out=OUT):
     graph = factor()
-    counts = trace(graph)
+    orbit = {}
+    counts = trace(graph, orbit)
     plt.rcParams.update({
         "font.family": "DejaVu Serif", "mathtext.fontset": "dejavuserif",
         "font.size": 9.5, "axes.titlesize": 10.5, "text.color": SLATE,
@@ -94,10 +106,19 @@ def main():
     fig, (left, right) = plt.subplots(1, 2, figsize=(7, 2.9), width_ratios=[1, 1.18])
     fig.subplots_adjust(left=.06, right=.99, bottom=.19, top=.88, wspace=.18)
     draw_trace(left, counts)
-    draw_wedge(right, graph)
+    wedge = draw_wedge(right, graph)
     for extension in ("pdf", "png"):
-        fig.savefig(OUT / f"fig1.{extension}", dpi=240, bbox_inches="tight", pad_inches=.08)
+        fig.savefig(out / f"fig1.{extension}", dpi=240, bbox_inches="tight", pad_inches=.08)
     plt.close(fig)
+
+    # counts[k] is the plotted ordinate at swap k. Signed node IDs distinguish
+    # the two copies in the drawing, with a single shared ID at zero.
+    orbit.update(xlim=left.get_xlim(), ylim=left.get_ylim(), xticks=left.get_xticks().tolist(),
+                 yticks=left.get_yticks().tolist(), endpoint=left.lines[-1].get_xydata()[0].tolist())
+    data = {"fig1": dict(factor=dict(mask=graph.graph["mask"], vertices=list(graph),
+                                    edges=list(graph.edges)), trace=orbit, wedge=wedge)}
+    (out / "figures_data.json").write_text(json.dumps(data, allow_nan=False) + "\n",
+                                            encoding="utf-8")
 
     manifest = [{
         "id": "fig1",
@@ -111,8 +132,9 @@ def main():
             "zero signed displacement on every closed orbit."
         ),
     }]
-    (OUT / "figures_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n",
+    (out / "figures_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n",
                                                encoding="utf-8")
+    return fig
 
 
 if __name__ == "__main__":

@@ -9,7 +9,7 @@
   "source_url": "https://arxiv.org/abs/2502.06013",
   "direction": "counterexample",
   "abstract": "We disprove Conjecture 5.3 of Defant and Liu on combinatorial refraction billiards. A vertex of a nine-vertex graph makes eight net turns during a return, yet gluing two copies at a single vertex forces all winding numbers to vanish. The order in which the two copies interleave prevents either projection from completing a cycle with nonzero winding.",
-  "finished_at": "2026-12-18T14:06:29Z",
+  "finished_at": "2026-12-19T21:33:12Z",
   "pdf_pages": 3,
   "lemma_count": 102,
   "axioms": [
