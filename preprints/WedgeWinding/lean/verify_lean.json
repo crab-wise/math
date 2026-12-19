@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-12-18T05:20:33Z",
+  "statement_sha256_ok": true,
+  "lake_build_ok": true,
+  "build_exit_code": 0,
+  "elapsed_sec": 3.97,
+  "sorry_count": 0,
+  "lemma_count": 102,
+  "forbidden_hits": [],
+  "solved": true,
+  "direction": "counterexample",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "axioms_clean": true,
+  "compiler_tail": "Build completed successfully (2434 jobs).",
+  "error": "",
+  "actual_statement_sha256": "91187d506955cde168b4f650e64ef85379289c9f63392a2a036489935cb53842"
+}

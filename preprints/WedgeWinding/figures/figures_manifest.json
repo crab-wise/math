@@ -1,0 +1,9 @@
+[
+  {
+    "id": "fig1",
+    "pdf": "figures/fig1.pdf",
+    "png": "figures/fig1.png",
+    "title": "Winding before and after gluing at vertex zero",
+    "caption": "On the nine-vertex graph $G$, the state returns after $7304$ swaps and vertex $1$ has signed displacement $975-903=72$, or eight turns. In the wedge of two copies of $G$ at vertex $0$, every vertex has zero signed displacement on every closed orbit."
+  }
+]

@@ -1,0 +1,182 @@
+\documentclass[11pt]{amsart}
+\usepackage[hmargin=1in,vmargin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!60!black,citecolor=teal!60!black,urlcolor=blue!60!black}
+\hypersetup{pdftitle={An ensnaring wedge of two non-ensnaring graphs},pdfauthor={Jesse Silver}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\Z}{\mathbb{Z}}
+\raggedbottom
+
+\title{An ensnaring wedge of two non-ensnaring graphs}
+\author{Jesse Silver}
+
+\begin{document}
+\begin{abstract}
+We disprove Conjecture 5.3 of Defant and Liu on combinatorial refraction
+billiards. A nine-vertex graph admits a return with nonzero winding.
+Gluing two copies at vertex zero forces all signed crossings of that
+vertex to cancel on every return.
+\end{abstract}
+\maketitle
+
+\section{The counterexample}
+
+For a finite simple graph on $n$ vertices, a state $s=(\sigma,i,d)$ consists
+of a bijection $\sigma$ from clockwise slots $\Z/n\Z$ to the vertices, a slot
+$i$ and a direction $d=\pm1$. Swap $x=\sigma(i)$ and $y=\sigma(i+1)$, reverse
+$d$ exactly when $xy$ is an edge, then advance $i$ by the new $d$ modulo $n$.
+Write $s_t$ for the state after $t$ steps from $s_0$. The displacement $D_u$
+over $k$ steps sums the indicator differences $[x=u]-[y=u]$ in the pre-swap
+states $s_t$ for $0\le t<k$.
+
+A \emph{return} has $k>0$ and $s_k=s_0$. A graph is \emph{non-ensnaring}
+if $n=2$ or if $n\ge3$ and some $s_0,k,u$ give a return with $D_u\ne0$.
+All other graphs are \emph{ensnaring}, including those with $n=0,1$.
+For $n\ge3$, $D_u/n$ counts net turns and each return repeats a least period.
+This agrees with \cite[Remarks~1.4--1.5 and Proposition~2.4]{DL} for $n\ge1$.
+
+For finite simple graphs $G,H,K$ and vertices $a$ of $G$ and $b$ of $H$,
+$K$ is a \emph{wedge} at $a,b$ if there are injections $f,g$ from the
+respective vertex sets into $V(K)$ whose images cover $V(K)$, with
+$f(x)=g(y)$ exactly when $(x,y)=(a,b)$ and $E(K)=f(E(G))\cup g(E(H))$.
+Defant and Liu conjectured that for every such choice, if $G$ and $H$
+are non-ensnaring then so is $K$ \cite[Conjecture~5.3]{DL}.
+
+\begin{theorem}\label{thm:wedge}
+Conjecture~5.3 is false. Let $G$ have vertices $0,\ldots,8$ and nonedge set
+\[
+  \{01,02,04,05,\;12,13,\;23,\;34,35,36,37,\;45,67,78\},
+\]
+where $xy$ denotes $\{x,y\}$. Form the wedge $K$ of two copies at $0$
+on $\{0,\ldots,16\}$ via $f(x)=x$, $g(0)=0$ and $g(x)=x+8$ for $1\le x\le8$.
+Then $G$ is non-ensnaring and $K$ is ensnaring.
+\end{theorem}
+
+For $G$, start at $s_0=((0,1,2,3,4,7,5,6,8),0,+1)$ in slot order.
+Sum $[x=1]$ and $[y=1]$ separately as $P,M$. Iterating the step gives
+$(s_{7304},P,M)=(s_0,975,903)$, so $D_1=72$ (Figure~\ref{fig:fig1}).
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.88\linewidth]{figures/fig1.pdf}
+\caption{Left, $D_1$ on $G$ after each swap, ending at $72$ (eight net turns)
+after $7304$ swaps. Right, the wedge $K$ with labels local to each copy.}
+\label{fig:fig1}
+\end{figure}
+
+\clearpage
+\section{Cycles in one copy}
+
+The \emph{active} vertex occupies slot $i$ for $d=1$ and $i+1$ for $d=-1$.
+Read clockwise from it to form a word $p$ indexed from $0$. In this section write
+$x=p_0$, $y=p_d$, with $p_{-1}$ the last letter. On an edge, $y$ becomes
+active in the old slot of $x$, so exchange $p_0,p_d$ and set $d'=-d$.
+On a nonedge, $x$ stays active and moves past $y$, so rotate the tail
+one place left for $d=1$ or right for $d=-1$ and set $d'=d$.
+
+From $p'$, direction $-d'$ undoes the exchange or rotation and leads to $(p,-d)$.
+On the $9!$ words of $G$ neither move fixes $p$ and the two neighbors are
+distinct. Edge moves give different heads from each other and from $x$,
+and the two rotations of eight distinct letters differ. Thus the words form
+disjoint undirected cycles, and continuing with $d'$ follows the cycle
+without backtracking. For $1\le u\le8$ the signed
+crossing of $u$ past $0$ is
+$c_u=d([x=u,y=0]-[x=0,y=u])$, since $d=-1$ reverses the slot order.
+Put $c=(c_1,\ldots,c_8)$.
+
+\begin{lemma}\label{lem:cycles}
+There is a function $q$ on the words of $G$ with integer values in $[0,32]$,
+positive when $p_0=0$, such that
+\begin{equation}\label{eq:q}
+ q(p')-q(p)=[p'_0=0,\,d'=-1]-[p_0=0,\,d=1].
+\end{equation}
+On each of $S_+=\{p:q(p)<32\text{ or }p_0=0\}$ and
+$S_-=\{p:q(p)>0\}$ there is a potential $P_\pm$ taking values in $\Z^8$ with
+$P_\pm(p')-P_\pm(p)=c$ whenever both words lie in that set.
+\end{lemma}
+
+\begin{proof}
+Both $c$ and the right side of \eqref{eq:q} change sign on reversal.
+Traversing the undirected graph on all $9!=362\,880$ words of $G$ decomposes it into $15\,832$ disjoint cycles. On every cycle, the right side of \eqref{eq:q} sums to zero. Starting from an arbitrary word on each cycle, accumulate partial sums $h$ along the cycle and translate them by $t-\max h$ to obtain $q$, where $t=32$ on cycles visiting a word with $p_0=0$ and $t=31$ otherwise; an exhaustive check confirms that every word satisfies $0\le q(p)\le 32$, with $q(p)\ge 1$ whenever $p_0=0$.
+
+Of the $15\,832$ cycles, exactly eight have nonzero total crossing vector $c$. Each of those eight cycles visits both a word with $q(p)=0$ and $p_0\neq 0$ and a word with $q(p)=32$ and $p_0\neq 0$, so restricting to either $S_+$ or $S_-$ removes at least one word from each nonzero cycle and splits it into paths. On each resulting path, and on every cycle left intact, summing $c$ from a chosen starting word defines a potential $P_\pm\in\Z^8$, consistent on every intact cycle because its total $c$ vanishes. The accompanying script traverses each cycle in one orientation and checks the stated counts and bounds. Reversal gives the opposite orientation.
+\end{proof}
+
+\section{The wedge}
+
+\begin{proof}[Proof of Theorem~\ref{thm:wedge}, second assertion]
+Color the eight private vertices of each copy by its name, $A$ or $B$.
+Project a state to a word $p_A$ by deleting the $B$ vertices and reading
+clockwise from the active vertex if retained, otherwise from $0$.
+Define $p_B$ symmetrically, using the original labels in each copy.
+
+A swap within one copy induces its word move with the global direction.
+The other word stays fixed, since its cyclic order is unchanged and it
+starts at $0$ at both ends. A swap between private vertices of different
+colors is a nonedge, so the active vertex stays the same and both words
+are fixed. Thus a return projects to a closed walk in one cycle for each
+copy, allowing stationary steps. For $1\le u\le16$ define
+\[
+ C_u=[\sigma(i)=u,\sigma(i+1)=0]-[\sigma(i)=0,\sigma(i+1)=u].
+\]
+This is $c_u$ in the $A$-projection for $u\le8$ and $c_{u-8}$ in the
+$B$-projection for $u>8$, with zero contribution on stationary steps
+in the corresponding projection.
+
+Set $a=q(p_A)$ and $b=q(p_B)$. At least one word begins with $0$, so
+$a+b\ge 1$. Read the colors clockwise starting just after $0$, skipping
+the active vertex if nonzero and appending its color at the end.
+The resulting word $W$ contains eight letters of each color.
+Let $N_A(k)$ count the $A$'s in the first $k$ letters of $W^4$.
+We claim that
+\begin{equation}\label{eq:invariant}
+ I=N_A(a+b-1)-a
+\end{equation}
+is invariant. The prefix length lies between $0$ and $63$.
+
+If neither endpoint has active vertex $0$, \eqref{eq:q} leaves $a,b$
+unchanged. On a nonedge the moving active vertex is omitted from the
+reading, even when it passes $0$. On an edge the new active vertex has
+the same color in the same slot. Hence $W$ is unchanged in either case.
+
+Suppose $0$ is active and $d=1$. Write $W=XT$, where $X$ is the color
+of the vertex about to swap with $0$. The new word is $TX$. Indeed, that
+vertex now immediately precedes $0$, and if it becomes active we append
+its color anyway. By \eqref{eq:q}, only the value for copy $X$ decreases
+by one, and both values were positive. The new prefix is the old prefix
+with its first letter removed. Thus $N_A$ and $a$ decrease by the same
+amount. If $0$ is active and $d=-1$ on an edge, the last letter becomes
+the appended color, so $W,a,b$ are unchanged. All remaining cases are
+reversals of these moves, and \eqref{eq:invariant} ignores direction.
+
+At $a=0$ we have $I\ge 0$. At $a=32$ with $(p_A)_0\neq 0$, the active
+vertex has color $A$, so $W^4$ ends in $A$. Its first $63$ letters contain
+only $31$ copies of $A$, giving $I<0$. If $I\ge0$, the entire $A$-projection
+lies in $S_+$, since $a=32$ with nonzero head would force $I<0$.
+If $I<0$, it lies in $S_-$, since $a=0$ would force $I\ge0$.
+The corresponding potential in Lemma~\ref{lem:cycles} telescopes along
+this closed walk, so its crossing sum is zero.
+By symmetry the same holds for $B$.
+
+Finally, for $u\neq 0$ let $r$ be the least positive residue of the slot
+of $u$ minus the slot of $0$ modulo $17$. The difference of their step
+displacements equals $\Delta r+17C_u$, since $r$ wraps only when they
+swap with one another. Summing over a return gives $D_u-D_0=0$.
+Each swap preserves $\sum_u D_u=0$, so all displacements vanish.
+\end{proof}
+
+\section*{Formal verification}
+Lean~4 verifies the local transition identities on all $2\cdot 9!=725\,760$ directed moves and proves Theorem~\ref{thm:wedge} using only standard foundations. The formal proof and standalone cycle-checking script accompany this paper in the verification bundle.
+
+\begin{thebibliography}{DL}
+\bibitem[DL]{DL}
+C.~Defant and D.~Liu, \emph{Homology in Combinatorial Refraction Billiards},
+\href{https://arxiv.org/abs/2502.06013v2}{arXiv:2502.06013v2} (2025).
+\end{thebibliography}
+\end{document}

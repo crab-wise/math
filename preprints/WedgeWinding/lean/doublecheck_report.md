@@ -1,0 +1,3 @@
+DOUBLECHECK: PASS
+
+The definitions, small graph conventions, conjecture quantifiers and counterexample match the Lean sources. The cycle check confirmed 15,832 cycles, eight with nonzero crossing vector, and all 362,880 computed values of q matched Lean’s certificate. The projection, prefix invariant, potential argument and final displacement identity have consistent signs and bounds. Figure 1 reproduces all 7,305 trace points and 44 wedge edges, with the full state returning after 7,304 swaps and vertex 1 gaining 72 slots. The three-page PDF is clean, with no unresolved references, code listings or audit chatter.
