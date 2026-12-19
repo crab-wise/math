@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-19T21:25:39Z",
+  "build_ok": true,
+  "solved": true,
+  "direction": "counterexample",
+  "spec_sha256_ok": true,
+  "actual_spec_sha256": "f33de217fa3bf03e18ab66816ff6b2a22566d13cfd2622043e22a090a6374739",
+  "progress_count": 1,
+  "progress_label": "certified_subcases",
+  "incomplete_count": 0,
+  "incomplete_label": "unverified_gaps",
+  "forbidden_hits": [],
+  "certificates": [
+    "spec_encoder:exact_sat_witness"
+  ],
+  "metrics": {
+    "verifier_mode": "sat_lrat",
+    "verified_bound_gap": "0",
+    "witness_check": {
+      "valid": true,
+      "reason": "61 seeds infected all 256 vertices in 18 rounds"
+    }
+  },
+  "output_tail": "{\"valid\": true, \"reason\": \"61 seeds infected all 256 vertices in 18 rounds\"}",
+  "elapsed_sec": 0.34,
+  "error": ""
+}

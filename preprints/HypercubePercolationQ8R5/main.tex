@@ -1,0 +1,220 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx,booktabs,xcolor,caption}
+\usepackage[letterpaper,textwidth=5.7in,textheight=8.25in,centering]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={A minimum 5-neighbor percolating set in the 8-cube},
+  pdfsubject={Extremal combinatorics and bootstrap percolation}}
+\captionsetup{font=small,labelfont=sc,labelsep=period}
+\newtheorem*{theorem}{Theorem}
+\newcommand{\wt}{\operatorname{wt}}
+\definecolor{seed}{HTML}{00685E}
+\newcommand{\seed}{\textcolor{seed}{\textbf{0}}}
+\title[A minimum 5-neighbor percolating set in the 8-cube]
+  {A minimum 5-neighbor percolating set in the 8-cube}
+
+\begin{document}
+\begin{abstract}
+We exhibit 61 vertices of the 8-cube that infect all 256 vertices in
+18 rounds of 5-neighbor bootstrap percolation. This attains the lower
+bound of Morrison and Noel and improves the upper bound of B\'erczi
+and Wagner by one. All 61 vertices have Hamming weight 1, 3 or 5.
+A polynomial dimension count gives the lower bound, and an explicit
+infection-time table certifies the construction.
+\end{abstract}
+\maketitle
+
+\section{The minimum}
+
+The vertices of $Q_d$ are the binary strings of length $d$. Two vertices
+are adjacent if they differ in exactly one coordinate. Starting with a
+set $A_0$ of infected vertices, the $r$-neighbor process updates all
+vertices simultaneously by
+\[
+  A_{t+1}=A_t\cup\{v:|N(v)\cap A_t|\ge r\},
+\]
+where $N(v)$ is the set of neighbors of $v$. We say that $A_0$
+\emph{percolates} if some $A_t$ contains every vertex. Write $m(Q_d;r)$
+for the minimum size of such a set.
+
+For $d=8$ and $r=5$, the general lower bound of Morrison and
+Noel~\cite[Theorem~1.3]{MN} on $m(Q_d;r)$ rounds up to 61.
+B\'erczi and Wagner~\cite[Table~1]{BW} found a percolating set of size 62.
+
+\begin{theorem}
+We have $m(Q_8;5)=61$. A minimum set can be chosen to consist
+entirely of vertices of odd Hamming weight.
+\end{theorem}
+
+\begin{proof}[Lower bound]
+Following Hambardzumyan, Hatami and Qian~\cite{HHQ}, we assign each
+vertex a polynomial of degree at most four so that the polynomials
+at the ends of each edge in direction $i$ agree at $x=i$.
+Identify a vertex with the set $S\subseteq\{1,\ldots,8\}$ of its
+nonzero coordinates. For each $I\subseteq\{1,\ldots,8\}$ with
+$|I|\le4$, choose a real polynomial $q_I$ of degree at most $4-|I|$.
+Set
+\[
+  p_S(x)=\sum_{\substack{I\subseteq S\\|I|\le4}}
+          q_I(x)\prod_{i\in I}(x-i).
+\]
+The agreement holds because every term present at only one endpoint
+contains the factor $x-i$. Thus if
+$p_S$ vanishes identically at every seed, it does so at every newly
+infected vertex by induction. Indeed, five infected neighbors give
+five distinct roots of a polynomial of degree at most four.
+
+If the seeds percolate, all $p_S$ are then zero. This forces every
+$q_I$ to be zero, since for a minimal $I$ with $q_I\ne0$ we would
+have $p_I(x)=q_I(x)\prod_{i\in I}(x-i)\ne0$. Hence the linear map
+from the family $(q_I)$ to the seed polynomials is injective. Counting
+coefficients gives
+\[
+  5|A_0|\ \ge\ \sum_{j=0}^{4}(5-j)\binom8j
+  =5+32+84+112+70=303.
+\]
+It follows that $|A_0|\ge\lceil303/5\rceil=61$.
+\end{proof}
+
+\newpage
+\section{Construction inside a Hamming ball}
+
+Let $B$ be the subgraph induced by the vertices of weight at most five.
+It suffices to infect $B$ using only its own edges. Each vertex of
+weight $k>5$ has $k$ neighbors of weight $k-1$, so the remaining
+layers then fill in increasing order of weight.
+
+The coefficient count above also explains how little freedom there is
+in a construction inside $B$. Counting each edge at its heavier endpoint
+gives
+\[
+ |B|=\sum_{j=0}^5\binom8j=219,\qquad
+ |E(B)|=\sum_{j=1}^5j\binom8j=792.
+\]
+Thus $5|B|-|E(B)|=303$. With 61 seeds, the other 158 vertices
+each need five edges to earlier vertices. These $790$ edges must
+all be distinct, leaving only two edges to spare.
+
+We therefore worked backwards. Deleting a vertex of current degree at
+least five is safe because it can be infected once the remaining graph
+is infected. We restricted the seeds to odd weights, so that no edge
+would join two seeds. At each step we deleted an odd vertex of least
+degree among those of degree at least five, breaking ties at random.
+
+We immediately deleted every even vertex whose degree fell to five.
+These deletions left all other even degrees unchanged, so
+every surviving even vertex retained at least five odd neighbors.
+Once 61 odd vertices remained, they could infect all remaining even
+vertices in one round. Reversing the deletions then infects all of $B$.
+
+\begin{table}[ht]
+\centering
+\caption{The 61 seeds. The integer $v$ denotes its eight-digit binary
+expansion, with leading zeros.}
+\label{tab:seeds}
+\small
+\begin{tabular}{@{}clc@{}}
+\toprule
+Weight & Vertices & Count\\
+\midrule
+1 & $2,4,8,128$ & 4\\
+\addlinespace
+3 & $7,11,19,21,22,35,41,42,44,49,50,52,56$ & 33\\
+  & $69,73,74,76,81,97,98,100,133,140,146$ &\\
+  & $152,161,168,176,193,194,196,208,224$ &\\
+\addlinespace
+5 & $31,47,93,103,115,121,122,124,143,155,158,167$ & 24\\
+  & $174,181,182,185,199,203,206,214,217,233,242,244$ &\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}[Upper bound]
+We check the set in Table~\ref{tab:seeds} directly on the full cube.
+Let $T(v)$ be the entry in Table~\ref{tab:times} for vertex $v$.
+The zeros are exactly the seeds. For each of the 195 positive entries,
+the fifth smallest of the eight neighboring entries, counting ties,
+is $T(v)-1$. For example, the neighbors of $32$ have labels
+\[
+ \begin{array}{c|rrrrrrrr}
+ u    &0&33&34&36&40&48&96&160\\
+ T(u) &3& 1& 1& 3& 1& 1& 3&  1
+ \end{array}
+\]
+so $T(32)=2$. To see why this check suffices, assume
+$A_t=\{v:T(v)\le t\}$. A vertex outside $A_t$ has at least five
+neighbors in $A_t$ exactly when $T(v)-1\le t$. This proves the same identity at
+$t+1$, and it holds at $t=0$ by construction. The largest entry is
+18, attained at $239$ and $253$. Thus the 61 seeds infect the entire
+cube in 18 rounds.
+\end{proof}
+
+\newpage
+\section{Infection times}
+
+Write $v=16a+b$ with $0\le a,b<16$. Its neighbors lie in the same
+row or the same column. To find them, flip one of the four binary
+digits of either index. For instance, the four indices adjacent to
+$2$ are $0,3,6,10$.
+
+\begin{table}[ht]
+\centering
+\caption{First infection round of $16a+b$ in $Q_8$. Bold zeros mark
+the initial set.}
+\label{tab:times}
+\small
+\renewcommand{\arraystretch}{1.17}
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}r@{\hspace{11pt}}*{16}{r}@{}}
+\toprule
+$a\backslash b$ & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 & 15\\
+\midrule
+0 & 3 & 4 & \seed & 1 & \seed & 1 & 3 & \seed & \seed & 5 & 1 & \seed & 1 & 14 & 4 & 1\\
+1 & 6 & 5 & 1 & \seed & 7 & \seed & \seed & 1 & 9 & 8 & 10 & 9 & 12 & 13 & 11 & \seed\\
+2 & 2 & 1 & 1 & \seed & 3 & 10 & 6 & 1 & 1 & \seed & \seed & 1 & \seed & 15 & 5 & \seed\\
+3 & 1 & \seed & \seed & 1 & \seed & 11 & 7 & 12 & \seed & 1 & 11 & 12 & 13 & 16 & 14 & 15\\
+\addlinespace[3pt]
+4 & 4 & 1 & 5 & 10 & 1 & \seed & 12 & 11 & 5 & \seed & \seed & 11 & \seed & 15 & 13 & 16\\
+5 & 7 & \seed & 8 & 11 & 10 & 11 & 13 & 14 & 10 & 1 & 11 & 12 & 11 & \seed & 14 & 15\\
+6 & 3 & \seed & \seed & 1 & \seed & 11 & 13 & \seed & 6 & 1 & 7 & 12 & 7 & 16 & 14 & 17\\
+7 & 4 & 1 & 1 & \seed & 5 & 12 & 14 & 15 & 5 & \seed & \seed & 13 & \seed & 17 & 15 & 16\\
+\addlinespace[3pt]
+8 & \seed & 5 & 3 & 8 & 1 & \seed & 2 & 1 & 1 & 6 & 8 & 7 & \seed & 15 & 1 & \seed\\
+9 & 1 & 8 & \seed & 9 & 8 & 9 & 1 & 10 & \seed & 7 & 9 & \seed & 13 & 14 & \seed & 11\\
+10 & 1 & \seed & 8 & 9 & 8 & 9 & 7 & \seed & \seed & 1 & 9 & 10 & 9 & 16 & \seed & 11\\
+11 & \seed & 1 & 1 & 10 & 1 & \seed & \seed & 11 & 1 & \seed & 12 & 13 & 14 & 17 & 15 & 16\\
+\addlinespace[3pt]
+12 & 1 & \seed & \seed & 9 & \seed & 1 & 1 & \seed & 10 & 1 & 9 & \seed & 11 & 16 & \seed & 17\\
+13 & \seed & 9 & 1 & 12 & 9 & 12 & \seed & 13 & 11 & \seed & 12 & 13 & 14 & 15 & 15 & 16\\
+14 & \seed & 1 & 9 & 10 & 9 & 12 & 14 & 13 & 11 & \seed & 12 & 13 & 12 & 17 & 15 & 18\\
+15 & 1 & 10 & \seed & 11 & \seed & 13 & 15 & 14 & 12 & 11 & 13 & 14 & 15 & 18 & 16 & 17\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The table also locates the two spare edges in $B$. When we restrict
+$T$ to $B$, vertex $157$ loses its earlier neighbor $159$ of weight
+six. Of its five neighbors in $B$, only $141$ comes later, at time 15.
+Raising $T(157)$ from 14 to 16 therefore transfers one earlier
+neighbor from $141$, which had six, to $157$, which had four.
+Only $40$ and $192$ now have six earlier neighbors in $B$.
+Every other nonseed has exactly five.
+
+\begin{thebibliography}{9}
+\bibitem{BW}
+G.~B\'erczi and A.~Z.~Wagner,
+\emph{A note on small percolating sets on hypercubes via generative AI},
+\href{https://arxiv.org/abs/2411.19734}{arXiv:2411.19734} (2024).
+\bibitem{HHQ}
+L.~Hambardzumyan, H.~Hatami and Y.~Qian,
+\emph{Lower bounds for graph bootstrap percolation via properties of
+polynomials}, J. Combin. Theory Ser.~A \textbf{174} (2020),
+\href{https://doi.org/10.1016/j.jcta.2020.105253}{105253}.
+\bibitem{MN}
+N.~Morrison and J.~A.~Noel,
+\emph{Extremal bounds for bootstrap percolation in the hypercube},
+J. Combin. Theory Ser.~A \textbf{156} (2018),
+\href{https://doi.org/10.1016/j.jcta.2017.11.018}{61--84}.
+\end{thebibliography}
+\end{document}

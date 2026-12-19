@@ -1,0 +1,8 @@
+{
+  "problem_id": "gdm-wagner-berczi-hypercube-percolation-q8-r5",
+  "verifier_mode": "sat_lrat",
+  "status": "sat",
+  "artifact": "attempt/witness.json",
+  "minimum": 61,
+  "infection_rounds": 18
+}

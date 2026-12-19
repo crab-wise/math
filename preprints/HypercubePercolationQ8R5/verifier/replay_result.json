@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "rc": 0,
+  "elapsed_sec": 0.82,
+  "replay_label": "fresh subprocess exact witness replay",
+  "output_tail": "{\"valid\": true, \"reason\": \"61 seeds infected all 256 vertices in 18 rounds\"}",
+  "metrics": {
+    "valid": true,
+    "reason": "61 seeds infected all 256 vertices in 18 rounds"
+  },
+  "error": ""
+}

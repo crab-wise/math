@@ -1,0 +1,30 @@
+{
+  "schema": "astra-verifier-hub/certs-spec-v1",
+  "id": "gdm-wagner-berczi-hypercube-percolation-q8-r5",
+  "slug": "HypercubePercolationQ8R5",
+  "title": "Exact Minimum 5-Neighbor Bootstrap Percolating Set of the 8-Hypercube m(Q_8; 5) in {61, 62}",
+  "domain": "Extremal Combinatorics / Statistical Physics on Hypercubes (math.CO, cond-mat.stat-mech)",
+  "verifier_mode": "sat_lrat",
+  "statement": "Under r-neighbor bootstrap percolation on the d-dimensional hypercube Q_d = {0, 1}^d, an initial subset A_0 of vertices is infected and each round every vertex with at least r infected neighbors becomes infected; m(Q_d; r) is the minimum size of a subset that infects all 2^d vertices. For r = 5 and d = 8, the Morrison-Noel lower bound gives m(Q_8; 5) >= ceil(60.6) = 61, while Berczi and Wagner (arXiv:2411.19734, Table 1) found a percolating set of size 62, leaving 61 <= m(Q_8; 5) <= 62 open. Settle m(Q_8; 5) exactly: either exhibit a 61-vertex 5-percolating subset of Q_8 (SAT witness proving m(Q_8; 5) = 61) or produce a cake_lpr-verified LRAT/LPR refutation proving no 61-vertex subset 5-percolates Q_8 (UNSAT proof establishing m(Q_8; 5) = 62).",
+  "exact_target_spec": "Frozen spec_encoder.py deterministically emits the exact sound-and-complete DIMACS CNF for 'exists A subset {0,1}^8 with |A| <= 61 that 5-percolates Q_8': 256 seed variables a_v with exact cardinality sum_v a_v <= 61, 2048 directed parent variables p_{u->v} over hypercube edges u ~ v, threshold clauses enforcing (~a_v => sum_{u~v} p_{u->v} >= 5) via the 70 exact 5-clauses per vertex, and 8-bit integer vertex ranks r_v in {0,...,255} enforcing strict acyclicity (p_{u->v} => r_u < r_v). Either a verified SAT assignment (independently replayed by exact deterministic BFS 5-percolation simulation over all 256 vertices of Q_8, proving |A| <= 61 and full percolation) or a CaDiCaL LRAT/LPR UNSAT proof independently checked by lrat-check and HOL4-verified cake_lpr against the regenerated frozen CNF settles m(Q_8; 5) completely.",
+  "spec_params": {
+    "problem_kind": "hypercube_bootstrap_percolation_sat",
+    "dimension_d": 8,
+    "threshold_r": 5,
+    "num_vertices": 256,
+    "morrison_noel_lower_bound": 61,
+    "published_upper_bound": 62,
+    "target_seed_size": 61,
+    "encoding": "directed_parent_8bit_rank_acyclic_iff",
+    "cardinality_encoding": "sequential_counter_le_61",
+    "accept_sat_witness": true,
+    "accept_unsat_lrat_cake_lpr": true
+  },
+  "prior_record": "",
+  "allow_counterexample": true,
+  "source": "Gergely Berczi and Adam Zsolt Wagner, A Note on Small Percolating Sets on Hypercubes via Generative AI, arXiv:2411.19734 (Table 1); Morrison and Noel (2018) lower bound; Noel, arXiv:2604.15534 (April 2026)",
+  "source_url": "https://arxiv.org/abs/2411.19734",
+  "frozen_companion_hashes": {
+    "spec_encoder.py": "639d87ef72d352b5a4aaefe998719f49f6f3d74409720eb36340c5ef8e12268d"
+  }
+}

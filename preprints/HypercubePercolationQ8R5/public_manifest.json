@@ -1,0 +1,13 @@
+{
+  "slug": "HypercubePercolationQ8R5",
+  "id": "gdm-wagner-berczi-hypercube-percolation-q8-r5",
+  "title": "A minimum 5-neighbor percolating set in the 8-cube",
+  "category": "certificates",
+  "category_label": "Exact Certs",
+  "verifier_label": "Exact Certificate Verifier (SAT/LRAT + Flint Rational + Arb)",
+  "direction": "counterexample",
+  "pdf_pages": 3,
+  "finished_at": "2026-12-19T21:49:18Z",
+  "published_at": "2026-12-19T21:49:21Z",
+  "release_tag": "proof-HypercubePercolationQ8R5"
+}

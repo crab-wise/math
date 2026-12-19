@@ -1,0 +1,6 @@
+{
+  "metric_label": "certified_subcases",
+  "certified_subcases": 1,
+  "verified_bound_gap": 0,
+  "notes": "The frozen checker accepted the 61 seeds in attempt/witness.json. Synchronous replay infected all 256 vertices in 18 rounds. The resulting assignment satisfies all 139712 clauses of the emitted CNF. The given lower bound is 61."
+}

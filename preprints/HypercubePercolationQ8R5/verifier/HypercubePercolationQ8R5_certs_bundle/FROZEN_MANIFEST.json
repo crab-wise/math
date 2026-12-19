@@ -1,0 +1,11 @@
+{
+  "frozen_at": "2026-12-19T21:19:27Z",
+  "domain_id": "certs",
+  "verifier_mode": "sat_lrat",
+  "combined_sha256": "f33de217fa3bf03e18ab66816ff6b2a22566d13cfd2622043e22a090a6374739",
+  "spec_only_sha256": "277f85b00b8c0ba80d736fc9c2ef7af5ca6398f68ae1d27eeecf45cd7f9b6fb4",
+  "files": {
+    "ProblemSpec.json": "277f85b00b8c0ba80d736fc9c2ef7af5ca6398f68ae1d27eeecf45cd7f9b6fb4",
+    "spec_encoder.py": "639d87ef72d352b5a4aaefe998719f49f6f3d74409720eb36340c5ef8e12268d"
+  }
+}
