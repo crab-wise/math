@@ -1,0 +1,1171 @@
+{
+  "files": [
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22ACY1%22+OR+TITLE_ABS%3A%22aminoacylase+1%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_ACY1.json",
+      "sha256": "b10edeb3fbc53a195c7122194828fba2851f71555ef3915b0e067ff847ccda07",
+      "bytes": 295
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22ADAMTS8%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_ADAMTS8.json",
+      "sha256": "9500b95ba625eb01d67d3e3fbab28b97a64c053de4716fb1bbde10d298e0e044",
+      "bytes": 266
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22AMBN%22+OR+TITLE_ABS%3A%22ameloblastin%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_AMBN.json",
+      "sha256": "aefd9850b1d04b4fc54a00497c9b42af2c49264b9282a3b0a3b18c2d7365b645",
+      "bytes": 293
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22ATP6V1G2%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_ATP6V1G2.json",
+      "sha256": "20b10eb79a5e7e798b4c190859acdc6e103c375cf3ee88400b34f698a7b47696",
+      "bytes": 267
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22BACH1%22+OR+TITLE_ABS%3A%22BTB+and+CNC+homology+1%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_BACH1.json",
+      "sha256": "e8ccf2843d7b6a1c1b77dd5119ad7cc7aa5dbb74d60dbaf8cd01fd6f9c2c2c33",
+      "bytes": 1226
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22BTK%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_BTK.json",
+      "sha256": "4b51691e2e6fce796f78cc438100c222f67ce5114f563a68d109b500d4d9d7cd",
+      "bytes": 8684
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22BTN1A1%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_BTN1A1.json",
+      "sha256": "079d0ddd0402ca9c9e33fc529ef6637ee44e956988f7a92fbe6bab00ab3c0f41",
+      "bytes": 265
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22BTN2A1%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_BTN2A1.json",
+      "sha256": "da3fc98716fbd1bc32767dce503dd2e1dcee20c7158c8dc88d67ac0c656b16ea",
+      "bytes": 265
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22BTN3A2%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_BTN3A2.json",
+      "sha256": "ad3147fb45d3bc7637c88d2fac3003f115ecd31bd9b5ae2fee893c612673c31c",
+      "bytes": 265
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22CAMKK1%22+OR+TITLE_ABS%3A%22CAMKKA%22+OR+TITLE_ABS%3A%22CaMKKalpha%22+OR+TITLE_ABS%3A%22CaMKK1%22+OR+TITLE_ABS%3A%22CaMKK-alpha%22+OR+TITLE_ABS%3A%22CaMKK%CE%B1%22+OR+TITLE_ABS%3A%22calcium%2Fcalmodulin+dependent+protein+kinase+kinase+1%22+OR+TITLE_ABS%3A%22rs753513%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_CAMKK1.json",
+      "sha256": "b33d44c721c5b6f130653d8ee604466bc5734e6dba90bbbed13f35c6df5cf113",
+      "bytes": 491
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22CD1C%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_CD1C.json",
+      "sha256": "10ab9044fbd785d335bc5f62205fcad7f7b2438b5927309c7fbd544c7bb0ff74",
+      "bytes": 3281
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22CD28%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_CD28.json",
+      "sha256": "477d9925c487758d96c2c8ff7f8b77d8ad9ae12abb9f066ffc167f9a2506fa54",
+      "bytes": 8571
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22CD40%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_CD40.json",
+      "sha256": "780c6683c3e3796956e8a427d9a2353c302abea2b256a985ff94b78249996efc",
+      "bytes": 8858
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22CD40LG%22+OR+TITLE_ABS%3A%22CD154%22+OR+TITLE_ABS%3A%22CD40L%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_CD40LG.json",
+      "sha256": "c5b5d252606892cc246ffc8d8364c9043810e647f6bdc6ebd44d9b532d476be3",
+      "bytes": 8505
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22CFB%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_CFB.json",
+      "sha256": "67f417370681339b24e0d7fa9e5488f605a7fac2469bbe7636ceba520fe5658f",
+      "bytes": 3341
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22CTLA4%22+OR+TITLE_ABS%3A%22CTLA-4%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_CTLA4.json",
+      "sha256": "fa77b5da3c7d5c01793ca6ef8058180fcbea87c7bcb71f12e5609112ba334431",
+      "bytes": 8919
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22EIF2AK3%22+OR+TITLE_ABS%3A%22PERK%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_EIF2AK3.json",
+      "sha256": "ec9f062a988f6ec42de96f4edbed6491bec0e52a2868198fc988f6602eac5f16",
+      "bytes": 8271
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22FCGRT%22+OR+TITLE_ABS%3A%22FcRn%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_FCGRT.json",
+      "sha256": "c701b9175e12cf9b61e658100e01e57691c90f4b6e770287a710d33eba19581a",
+      "bytes": 7121
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22HCG22%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_HCG22.json",
+      "sha256": "77a3409681f56bcb4cef936bdec81549874ece5b6ec7f08e92d6c5fffbdb6df5",
+      "bytes": 264
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22HLA-E%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_HLA-E.json",
+      "sha256": "ba5d77b47794cd09e0e28b634cc38bcf833a420b11ee94e91acc7f444c37db56",
+      "bytes": 264
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22IDUA%22+OR+TITLE_ABS%3A%22alpha-L-iduronidase%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_IDUA.json",
+      "sha256": "a0b0edfebbedd41eb7743c3d7c254388c374c986dc092b07405f906cb4409b62",
+      "bytes": 300
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22IFNAR1%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_IFNAR1.json",
+      "sha256": "6ba515a771d55641288add02de65ef5742ccd01c594c7d375772234a255b9d2a",
+      "bytes": 8184
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22IFNAR2%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_IFNAR2.json",
+      "sha256": "7ba4290d2e092b1cca03a56b792cd4e67601b4b9efb62c7f8c0e9ef1b5b4b68c",
+      "bytes": 265
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22IL1RL1%22+OR+TITLE_ABS%3A%22ST2%22+OR+TITLE_ABS%3A%22IL-33R%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_IL1RL1.json",
+      "sha256": "8e59e218d979266fd666b1d1d8c61cf6bd6f0f4298a7f47799888098e01e27f8",
+      "bytes": 8674
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22IL31RA%22+OR+TITLE_ABS%3A%22IL-31RA%22+OR+TITLE_ABS%3A%22IL31R%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_IL31RA.json",
+      "sha256": "b9c1245c49b8233cbd80b1cbf8e11b629e125bc2f59998ca3269e876dec054e0",
+      "bytes": 313
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22IL6R%22+OR+TITLE_ABS%3A%22IL-6R%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_IL6R.json",
+      "sha256": "7ad844d73616ed0632817a905d4ab44c296d5c9fa74a14e521365638fecf4f98",
+      "bytes": 8796
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22ING1%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_ING1.json",
+      "sha256": "c9ee8f3258932887aaf75a14899c0ba438fba8163cd290f2cd89813705bfcee5",
+      "bytes": 263
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22JAK1%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_JAK1.json",
+      "sha256": "408ffb3329ce0bc045ed1b246a88ee7b5e0df34c94bf8089df099f40cf6a81f2",
+      "bytes": 8255
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22LTB%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_LTB.json",
+      "sha256": "75a802eda7477095926d0b3a73fc0df1b15ed531b136baf6fcefa3685c8dad76",
+      "bytes": 8572
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22MAP4K5%22+OR+TITLE_ABS%3A%22KHS1%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_MAP4K5.json",
+      "sha256": "5246263ee0b2cdab1c8c3d40de7a659eb6a07d0b3eec4c4ccf42f1df170e0117",
+      "bytes": 287
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22MARCO%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_MARCO.json",
+      "sha256": "90110857e4128d615d335dc5a22e6d4ce963951122f8d100ad3b4693b58befdc",
+      "bytes": 3118
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22METAP2%22+OR+TITLE_ABS%3A%22MetAP-2%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_METAP2.json",
+      "sha256": "882822052f938572852d81c705a51801214a5c1730f7484a7baccfcbad743892",
+      "bytes": 290
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22MICA%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_MICA.json",
+      "sha256": "14a10579feaa0fd6e0213cd38e14a075aa9a87d1dc5fa53d77174954b58b4314",
+      "bytes": 4951
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22MICB%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_MICB.json",
+      "sha256": "27f0d642cebdc13cf285f3c357bd0dd5861edadbd00fc374a7501cc7fd10da07",
+      "bytes": 2130
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22AMBN%22+OR+%22ameloblastin%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_AMBN.json",
+      "sha256": "0db3749913fff94e035168d2d80b15da24eb81b9370ad06cc3d9f67b84e5ce17",
+      "bytes": 348
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22BACH1%22+OR+%22BTB+and+CNC+homology+1%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_BACH1.json",
+      "sha256": "4a0e9756b2b086a7765beee095da0a31457fbf56dd74211af50061f494872048",
+      "bytes": 1262
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22CAMKK1%22+OR+%22CAMKKA%22+OR+%22CaMKKalpha%22+OR+%22CaMKK1%22+OR+%22CaMKK-alpha%22+OR+%22CaMKK%CE%B1%22+OR+%22calcium%2Fcalmodulin+dependent+protein+kinase+kinase+1%22+OR+%22rs753513%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_CAMKK1.json",
+      "sha256": "24ab4f6a9b1a8b3cb5657b24c8d55e95a0ac38463c26c9a9df5e5d77c532f6fe",
+      "bytes": 486
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22CD40%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_CD40.json",
+      "sha256": "0befce333da51570ea586bcb1fb37793c9c00ab4eb05b1f647dec62ed252d7f2",
+      "bytes": 13652
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22EIF2AK3%22+OR+%22PERK%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_EIF2AK3.json",
+      "sha256": "2adf9a05479b2a93e898978bb6480fc62f7a441a27ae538c16d87ac855ef2682",
+      "bytes": 1223
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22IL1RL1%22+OR+%22ST2%22+OR+%22IL-33R%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_IL1RL1.json",
+      "sha256": "2c13ca9e795b8ecdaee2d43704c8f8d44f1e0b2fdf9d9aee9fbcc50046b30343",
+      "bytes": 355
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22IL31RA%22+OR+%22IL-31RA%22+OR+%22IL31R%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_IL31RA.json",
+      "sha256": "49c38719afe86e3307a797e4af0e57e983fff1a7c7e3debb0f7dcbe8fc77c7e3",
+      "bytes": 358
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22ING1%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_ING1.json",
+      "sha256": "88c7a5ee558f698aeac7fb59fc97333f8fa2fffe2a9a40928df9bd80523c0b54",
+      "bytes": 328
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22MARCO%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_MARCO.json",
+      "sha256": "8f81243eedb1590c16b5fe913cdfb953136993ded3f9cc3c51d701608d039aa2",
+      "bytes": 2935
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22METAP2%22+OR+%22MetAP-2%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_METAP2.json",
+      "sha256": "730fef15ae6b8556ee7c80f4478592196703c3d41750812b1361a3ffbecc6f47",
+      "bytes": 345
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22MUC16%22+OR+%22CA125%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_MUC16.json",
+      "sha256": "5e7beafebe939cf4bc0bb2701fff3589f3dc0aef4ee6524dfa514c82408dab63",
+      "bytes": 342
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22PSMD5%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_PSMD5.json",
+      "sha256": "a333abd24cce5f78da1fbb8246596beaffaadada5c9662b57b8ab551746e2597",
+      "bytes": 329
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22SDC4%22+OR+%22syndecan-4%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_SDC4.json",
+      "sha256": "5e97d54b930ec2568c22421d422810ebd23c9b6540fe5fb0260c7ad8941ae58b",
+      "bytes": 346
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22SH2B3%22+OR+%22LNK%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_SH2B3.json",
+      "sha256": "feeed3e1e62df4ecdcb1ca6d8cb28eb26837b5c71c0f5bf7eb8342b1af44a198",
+      "bytes": 3761
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22mendelian+randomization%22+OR+%22mendelian+randomisation%22+OR+pQTL%2A%29+AND+%28%22TXNDC9%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_MR_TXNDC9.json",
+      "sha256": "bc15ef0bfe4ebc82bcbff2a88f6a928f89bc4def6572ddeb38a364ecdbba6f4d",
+      "bytes": 330
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22MS4A1%22+OR+TITLE_ABS%3A%22CD20%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_MS4A1.json",
+      "sha256": "f3dfcde9ab7f951d6a9e1e0443d48198124ab4201b320ef47530925bd725b782",
+      "bytes": 9073
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22MUC16%22+OR+TITLE_ABS%3A%22CA125%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_MUC16.json",
+      "sha256": "57d147c7bacc3173572a17d166d6b563d69623527e89cbf54f99968c7200755c",
+      "bytes": 9221
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22PSMD5%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_PSMD5.json",
+      "sha256": "2c0fa42343fe4c39e0e7478caa3a3450dab76f9daa645955e279e793bfff9883",
+      "bytes": 264
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22SDC4%22+OR+TITLE_ABS%3A%22syndecan-4%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_SDC4.json",
+      "sha256": "122a33d8ddf6c278289d252e0d6dd8c08ab9f737e88ec60d9bd99d53d758c982",
+      "bytes": 291
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22SH2B3%22+OR+TITLE_ABS%3A%22LNK%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_SH2B3.json",
+      "sha256": "8a1d18224e88f6bf33227855c8da1053fe517b999f70621035b15fc156ce3774",
+      "bytes": 1886
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22SYK%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_SYK.json",
+      "sha256": "30ab3723e829328281bde1b99f6ac7887d544e2f4613417018090fa2537e7a06",
+      "bytes": 3434
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22TNF%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_TNF.json",
+      "sha256": "4938adb2190883291c5a35f4b804ec8eb06dc4f16db252bc653f73ea0a0a7499",
+      "bytes": 8713
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22TNFRSF13B%22+OR+TITLE_ABS%3A%22TACI%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_TNFRSF13B.json",
+      "sha256": "8569c6d5f624271f03be6ef0b3d7364c58477d11dc1bb35470cfce0ee8925a4e",
+      "bytes": 9191
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22TNFRSF13C%22+OR+TITLE_ABS%3A%22BAFFR%22+OR+TITLE_ABS%3A%22BAFF-R%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_TNFRSF13C.json",
+      "sha256": "b4b6e1bc06e4307a8b9db68e2aee4131a3090c5770406ae51c18fc80edd6d4e2",
+      "bytes": 8858
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22TNFRSF17%22+OR+TITLE_ABS%3A%22BCMA%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_TNFRSF17.json",
+      "sha256": "76a494a8e1ab81833ceeeafcae03070f152b9fee2774f9b4f15a3f2f0022118d",
+      "bytes": 9146
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22TNFSF13B%22+OR+TITLE_ABS%3A%22BAFF%22+OR+TITLE_ABS%3A%22BLyS%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_TNFSF13B.json",
+      "sha256": "c01f220bba045bf435396b7f6d59cf507687b572ed95086f584868c1a6eebb51",
+      "bytes": 9032
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22TPR%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_TPR.json",
+      "sha256": "eb88a2f1c525089cbe4014ca882f741fe80e9ace2a79b036274a92ed357c98ed",
+      "bytes": 1070
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22TXNDC9%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_TXNDC9.json",
+      "sha256": "d6cfd8e97ec3e67c02c0d5b45f24d4ab6c03ea9c7910eddd937675e0250b5aa3",
+      "bytes": 265
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22TYK2%22%29&format=json&pageSize=10",
+      "local_path": "data_cache/EPMC_TYK2.json",
+      "sha256": "6990ace36b3d353550be59ca9b6a1be85ab9703d869cf9997a6fc3f593d2f4bc",
+      "bytes": 9795
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22AMBN%22+OR+%22ameloblastin%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_AMBN.json",
+      "sha256": "5af8c7b8b267ecb6a6ba0ed534404434aa2f950fedae6b2474eff0f98496e372",
+      "bytes": 1947
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22BACH1%22+OR+%22BTB+and+CNC+homology+1%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_BACH1.json",
+      "sha256": "1d3330f0f9d36cf5f4bc608ce2b759b7a18300e9ae331515b010e364d240e2a5",
+      "bytes": 5544
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22CAMKK1%22+OR+%22CAMKKA%22+OR+%22CaMKKalpha%22+OR+%22CaMKK1%22+OR+%22CaMKK-alpha%22+OR+%22CaMKK%CE%B1%22+OR+%22calcium%2Fcalmodulin+dependent+protein+kinase+kinase+1%22+OR+%22rs753513%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_CAMKK1.json",
+      "sha256": "4ec30c3ebf9f585b1dc857498165b3c3a2ef8f710a1148bd564964a712e7a59f",
+      "bytes": 3181
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22CD40%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_CD40.json",
+      "sha256": "a8e0811e3b4486c6859689273f9a2bdf9cc24581114bc92e554c7a9b0366eb1c",
+      "bytes": 86378
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22EIF2AK3%22+OR+%22PERK%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_EIF2AK3.json",
+      "sha256": "5cf8e4579cb03b0b75841193f2b372dd51d93fe96928141369b409d7ef884b45",
+      "bytes": 36429
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22IL1RL1%22+OR+%22ST2%22+OR+%22IL-33R%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_IL1RL1.json",
+      "sha256": "db14a5680c99f559495cda96565b7a53d4a1ce0a3b2a61bd4277fe79c27d0e55",
+      "bytes": 34038
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22IL31RA%22+OR+%22IL-31RA%22+OR+%22IL31R%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_IL31RA.json",
+      "sha256": "13bf32c3a44bbbb1fbbedcb96a08a9599a84b3d419b52c198889b1a10b57a14c",
+      "bytes": 284
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22ING1%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_ING1.json",
+      "sha256": "cd9c0839ee72692faf8a1e3257d2bf9b1ec679c40777fbca0da3f73436e5808a",
+      "bytes": 254
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22MARCO%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_MARCO.json",
+      "sha256": "a233a51bf68818ad863da4d6afb96e9a197d0bfa96efaeef504d9d039b65c79d",
+      "bytes": 92502
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22METAP2%22+OR+%22MetAP-2%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_METAP2.json",
+      "sha256": "06988070dcf421d0514bae540d5912ba26a712029414dbf1725d03fb03f1312f",
+      "bytes": 271
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22MUC16%22+OR+%22CA125%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_MUC16.json",
+      "sha256": "b01db90a0a57954bbfd3e1fdbaf0a44332669fb069aa8ada785821918ed8a73a",
+      "bytes": 38830
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22PSMD5%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_PSMD5.json",
+      "sha256": "f4f554909dd3f33e063382c1602b06a1aeff273a971119db8c9ce5712282fba1",
+      "bytes": 1369
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22SDC4%22+OR+%22syndecan-4%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_SDC4.json",
+      "sha256": "b940f3857366a83ed754b928e63f5c1bedb365165170fc204a1189c692bb4108",
+      "bytes": 4088
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22SH2B3%22+OR+%22LNK%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_SH2B3.json",
+      "sha256": "3cff6ffc3178fcd6200daad866b4ddaeb0b354c9b9f540bc10a0bbee28423829",
+      "bytes": 13360
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22TXNDC9%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_mentions_TXNDC9.json",
+      "sha256": "dabc6c3c26c9ff685bba1f3202c5bd165c583cccc5fcc4b526e04f64ff8762ca",
+      "bytes": 256
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28%22CAMKK1%22+OR+%22rs753513%22+OR+%22CAMKKA%22+OR+%22CaMKKalpha%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_scope_CAMKK1_specific.json",
+      "sha256": "51e238c3a09c9f9b22a34aeee171be5166a0d0fa6dfe49cb1d5cbaaaa40252ad",
+      "bytes": 3073
+    },
+    {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28TITLE_ABS%3ASjogren%2A+OR+TITLE_ABS%3ASj%C3%B6gren%2A+OR+TITLE_ABS%3A%22sicca+syndrome%22%29+AND+%28TITLE_ABS%3A%22Mendelian+randomization%22+OR+TITLE_ABS%3A%22Mendelian+randomisation%22%29+AND+%28TITLE_ABS%3Aproteom%2A+OR+TITLE_ABS%3ApQTL%2A+OR+TITLE_ABS%3A%22plasma+proteins%22%29&format=json&pageSize=100",
+      "local_path": "data_cache/EPMC_scope_proteomic_MR.json",
+      "sha256": "d4e214100c4cbd434d4789960b39b50e707e19145cdf101824d077d71e12bdce",
+      "bytes": 7887
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90478001-GCST90479000/GCST90478853/harmonised/GCST90478853.h.tsv.gz",
+      "local_path": "data_cache/GCST90478853.h.tsv.gz",
+      "sha256": "bc8883bdffa83e7253eeb9b75a7a6474fdcb37f6b19546d1db478e636ee1fd2a",
+      "bytes": 1099510985
+    },
+    {
+      "source_url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90478001-GCST90479000/GCST90478853/harmonised/GCST90478853.h.tsv.gz-meta.yaml",
+      "local_path": "data_cache/GCST90478853.h.tsv.gz-meta.yaml",
+      "sha256": "1b287954d7d96a12f750cf0f5be9e49c1cbb66d8bd7e416c9076f2d998efac39",
+      "bytes": 826
+    },
+    {
+      "source_url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90478001-GCST90479000/GCST90478853/harmonised/GCST90478853.h.tsv.gz.tbi",
+      "local_path": "data_cache/GCST90478853.h.tsv.gz.tbi",
+      "sha256": "778050b77c1a8539cbf6c8ae93cbf22a3fd3b35c29e16cb2069278d2f1265981",
+      "bytes": 1749332
+    },
+    {
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "local_path": "data_cache/OT_0.json",
+      "sha256": "7228ed9ca339140d3f8fdaa114cb85c681e52b20ddd328c9b5fe23ea392b0bf9",
+      "bytes": 879930,
+      "method": "POST",
+      "graphql": "{meta{dataVersion{month year iteration}} disease(efoId:\"MONDO_0010030\"){id name associatedTargets(page:{index:0,size:500}){count rows{score target{id approvedSymbol tractability{label value modality}}}}}}"
+    },
+    {
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "local_path": "data_cache/OT_1.json",
+      "sha256": "a280745e82ce38a1042ec4a35ddc6b84e02e8037b1d306f081df35beb283d969",
+      "bytes": 873123,
+      "method": "POST",
+      "graphql": "{meta{dataVersion{month year iteration}} disease(efoId:\"MONDO_0010030\"){id name associatedTargets(page:{index:1,size:500}){count rows{score target{id approvedSymbol tractability{label value modality}}}}}}"
+    },
+    {
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "local_path": "data_cache/OT_2.json",
+      "sha256": "9e0fc0f2a41a4c0614b401a9ea6b1aa93946e1667af91d9e2439c0449e158d1b",
+      "bytes": 860339,
+      "method": "POST",
+      "graphql": "{meta{dataVersion{month year iteration}} disease(efoId:\"MONDO_0010030\"){id name associatedTargets(page:{index:2,size:500}){count rows{score target{id approvedSymbol tractability{label value modality}}}}}}"
+    },
+    {
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "local_path": "data_cache/OT_3.json",
+      "sha256": "aa1dff18f419be31600fa0be8c1ab0ac6f32fa7b69e7590767aeba140fd3c993",
+      "bytes": 844160,
+      "method": "POST",
+      "graphql": "{meta{dataVersion{month year iteration}} disease(efoId:\"MONDO_0010030\"){id name associatedTargets(page:{index:3,size:500}){count rows{score target{id approvedSymbol tractability{label value modality}}}}}}"
+    },
+    {
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "local_path": "data_cache/OT_4.json",
+      "sha256": "9086fef13f39238f1ed623ee93867cdbcfed23f4693d0d899985fe2dceb0bad7",
+      "bytes": 789309,
+      "method": "POST",
+      "graphql": "{meta{dataVersion{month year iteration}} disease(efoId:\"MONDO_0010030\"){id name associatedTargets(page:{index:4,size:500}){count rows{score target{id approvedSymbol tractability{label value modality}}}}}}"
+    },
+    {
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "local_path": "data_cache/OT_5.json",
+      "sha256": "8127a54ca068b7dc35cb741a66545f77cb095fda0949f962f8b8e3704e37502a",
+      "bytes": 368214,
+      "method": "POST",
+      "graphql": "{meta{dataVersion{month year iteration}} disease(efoId:\"MONDO_0010030\"){id name associatedTargets(page:{index:5,size:500}){count rows{score target{id approvedSymbol tractability{label value modality}}}}}}"
+    },
+    {
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "local_path": "data_cache/OT_drugs.json",
+      "sha256": "1049d2b1399cce31c54a05b040ff29e939783ff453ed000d79ccfc2d37bd37ae",
+      "bytes": 40622,
+      "method": "POST",
+      "graphql": "{meta{dataVersion{month year iteration}} disease(efoId:\"MONDO_0010030\"){id name drugAndClinicalCandidates{count rows{id maxClinicalStage\n        drug{id name mechanismsOfAction{rows{actionType targetName targets{approvedSymbol id}}}}\n        clinicalReports{id trialPhase trialOverallStatus url}}}}}"
+    },
+    {
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "local_path": "data_cache/OT_search_ACY1_ADAMTS8_AMBN_ATP6V1G2_BACH1_BTN1A1_CAMKK1_CFB_EIF2AK3_HCG22.json",
+      "sha256": "0bbf5119c37a4958cc3820b04b212da5b8c9b7001cec6e7ff6b867b486d84083",
+      "bytes": 1517,
+      "method": "POST",
+      "graphql": "{meta{dataVersion{month year iteration}} s0:search(queryString:\"ACY1\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s1:search(queryString:\"ADAMTS8\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s2:search(queryString:\"AMBN\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s3:search(queryString:\"ATP6V1G2\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s4:search(queryString:\"BACH1\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s5:search(queryString:\"BTN1A1\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s6:search(queryString:\"CAMKK1\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s7:search(queryString:\"CFB\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s8:search(queryString:\"EIF2AK3\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s9:search(queryString:\"HCG22\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}}}"
+    },
+    {
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "local_path": "data_cache/OT_search_HLA-E_IDUA_IFNAR2_IL31RA_ING1_MAP4K5_MARCO_METAP2_PSMD5_TPR.json",
+      "sha256": "44da132e78c0a36152981455c3fd6007b70d95f7684257596e93cc0bc99a8238",
+      "bytes": 1883,
+      "method": "POST",
+      "graphql": "{meta{dataVersion{month year iteration}} s0:search(queryString:\"HLA-E\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s1:search(queryString:\"IDUA\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s2:search(queryString:\"IFNAR2\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s3:search(queryString:\"IL31RA\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s4:search(queryString:\"ING1\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s5:search(queryString:\"MAP4K5\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s6:search(queryString:\"MARCO\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s7:search(queryString:\"METAP2\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s8:search(queryString:\"PSMD5\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}} s9:search(queryString:\"TPR\",entityNames:[\"target\"],page:{size:10,index:0}){hits{id name}}}"
+    },
+    {
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "local_path": "data_cache/OT_targets_ACY1_ADAMTS8_AMBN_ATP6V1G2_BACH1_BTN1A1_CAMKK1_CFB_EIF2AK3_HCG22.json",
+      "sha256": "72ee8a36d1226a77c64c6c11cca5dce3197bc6b95681b4d48e9e7bd045daa296",
+      "bytes": 15925,
+      "method": "POST",
+      "graphql": "{meta{dataVersion{month year iteration}} t0:target(ensemblId:\"ENSG00000243989\"){id approvedSymbol tractability{label value modality}} t1:target(ensemblId:\"ENSG00000134917\"){id approvedSymbol tractability{label value modality}} t2:target(ensemblId:\"ENSG00000178522\"){id approvedSymbol tractability{label value modality}} t3:target(ensemblId:\"ENSG00000213760\"){id approvedSymbol tractability{label value modality}} t4:target(ensemblId:\"ENSG00000156273\"){id approvedSymbol tractability{label value modality}} t5:target(ensemblId:\"ENSG00000124557\"){id approvedSymbol tractability{label value modality}} t6:target(ensemblId:\"ENSG00000004660\"){id approvedSymbol tractability{label value modality}} t7:target(ensemblId:\"ENSG00000243649\"){id approvedSymbol tractability{label value modality}} t8:target(ensemblId:\"ENSG00000172071\"){id approvedSymbol tractability{label value modality}} t9:target(ensemblId:\"ENSG00000228789\"){id approvedSymbol tractability{label value modality}}}"
+    },
+    {
+      "source_url": "https://api.platform.opentargets.org/api/v4/graphql",
+      "local_path": "data_cache/OT_targets_HLA-E_IDUA_IFNAR2_IL31RA_ING1_MAP4K5_MARCO_METAP2_PSMD5_TPR.json",
+      "sha256": "00a8154abde2b73deffb66a35ee41cdf6212fa11a2e1642bd5ba800455aa6784",
+      "bytes": 17598,
+      "method": "POST",
+      "graphql": "{meta{dataVersion{month year iteration}} t0:target(ensemblId:\"ENSG00000204592\"){id approvedSymbol tractability{label value modality}} t1:target(ensemblId:\"ENSG00000127415\"){id approvedSymbol tractability{label value modality}} t2:target(ensemblId:\"ENSG00000159110\"){id approvedSymbol tractability{label value modality}} t3:target(ensemblId:\"ENSG00000164509\"){id approvedSymbol tractability{label value modality}} t4:target(ensemblId:\"ENSG00000153487\"){id approvedSymbol tractability{label value modality}} t5:target(ensemblId:\"ENSG00000012983\"){id approvedSymbol tractability{label value modality}} t6:target(ensemblId:\"ENSG00000019169\"){id approvedSymbol tractability{label value modality}} t7:target(ensemblId:\"ENSG00000111142\"){id approvedSymbol tractability{label value modality}} t8:target(ensemblId:\"ENSG00000095261\"){id approvedSymbol tractability{label value modality}} t9:target(ensemblId:\"ENSG00000047410\"){id approvedSymbol tractability{label value modality}}}"
+    },
+    {
+      "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12667418,13785082,13433242,11199405,11532255,11255657,4450850&retmode=xml",
+      "local_path": "data_cache/PMC_prior_art.xml",
+      "sha256": "8c45f93c45ba3c1c04d11546557f1f9365100df777fe7f23f28ed3bca300f4e5",
+      "bytes": 745312
+    },
+    {
+      "source_url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz.tbi",
+      "local_path": "data_cache/QTD000276.all.tsv.gz.tbi",
+      "sha256": "ba372de93249361c86e40b25558aa7b43ed8d85f93e9844672dc4873d735c4bd",
+      "bytes": 2145745
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_11_129911593_130911593.bgzf.range",
+      "sha256": "ef798fd86868277e403a19286ccf9433502252c2fbe7efa3e3851ec9bf0c157b",
+      "bytes": 1084994,
+      "range": "bytes=548900919-549985912"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_12_110955733_111955733.bgzf.range",
+      "sha256": "df107b4f88fa90166bf09466e2eab2b908171c47355efc94136454a36ad7c481",
+      "bytes": 898678,
+      "range": "bytes=678371931-679270608"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_12_94968586_95968586.bgzf.range",
+      "sha256": "f53c07595e9b227f14f50e9ec4b1e9f590af8774b1db2382ee5bb5f5448f85ef",
+      "bytes": 1357152,
+      "range": "bytes=662838993-664196144"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_13_107808037_108808037.bgzf.range",
+      "sha256": "ec4efc1548d23719e1fec10767974c58543f2aab18538c3cf8c54bfd607b31bc",
+      "bytes": 504968,
+      "range": "bytes=755345079-755850046"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_13_110213605_111213605.bgzf.range",
+      "sha256": "f1c5a47929b1f4f85c6de059a9d9979504642f2be3270d43c1adeec6ed815508",
+      "bytes": 1802931,
+      "range": "bytes=757139578-758942508"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_14_49935050_50935050.bgzf.range",
+      "sha256": "3dde3ba5ed70c2ea355328a725a544e295b30906c6801bf10d3e9db1afdd4a01",
+      "bytes": 1956644,
+      "range": "bytes=809804859-811761502"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_16_11464975_12464975.bgzf.range",
+      "sha256": "9393bafa69ee043f121657a42344561a5f0bbaf9c01b1ac35e20745a4b1c0108",
+      "bytes": 2161484,
+      "range": "bytes=1034571349-1036732832"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_17_16441853_17441853.bgzf.range",
+      "sha256": "736a03a4efc543c55e9eca6c0fb06285c8664f6a5e8b5ca95541dac1891a2b21",
+      "bytes": 3450719,
+      "range": "bytes=1185695451-1189146169"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_17_3390178_4390178.bgzf.range",
+      "sha256": "b804cef2d49d604f3411b3113a10c5d6cad04a84c26ee3ca7fc33ab3b4a96fee",
+      "bytes": 4346008,
+      "range": "bytes=1147082484-1151428491"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_19_8510243_9510243.bgzf.range",
+      "sha256": "77c2b1ded0b560f7e518eba68677ad66775da3a78fdb1dbecc66dad00ef89988",
+      "bytes": 3775484,
+      "range": "bytes=1414262370-1418037853"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_1_153953788_154953788.bgzf.range",
+      "sha256": "aaa4aac92db999497698618e3b2420f900815d9fa46bfe7a6e6772f2e08449e4",
+      "bytes": 3961026,
+      "range": "bytes=165460260-169421285"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_1_157792829_158792829.bgzf.range",
+      "sha256": "2c7b638306e3376585e2c4d9240422e8e3396b5e16e44a802a71e99c9d5db21d",
+      "bytes": 1261718,
+      "range": "bytes=176879416-178141133"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_1_185832304_186832304.bgzf.range",
+      "sha256": "2cb38663d1bbc86f8719a6e71d00e2640664743e37daab586c3ffd26992c2300",
+      "bytes": 729939,
+      "range": "bytes=211508523-212238461"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_20_44845679_45845679.bgzf.range",
+      "sha256": "76a416379232d0b9273fc92a8663871bc2ec0d3ba9593b5a2ce9a33ef6547355",
+      "bytes": 3446598,
+      "range": "bytes=1837273537-1840720134"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_20_45618343_46618343.bgzf.range",
+      "sha256": "10a63dcd58883d993e6043d50e177d8bd4a9a8f5530404b6146434b05b7ef2ec",
+      "bytes": 2716020,
+      "range": "bytes=1839683911-1842399930"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_21_28844830_29844830.bgzf.range",
+      "sha256": "89d9e726a8f9171df39ff9fb537f730ab33aa84e99d997a36d2b32087b9e4994",
+      "bytes": 1086456,
+      "range": "bytes=1876234673-1877321128"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_21_32853501_33853501.bgzf.range",
+      "sha256": "a9daab2b88be4a4ce93d3756a728e359e29e9f11abef07600c2a88405e2f6b84",
+      "bytes": 1707951,
+      "range": "bytes=1880060064-1881768014"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_22_41431492_42431492.bgzf.range",
+      "sha256": "f4c753d8e4db425507bc0e0a8d6a9c7d43aceb82accedcb3f323ac49988a0c95",
+      "bytes": 2996667,
+      "range": "bytes=1966816983-1969813649"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_23_136148058_137148058.bgzf.range",
+      "sha256": "7e59525137f7cd1f5f0758908b25c79b37763f195a2bd966974d32e9772ce477",
+      "bytes": 338732,
+      "range": "bytes=3006345683-3006684414"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_2_101809902_102809902.bgzf.range",
+      "sha256": "0d89a7f53dc0dbd8c1c8d707b069003e61c702b4a633a8e33b744708862e22b7",
+      "bytes": 1254252,
+      "range": "bytes=1694115487-1695369738"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_2_118470896_119470896.bgzf.range",
+      "sha256": "90e5fe0a97eabe1d6e73abae0d50b92e8ddb6dc8b849059134fafc1876c608b3",
+      "bytes": 825154,
+      "range": "bytes=1704996882-1705822035"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_2_203269106_204269106.bgzf.range",
+      "sha256": "eeb47c27bed4d7f2aca95734242a1cda946a47a8159c74a89d001e56b27890e2",
+      "bytes": 609114,
+      "range": "bytes=1750594690-1751203803"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_2_88071114_89071114.bgzf.range",
+      "sha256": "e28c8652652e0f60e18ce814a2b58d5133908c7838b5971e3298e9364189a603",
+      "bytes": 2395266,
+      "range": "bytes=1683305952-1685701217"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_2_98904721_99904721.bgzf.range",
+      "sha256": "87e053c37aa9fa6939ef00cd15c4f831ce225121204aa1dd0416af0bb2464d91",
+      "bytes": 1007262,
+      "range": "bytes=1690984409-1691991670"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_3_51488821_52488821.bgzf.range",
+      "sha256": "77220e54ad66b1062d6f449fb21b89c0dba88ddfa0c065f70c1e73ee998c7ed5",
+      "bytes": 1480031,
+      "range": "bytes=2039427831-2040907861"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_4_489272_1489272.bgzf.range",
+      "sha256": "774d5fdb975a457db7e4f3c35ca3c0abb997bf17bd0710d3c5e95ab6b27e16a1",
+      "bytes": 4163367,
+      "range": "bytes=2145734017-2149897383"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_4_70013213_71013213.bgzf.range",
+      "sha256": "02ed0e7734cbccbd78070febd0b5544796bcefb81fc3b330d77a9e2e024e4f83",
+      "bytes": 1967939,
+      "range": "bytes=2194606850-2196574788"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_5_55409767_56409767.bgzf.range",
+      "sha256": "84b69f930802365ee5379b034cc1dcdea75f4811a4926e0fee12c38d3c7d4713",
+      "bytes": 1306806,
+      "range": "bytes=2292180517-2293487322"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_6_25870431_26870431.bgzf.range",
+      "sha256": "8b520a13cd176b6406488e3fffee1589114ce6ccd0da671ed7b1101af37d359d",
+      "bytes": 3036782,
+      "range": "bytes=2419258241-2422295022"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_6_25965156_26965156.bgzf.range",
+      "sha256": "5fe7c6fab62286c188f623784ee9cc3a3a4ee4507c71bda654d85d9a93527106",
+      "bytes": 3231951,
+      "range": "bytes=2419482473-2422714423"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_6_25998530_26998530.bgzf.range",
+      "sha256": "e5add4d41f2ced0d90458619048cff21960d2fd45bbf7e8f7f608bb5ae862a04",
+      "bytes": 3300359,
+      "range": "bytes=2419549080-2422849438"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_6_30555051_31555051.bgzf.range",
+      "sha256": "db1bf47b098cfe94bb420f420d03a25bd4d39cf6d8c0ab5e573591c738fa0348",
+      "bytes": 28817368,
+      "range": "bytes=2441475651-2470293018"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_6_30767484_31767484.bgzf.range",
+      "sha256": "03eaae4033fda1b8361fbc6cae787c678cee8e3f02a858417e7aacf27282cfdc",
+      "bytes": 29405485,
+      "range": "bytes=2442403907-2471809391"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_6_30858297_31858297.bgzf.range",
+      "sha256": "753316bc2f79b79c757e35e91f64313601f4fd7339336c81179c6f75035b60df",
+      "bytes": 28472410,
+      "range": "bytes=2443904697-2472377106"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_6_31045625_32045625.bgzf.range",
+      "sha256": "1f70db773fe006e341ac280ea438ba3366fb49a4a57a9b2af1c62c196a47df71",
+      "bytes": 27055245,
+      "range": "bytes=2446337707-2473392951"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_6_31446403_32446403.bgzf.range",
+      "sha256": "a4cbd46be3d06b6a81fc3b87cf7da869ac089103667e0ac5fc92af3a0b889f17",
+      "bytes": 14004604,
+      "range": "bytes=2467179111-2481183714"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_9_120254136_121254136.bgzf.range",
+      "sha256": "48adff8d8cf31acbe57b48d3e56d2c9c46190caa4fba9f3d629e3a99d062f671",
+      "bytes": 745199,
+      "range": "bytes=2923542876-2924288074"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "local_path": "data_cache/QTD000276_header.bgzf.range",
+      "sha256": "b94ba93ffc882416a0d3001121f146c90e6e5a91415023b6491231358e3099ff",
+      "bytes": 65536,
+      "range": "bytes=0-65535"
+    },
+    {
+      "source_url": "https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz.tbi",
+      "local_path": "data_cache/QTD000356.all.tsv.gz.tbi",
+      "sha256": "949e27667e2d8c7478e4af15934893df6452280faefbe10dbe610d23acf4fff9",
+      "bytes": 1983959
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_11_129911593_130911593.bgzf.range",
+      "sha256": "9b5cc1a11506268c6bf1a642196fcb5d2a30453fddf59131ea13ef0906904e9b",
+      "bytes": 872280,
+      "range": "bytes=502828329-503700608"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_12_110955733_111955733.bgzf.range",
+      "sha256": "dfdd793d7c3d5b9d93f687ebd386cbb08306758390553969f350245ca9fd9310",
+      "bytes": 1213002,
+      "range": "bytes=625281349-626494350"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_12_94968586_95968586.bgzf.range",
+      "sha256": "e4e862795019401ee0f549c9ff6a30c7d9cef8e81cb4e02b09f6cf8e5f881840",
+      "bytes": 1509014,
+      "range": "bytes=609283632-610792645"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_13_107808037_108808037.bgzf.range",
+      "sha256": "9f38c4544dce7b63f1fd46d66b5fce9996328fb959de38ce302683610e7ffc5c",
+      "bytes": 768986,
+      "range": "bytes=691692341-692461326"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_13_110213605_111213605.bgzf.range",
+      "sha256": "947f73775f50b117a4644f4bb974b8171004779eba7642aa7cae50a6d5a87421",
+      "bytes": 1527255,
+      "range": "bytes=693850988-695378242"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_14_49935050_50935050.bgzf.range",
+      "sha256": "e82727e1898a8219796894b3957912e6b6117f6f8ef434ddc0d4011376d10700",
+      "bytes": 2144730,
+      "range": "bytes=751794146-753938875"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_16_11464975_12464975.bgzf.range",
+      "sha256": "0b230b79f6643555a7bd3345bc48efcf15814d336423465f2a1c17a642c476a8",
+      "bytes": 2659115,
+      "range": "bytes=963922657-966581771"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_17_16441853_17441853.bgzf.range",
+      "sha256": "49e65be9b906a693dc602d7572c462c78b00e7ec7d12102b5e45afacbdd396ac",
+      "bytes": 2790782,
+      "range": "bytes=1104888679-1107679460"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_17_3390178_4390178.bgzf.range",
+      "sha256": "6ddb125bc175a490c27143582da0f54a2a77918ffdade36d536898b80628ecd0",
+      "bytes": 4040346,
+      "range": "bytes=1068317683-1072358028"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_19_8510243_9510243.bgzf.range",
+      "sha256": "492e23212fcce76fceeb23f809524968ffa6056bce12e2d5e3af0d27e1043596",
+      "bytes": 3898417,
+      "range": "bytes=1324374585-1328273001"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_1_153953788_154953788.bgzf.range",
+      "sha256": "17094fced7ae964c7853f92f518d22ecfed61a347ca6fa46e9af5198958ab9c6",
+      "bytes": 4327955,
+      "range": "bytes=154630946-158958900"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_1_157792829_158792829.bgzf.range",
+      "sha256": "e70b483adf72e988dd7d8cde05a2f5b098fa0107574efa97ae0df528916fae13",
+      "bytes": 1650647,
+      "range": "bytes=167486839-169137485"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_1_185832304_186832304.bgzf.range",
+      "sha256": "528484ba7aab87284bb3d8131fb33bb47e735d5c47860885f8ac865b6d11251f",
+      "bytes": 551904,
+      "range": "bytes=201284094-201835997"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_20_44845679_45845679.bgzf.range",
+      "sha256": "45a81fd4d2693c3368536bb2b839c0b8ebaf08775424dc5a7c8ffc982766e341",
+      "bytes": 3174953,
+      "range": "bytes=1725996544-1729171496"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_20_45618343_46618343.bgzf.range",
+      "sha256": "12203de47334be3d62bbfd44bb204da36a33bdd91d4a71b779ea65d45f383162",
+      "bytes": 2620660,
+      "range": "bytes=1728207890-1730828549"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_21_28844830_29844830.bgzf.range",
+      "sha256": "d806b0f0f6727f131e8e174e6307ff339d22f1f5eadc20704be37ee95976e16d",
+      "bytes": 1263327,
+      "range": "bytes=1764566598-1765829924"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_21_32853501_33853501.bgzf.range",
+      "sha256": "3e754dc41edbaea311bf14cb4bab2cbd0a6f306758230e94295678308e8cf007",
+      "bytes": 1881802,
+      "range": "bytes=1768190615-1770072416"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_22_41431492_42431492.bgzf.range",
+      "sha256": "043b0587f5f3817736c7dff782b8ab068beb3ae8795311aaf070abb7a881507d",
+      "bytes": 3170064,
+      "range": "bytes=1852871130-1856041193"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_23_136148058_137148058.bgzf.range",
+      "sha256": "ab1a93f998e238801bb96741e21cc42a6d9b90f8b1e29fbb52028c1099b05571",
+      "bytes": 397982,
+      "range": "bytes=2789424778-2789822759"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_2_101809902_102809902.bgzf.range",
+      "sha256": "de6c02176eb2712678c1dde3cbea030c89f405444b8b9a72a876b8de8c2d74ae",
+      "bytes": 1174871,
+      "range": "bytes=1597026867-1598201737"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_2_118470896_119470896.bgzf.range",
+      "sha256": "73b3f191a472c813d9f1de70fd9d171e78869365a6fa2281c8379174e3330a6b",
+      "bytes": 1117785,
+      "range": "bytes=1607737565-1608855349"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_2_203269106_204269106.bgzf.range",
+      "sha256": "3e7d9d9ba6c6e9e35af076289751207a26d0bda0c4794a1ff3f0ebe8844279f2",
+      "bytes": 585398,
+      "range": "bytes=1647954994-1648540391"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_2_88071114_89071114.bgzf.range",
+      "sha256": "90121b3ff4fd6f59ef76f05ad0ea63907cf51c0d7132b5c8d05e790f3b530491",
+      "bytes": 2607245,
+      "range": "bytes=1586108388-1588715632"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_2_98904721_99904721.bgzf.range",
+      "sha256": "6be3eb98d25473594e02f57f6aa4513d723232f80ef7fa895c7f468965d58247",
+      "bytes": 956186,
+      "range": "bytes=1594441431-1595397616"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_3_51488821_52488821.bgzf.range",
+      "sha256": "6d1f7978299a1ebce41a8d608e2d744e9e45060f838f226c058f11252ca65bce",
+      "bytes": 1803951,
+      "range": "bytes=1922260378-1924064328"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_4_489272_1489272.bgzf.range",
+      "sha256": "272b3f1b50b2726c093e4f986cf87187e19da3af3421ede215c1951d047de5a2",
+      "bytes": 3782287,
+      "range": "bytes=2011214562-2014996848"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_4_70013213_71013213.bgzf.range",
+      "sha256": "a859e49aa82eb73782162910af692c8199005a646b950568278c783cbc3fa249",
+      "bytes": 973121,
+      "range": "bytes=2052511123-2053484243"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_5_55409767_56409767.bgzf.range",
+      "sha256": "599400a70e88537c68fc1c0743b3f19926b210342e8b92ba4a81ce8fafe45bfd",
+      "bytes": 1249110,
+      "range": "bytes=2130998183-2132247292"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_6_25870431_26870431.bgzf.range",
+      "sha256": "c30e5608c142e94c08007618f6caca98a8991a16c41890ae22fe3406eae4a29b",
+      "bytes": 3814767,
+      "range": "bytes=2244229222-2248043988"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_6_25965156_26965156.bgzf.range",
+      "sha256": "91185904f5f5438a2a9b466740463843313a2327056aa0e847d31dee6df4c9e6",
+      "bytes": 4003872,
+      "range": "bytes=2244578050-2248581921"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_6_25998530_26998530.bgzf.range",
+      "sha256": "dfd7b3855ba382300a5b50caccb732797b0a87e4ad34bd12515cab91c51d64bc",
+      "bytes": 4084059,
+      "range": "bytes=2244679607-2248763665"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_6_30555051_31555051.bgzf.range",
+      "sha256": "bf4f5cd7d0517485ee12f64d55f16c9838492a76f9397ddc44fd6b5a7fc62879",
+      "bytes": 27787147,
+      "range": "bytes=2265399645-2293186791"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_6_30767484_31767484.bgzf.range",
+      "sha256": "8ea312b93297e6d3ff27f046ccfd6bba280a25981384d28d44daba7f8d7f5faf",
+      "bytes": 28205815,
+      "range": "bytes=2266539991-2294745805"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_6_30858297_31858297.bgzf.range",
+      "sha256": "a86687c2344063873ef2f240fd6c4aeb16f607b66db46c23ae12d5fad1d865b9",
+      "bytes": 27181487,
+      "range": "bytes=2268146925-2295328411"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_6_31045625_32045625.bgzf.range",
+      "sha256": "2d924d4392b82b26c040c40f53d5a1ca3bd035651bedfab736492eddd74b81b9",
+      "bytes": 25565017,
+      "range": "bytes=2270812040-2296377056"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_6_31446403_32446403.bgzf.range",
+      "sha256": "61b46ad474c0b48aa569d537427a2e4af39e20c5fc0fe245294a345590f491cf",
+      "bytes": 13990933,
+      "range": "bytes=2290153552-2304144484"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_9_120254136_121254136.bgzf.range",
+      "sha256": "450f506006b7f5d40eb4049794675b6c1606cb9801be9b97bba266d9376fd937",
+      "bytes": 894207,
+      "range": "bytes=2707118440-2708012646"
+    },
+    {
+      "source_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "local_path": "data_cache/QTD000356_header.bgzf.range",
+      "sha256": "2e8085280871130724c5a42c7ec48a366fe0ede3b9b00cdfe6e514952296aba2",
+      "bytes": 65536,
+      "range": "bytes=0-65535"
+    },
+    {
+      "source_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06592-6/MediaObjects/41586_2023_6592_MOESM3_ESM.xlsx",
+      "local_path": "data_cache/Sun2023.xlsx",
+      "sha256": "e174964b81e0d16f84e485593d4b349e9c24790f60983724d4f9f37681938cc7",
+      "bytes": 34411394
+    },
+    {
+      "source_url": "https://r12.finngen.fi/api/pheno/M13_SJOGREN",
+      "local_path": "data_cache/finngen.json",
+      "sha256": "cc06ae9a9b6d9fc71da093e70a06a524ab955fe2419ad42aad3b1e2f46cc29af",
+      "bytes": 473
+    },
+    {
+      "source_url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_M13_SJOGREN.gz",
+      "local_path": "data_cache/finngen_R12_M13_SJOGREN.gz",
+      "sha256": "a9031e257a9ea9324e71fdbdbc11006a660b83451f58009e40b41876bab41789",
+      "bytes": 810278255
+    },
+    {
+      "source_url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_M13_SJOGREN.gz.tbi",
+      "local_path": "data_cache/finngen_R12_M13_SJOGREN.gz.tbi",
+      "sha256": "fd56000c639effb1fea8860dc69a2ada788a46afe1c2f14664ec7cbd09e8ce02",
+      "bytes": 1774652
+    },
+    {
+      "source_url": "https://raw.githubusercontent.com/eQTL-Catalogue/eQTL-Catalogue-resources/master/tabix/tabix_ftp_paths.tsv",
+      "local_path": "data_cache/tabix_ftp_paths.tsv",
+      "sha256": "20912adbeb700bb0224e73f1acba79921cb7afd4323955b00e4e9a73da49b7f4",
+      "bytes": 287387
+    }
+  ],
+  "spec_sha256": "9ed7acc18f9e704ac5fe75f720524660efa250547831c1d810ccd2bad665abbe"
+}

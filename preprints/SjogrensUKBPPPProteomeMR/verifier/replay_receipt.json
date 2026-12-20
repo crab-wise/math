@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "rc": 0,
+  "elapsed_sec": 112.8,
+  "replay_label": "clean-room offline replay",
+  "output_tail": "{\"replay_solved\": true, \"exact_match\": true, \"errors\": []}",
+  "metrics": {},
+  "error": ""
+}

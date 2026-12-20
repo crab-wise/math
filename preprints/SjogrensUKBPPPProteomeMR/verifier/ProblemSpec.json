@@ -1,0 +1,93 @@
+{
+  "schema_version": "sjogrens_genetics_v2",
+  "id": "sj-gen-ukbppp-proteome-wide-mr-coloc",
+  "slug": "SjogrensUKBPPPProteomeMR",
+  "title": "Unbiased Proteome-Wide Plasma cis-pQTL Mendelian Randomization, Cross-Biobank Replication & Salivary Colocalization in Sjogren's Disease (UKB-PPP 2,045 Proteins -> FinnGen R12 + MVP)",
+  "source": "UKB-PPP Sun et al. Nature 2023 (n=54,219, ST10/ST14/ST15) + FinnGen R12 M13_SJOGREN + MVP EUR GCST90478853 + EBI eQTL Catalogue GTEx v8 Salivary/Blood + Open Targets MONDO_0010030",
+  "source_url": "https://doi.org/10.1038/s41586-023-06592-6",
+  "statement": "Execute an unbiased proteome-wide two-sample Mendelian Randomization scan across ALL plasma proteins with genome-wide significant (p < 1.7e-11) cis-pQTLs in UKB-PPP (Sun et al., Nature 2023, n=54,219, ~2,045 cis-pQTL proteins in ST10/ST15/ST14) against FinnGen R12 M13_SJOGREN (GRCh38) as discovery and independent GWAS Catalog Million Veteran Program EUR GCST90478853 (harmonised GRCh38) as cross-biobank replication. Enforce exact allele harmonization (chr, pos_grch38, effect_allele, other_allele, eaf), F >= 10, Steiger directionality filtering, explicit MHC (chr6:25Mb-34Mb) and protein-altering-variant (PAV, UKB-PPP ST14/ST17) epitope-artifact flagging, BH-FDR across ALL >= 1,400 tested plasma proteins, full-locus Wakefield ABF colocalization (>= 10 prioritized loci against GTEx v8 Minor Salivary Gland QTD000276 and Whole Blood QTD000356), Open Targets MONDO_0010030 druggability cross-check, and prior-art novelty classification surfacing unreported non-MHC druggable targets and auditing pursued clinical targets (CD40, CD40LG, TNFSF13B/BAFF, TNFRSF13C/BAFF-R, BTK, FCGRT/FcRn, IFNAR1/2, JAK1, TYK2, IL6R, TNF, CD28, MS4A1, SYK).",
+  "screening_mode": "unbiased_proteome_wide",
+  "gwas_sources": [
+    {
+      "name": "FinnGen_R12_M13_SJOGREN",
+      "url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_M13_SJOGREN.gz",
+      "tbi_url": "https://storage.googleapis.com/finngen-public-data-r12/summary_stats/release/finngen_R12_M13_SJOGREN.gz.tbi",
+      "metadata_url": "https://r12.finngen.fi/api/pheno/M13_SJOGREN",
+      "build": "GRCh38",
+      "role": "discovery"
+    }
+  ],
+  "replication_gwas_sources": [
+    {
+      "name": "MVP_EUR_GCST90478853",
+      "url": "http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90478001-GCST90479000/GCST90478853/harmonised/GCST90478853.h.tsv.gz",
+      "tbi_url": "http://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90478001-GCST90479000/GCST90478853/harmonised/GCST90478853.h.tsv.gz.tbi",
+      "build": "GRCh38",
+      "role": "replication"
+    }
+  ],
+  "eqtl_sources": [
+    {
+      "name": "UKB_PPP_Nature2023_ST10_ST14_ST15",
+      "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-023-06592-6/MediaObjects/41586_2023_6592_MOESM3_ESM.xlsx",
+      "build": "GRCh38",
+      "n_donors": 54219,
+      "role": "primary_cis_pqtl"
+    },
+    {
+      "name": "eQTL_Catalogue_GTEx_Minor_Salivary_Gland_QTD000276",
+      "url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz",
+      "tbi_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000276/QTD000276.all.tsv.gz.tbi",
+      "build": "GRCh38",
+      "role": "coloc_salivary"
+    },
+    {
+      "name": "eQTL_Catalogue_GTEx_Whole_Blood_QTD000356",
+      "url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz",
+      "tbi_url": "http://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000356/QTD000356.all.tsv.gz.tbi",
+      "build": "GRCh38",
+      "role": "coloc_blood"
+    }
+  ],
+  "opentargets_disease_id": "MONDO_0010030",
+  "candidate_genes": [],
+  "pursued_clinical_targets": [
+    "CD40",
+    "CD40LG",
+    "TNFSF13B",
+    "TNFRSF13C",
+    "TNFRSF13B",
+    "TNFRSF17",
+    "BTK",
+    "FCGRT",
+    "IFNAR1",
+    "IFNAR2",
+    "JAK1",
+    "TYK2",
+    "IL6R",
+    "TNF",
+    "CD28",
+    "CTLA4",
+    "MS4A1",
+    "SYK"
+  ],
+  "key_by_gene_and_tissue": false,
+  "min_data_sources": 4,
+  "min_tested_genes": 1400,
+  "min_exposures_or_tissues": 1,
+  "min_f_stat": 10.0,
+  "require_allele_columns": true,
+  "require_steiger": true,
+  "require_mhc_flags": true,
+  "require_opentargets": true,
+  "require_replication": true,
+  "min_replication_genes": 10,
+  "require_coloc": true,
+  "min_coloc_loci": 10,
+  "min_coloc_snps": 10,
+  "coloc_w1": 0.0225,
+  "coloc_w2": 0.04,
+  "n_exp_default": 54219.0,
+  "n_out_default": 12000.0,
+  "scientific_boundary": "Unbiased proteome-wide and genome-wide two-sample MR with Steiger filtering, MHC/PAV flagging, cross-biobank replication, and Wakefield ABF colocalization provides audited observational human-genetic prioritization under instrumental-variable assumptions and does not substitute for wet-lab perturbation or randomized clinical trials."
+}

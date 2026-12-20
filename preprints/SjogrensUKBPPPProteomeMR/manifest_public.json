@@ -1,0 +1,18 @@
+{
+  "slug": "SjogrensUKBPPPProteomeMR",
+  "id": "sj-gen-ukbppp-proteome-wide-mr-coloc",
+  "title": "Unbiased Proteome-Wide Plasma cis-pQTL Mendelian Randomization, Cross-Biobank Replication & Salivary Colocalization in Sjogren's Disease (UKB-PPP 2,045 Proteins -> FinnGen R12 + MVP)",
+  "paper_title": "Unbiased Proteome-Wide Plasma cis-pQTL Mendelian Randomization, Cross-Biobank Replication & Salivary Colocalization in Sjogren's Disease (UKB-PPP 2,045 Proteins -> FinnGen R12 + MVP)",
+  "category": "sjogrens",
+  "category_label": "Sjogren's Disease",
+  "verifier_label": "Unbiased Proteome/Genome-Wide MR, Steiger & Coloc Verifier",
+  "source": "UKB-PPP Sun et al. Nature 2023 (n=54,219, ST10/ST14/ST15) + FinnGen R12 M13_SJOGREN + MVP EUR GCST90478853 + EBI eQTL Catalogue GTEx v8 Salivary/Blood + Open Targets MONDO_0010030",
+  "source_url": "https://doi.org/10.1038/s41586-023-06592-6",
+  "abstract": "",
+  "direction": "audited_unbiased_genetic_screen",
+  "pdf_pages": 4,
+  "finished_at": "2026-12-20T04:53:14Z",
+  "published_at": "2026-12-20T04:53:22Z",
+  "release_tag": "proof-SjogrensUKBPPPProteomeMR",
+  "tar_name": "SjogrensUKBPPPProteomeMR_genetics_bundle.tar.xz"
+}

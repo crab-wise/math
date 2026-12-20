@@ -1,6 +1,13 @@
 # All problems
 
-6 problems solved so far.
+7 problems solved so far.
+
+## Unbiased Proteome-Wide Plasma cis-pQTL Mendelian Randomization, Cross-Biobank Replication & Salivary Colocalization in Sjogren's Disease (UKB-PPP 2,045 Proteins -> FinnGen R12 + MVP) (`SjogrensUKBPPPProteomeMR`)
+
+- Problem: Unbiased Proteome-Wide Plasma cis-pQTL Mendelian Randomization, Cross-Biobank Replication & Salivary Colocalization in Sjogren's Disease (UKB-PPP 2,045 Proteins -> FinnGen R12 + MVP)
+- Source: UKB-PPP Sun et al. Nature 2023 (n=54,219, ST10/ST14/ST15) + FinnGen R12 M13_SJOGREN + MVP EUR GCST90478853 + EBI eQTL Catalogue GTEx v8 Salivary/Blood + Open Targets MONDO_0010030 (https://doi.org/10.1038/s41586-023-06592-6)
+- Outcome: audited_unbiased_genetic_screen (4-page PDF)
+- Links: [folder](https://github.com/crab-wise/math/tree/main/preprints/SjogrensUKBPPPProteomeMR) | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/SjogrensUKBPPPProteomeMR/paper.pdf) | [verifier/](https://github.com/crab-wise/math/tree/main/preprints/SjogrensUKBPPPProteomeMR/verifier) | [release](https://github.com/crab-wise/math/releases/tag/proof-SjogrensUKBPPPProteomeMR) | [SjogrensUKBPPPProteomeMR_genetics_bundle.tar.xz](https://github.com/crab-wise/math/releases/download/proof-SjogrensUKBPPPProteomeMR/SjogrensUKBPPPProteomeMR_genetics_bundle.tar.xz)
 
 ## Formal Z3/SMT Consistency Synthesis & Universal Combination-Therapy Inference Across 10 Phase 2/3 Sjogren's Clinical Trials (54-Node IFN-BAFF-CD40-BTK-FcRn-JAK-Epithelial Network) (`SjogrensClinicalSynthesisZ3`)
 

@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-20T04:02:07Z",
+  "build_ok": true,
+  "solved": true,
+  "direction": "audited_unbiased_genetic_screen",
+  "spec_sha256_ok": true,
+  "actual_spec_sha256": "9ed7acc18f9e704ac5fe75f720524660efa250547831c1d810ccd2bad665abbe",
+  "progress_count": 6,
+  "progress_label": "audit checks",
+  "incomplete_count": 0,
+  "incomplete_label": "failed checks",
+  "forbidden_hits": [],
+  "certificates": [
+    "/home/exedev/verifier-hub/loops/astra-lean-math-loop-1/categories/sjogrens_genetics/work/SjogrensUKBPPPProteomeMR/attempt/results.json"
+  ],
+  "metrics": {
+    "exposures_tested": 1765,
+    "unique_genes_tested": 1765,
+    "tissues_or_celltypes": 1,
+    "total_instruments": 1766,
+    "checks_passed": 6
+  },
+  "output_tail": "[\n  {\n    \"check\": \"data_provenance_sha256\",\n    \"ok\": true,\n    \"files_verified\": 178\n  },\n  {\n    \"check\": \"independent_mr_steiger_mhc_fdr\",\n    \"ok\": true,\n    \"exposures_verified\": 1765,\n    \"unique_genes\": 1765,\n    \"tissues_or_celltypes\": 1,\n    \"total_instruments\": 1766,\n    \"fdr_lt_0_05\": 9,\n    \"steiger_pass_count\": 1765,\n    \"mhc_flagged\": 21\n  },\n  {\n    \"check\": \"cross_biobank_replication_mr\",\n    \"ok\": true,\n    \"replicated_verified\": 1829\n  },\n  {\n    \"check\": \"wakefield_abf_coloc\",\n    \"ok\": true,\n    \"loci_verified\": 63\n  },\n  {\n    \"check\": \"opentargets_druggability_and_clinical_audit\",\n    \"ok\": true,\n    \"targets_audited\": 22\n  },\n  {\n    \"check\": \"scientific_honesty_note\",\n    \"ok\": true\n  }\n]",
+  "elapsed_sec": 7.53,
+  "error": ""
+}

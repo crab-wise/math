@@ -1,0 +1,266 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathtools,graphicx,booktabs,xcolor,caption}
+\usepackage[letterpaper,hmargin=0.9in,top=0.83in,bottom=0.78in,headsep=13pt]{geometry}
+\usepackage{hyperref}
+\definecolor{ink}{RGB}{24,78,96}
+\hypersetup{colorlinks=true,allcolors=ink,
+  pdftitle={Proteome-wide Mendelian randomization of plasma proteins in Sj\"ogren's disease across two biobanks}}
+\captionsetup{font=small,labelfont={bf,color=ink},labelsep=period,
+  width=0.94\linewidth,skip=5pt}
+\setlength{\intextsep}{11pt}
+\newcommand{\pp}{\mathrm{PP.H4}}
+\newcommand{\sj}{Sj\"ogren's}
+\newcommand{\topic}[1]{\par\smallskip\noindent\textbf{#1.}\enspace\ignorespaces}
+\raggedbottom
+
+\title[Plasma proteins and Sj\"ogren's disease in FinnGen and MVP]
+  {Proteome-wide Mendelian randomization of plasma proteins\\
+   in Sj\"ogren's disease across two biobanks}
+
+\begin{document}
+\begin{abstract}
+We tested 1,765 plasma targets for association with \sj{} disease in FinnGen
+using cis-pQTL instruments from UK Biobank. At a 5\% false discovery rate,
+eight hits lay in the major histocompatibility complex and only CAMKK1 lay
+outside it ($q=0.00596$). None replicated in the Million Veteran Program,
+where the CAMKK1 estimate changed sign. Across 63 comparisons with GTEx
+expression in minor salivary gland or whole blood, the highest posterior
+probability of a shared causal variant was 0.487.
+\end{abstract}
+\maketitle
+
+\section{Study design and statistical methods}
+\topic{Exposures and outcomes}
+The UK Biobank Pharma Proteomics Project (UKB-PPP) enrolled 54,219 participants,
+with up to 52,363 in the combined genetic analysis~\cite{sun}.
+Supplementary Table~10 (ST10) contained 2,060 cis protein quantitative trait
+locus (pQTL) associations linking 2,045 distinct variants to 2,058 assay
+targets. The overlapping ST15 sample added no target symbols. We screened
+all eligible assays without preselecting genes. Discovery used
+FinnGen R12 \href{https://r12.finngen.fi/pheno/M13_SJOGREN}{M13\_SJOGREN}
+(3,309 cases and 484,260 controls). Independent replication used the European
+ancestry Million Veteran Program (MVP) sicca syndrome study,
+\href{https://www.ebi.ac.uk/gwas/studies/GCST90478853}{GCST90478853}
+(phecode 709.2, 1,080 cases and 448,272 controls).
+
+\topic{Instruments}
+For each variant, let $P_X$ be the protein-association $P$-value and $x$
+the protein effect with standard error $s_X$. We required
+$P_X<1.7\times10^{-11}$ and $F=(x/s_X)^2\ge10$.
+We required a unique match on GRCh38 chromosome, position and both alleles.
+Swapping alleles reversed the outcome sign and complemented the frequency.
+Aligned effect allele frequencies had to differ by at most 0.10.
+Strand complements required a unique single nucleotide variant with matching
+rsID. Palindromes required both minor allele frequencies below 0.42 and
+closer agreement in the chosen orientation.
+
+We flagged the major histocompatibility complex (MHC, chromosome 6, 25--34 Mb).
+For each assay, we flagged protein-altering variants (PAVs) and linked leads
+using cis coding annotations, ST14 and ST17 credible sets. Sun et al.~\cite{sun}
+reported a linkage threshold of $r^2>0.8$. We used all ST14 matches, including
+three below that threshold.
+
+\topic{Two-sample Mendelian randomization (MR)}
+For each instrument $i$, let $x_i$ be the protein effect and $y_i$ the
+aligned disease log odds ratio with standard error $s_i$. The estimated
+disease log odds ratio per assay unit, $\hat\theta$, minimizes
+$Q(t)=\sum_i(y_i-tx_i)^2/s_i^2$. Setting $Q'(t)=0$ gives
+\[
+ D=\sum_i x_i^2/s_i^2,\qquad
+ \hat\theta=\frac{\sum_i x_i y_i/s_i^2}{D}.
+\]
+One instrument gives the Wald ratio $y/x$ with standard error $s/|x|$.
+Only EBI3/IL27 had two instruments, leaving one residual degree of freedom.
+For this assay, we multiplied the fixed-effect variance $1/D$ by the
+residual mean square $Q(\hat\theta)$ only if it exceeded 1. Thus
+$\operatorname{se}(\hat\theta)=\sqrt{\max\{1,Q(\hat\theta)\}/D}$.
+We recovered missing MVP standard errors by dividing the width of the
+log odds ratio confidence interval by 3.92.
+
+\topic{Multiplicity adjustment}
+Within each biobank, we applied the Benjamini--Hochberg procedure to all
+$m$ two-sided normal MR tests before direction filtering. With $P_{(j)}$
+the $j$th smallest $P$-value, the adjusted value at rank $r$ was
+$q_{(r)}=\min_{r\le j\le m}mP_{(j)}/j$.
+
+\topic{Direction filtering}
+Discovery required $q<0.05$ and the Steiger criterion~\cite{steiger}.
+The instruments had to explain more variance in protein abundance ($X$)
+than in disease status ($Y$), so $R_X^2>R_Y^2$.
+For each trait we computed $R^2=\sum_i z_i^2/(z_i^2+N-2)$ from association
+$z$-scores, with $N_X=52{,}363$ and $N_Y=4ab/(a+b)$ for $a$ cases and $b$ controls.
+Clipping each sum to $[10^{-15},0.999999]$ before comparing traits
+changed no direction decisions.
+For $h$ discoveries, replication required identical instruments, Steiger
+direction in both samples, matching MR signs and $P_{\rm MVP}<0.05/h$.
+
+\topic{Colocalization}
+Independently of the MR results, we prespecified 18 clinical targets
+representing pathways under study for \sj{} treatment. We combined all nine
+testable targets with the 30 eligible FinnGen assays with the smallest MR
+$P$-values. Only CD40 appeared in both lists. Counting it once and excluding
+MICB/MICA, the only assay assigned to two genes, left 37 distinct genes.
+
+We matched FinnGen variants to
+\href{https://www.ebi.ac.uk/eqtl/Studies/}{GTEx v8} expression QTLs in minor
+salivary gland (QTD000276, $n=144$) and whole blood (QTD000356, $n=670$)
+by GRCh38 position and reference and alternate alleles. Each $\pm500$ kb
+window around a lead required at least ten shared variants without
+$P$-value filtering.
+
+We calculated $\pp$, the posterior probability that gene expression and
+disease share a causal variant. For an estimate $b$ with variance $V$,
+a normal effect prior of variance $W$ gives the Wakefield factor~\cite{wakefield}
+\[
+ B=\sqrt{\frac{V}{V+W}}\exp\!\left(\frac{b^2W}{2V(V+W)}\right).
+\]
+Within each window, $i$ and $j$ index shared variants. Let $A_i$ and $B_i$
+be the factors for expression ($W=0.0225$) and disease ($W=0.04$),
+respectively. The weights for neither trait, expression alone, disease
+alone, distinct causal variants and a shared causal variant are~\cite{coloc}
+\[
+ 1,\quad p\sum_i A_i,\quad p\sum_i B_i,\quad
+ p^2\sum_{i\ne j} A_iB_j,\quad p_{12}\sum_i A_iB_i.
+\]
+We divided the last weight by their sum to obtain $\pp$, using $p=10^{-4}$,
+$p_{12}=10^{-5}$ and a support threshold of 0.80.
+
+\section{Genetic findings}
+\noindent
+Of 2,058 targets, 1,765 had harmonized FinnGen instruments
+(1,766 associations, minimum $F=45.37$). All passed Steiger filtering.
+Of 1,829 MVP targets, 1,827 passed. In total, 1,639 passed in both
+biobanks with identical instruments, including all nine FinnGen discoveries
+(Figure~\ref{fig:fig1}).
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.94\linewidth]{figures/fig1.pdf}
+\caption{\textbf{Plasma cis-pQTL MR in FinnGen and MVP.}
+Eight of 21 MHC targets and one of 1,744 non-MHC targets met the
+5\% false discovery rate threshold. Five estimates retained their sign
+in MVP. None met the replication threshold of $P<0.05/9$.}
+\label{fig:fig1}
+\end{figure}
+
+\begin{table}[!ht]
+\caption{Log odds per higher plasma assay unit with nominal 95\% confidence
+intervals. Each row uses the same instrument in both biobanks.}
+\label{tab:hits}
+\centering\small
+\begin{tabular*}{0.94\linewidth}{@{\extracolsep{\fill}}llrr rr@{}}
+\toprule
+ & & \multicolumn{2}{c}{FinnGen R12} & \multicolumn{2}{c}{MVP} \\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Target & Instrument & Estimate (95\% CI) & $P$ & Estimate (95\% CI) & $P$ \\
+\midrule
+HLA-E     & rs2853999  & $ 1.684\;(1.524,1.844)$   & $1.41\times10^{-94}$ & $ 0.371\;(-0.168,0.909)$ & 0.178 \\
+BTN2A1    & rs72843784 & $ 1.080\;(0.865,1.294)$   & $6.11\times10^{-23}$ & $ 0.022\;(-0.386,0.429)$ & 0.917 \\
+LTB       & rs2395470  & $ 1.339\;(1.021,1.656)$   & $1.35\times10^{-16}$ & $-0.212\;(-0.877,0.453)$ & 0.532 \\
+HCG22     & rs2905757  & $-0.482\;(-0.609,-0.355)$ & $1.04\times10^{-13}$ & $ 0.017\;(-0.249,0.282)$ & 0.903 \\
+BTN3A2    & rs9393711  & $-0.295\;(-0.379,-0.212)$ & $3.71\times10^{-12}$ & $-0.067\;(-0.227,0.094)$ & 0.418 \\
+CFB       & rs641153   & $-0.449\;(-0.618,-0.280)$ & $1.87\times10^{-7}$  & $-0.229\;(-0.484,0.026)$ & 0.079 \\
+MICB/MICA & rs1051792  & $ 0.103\;(0.056,0.151)$   & $1.80\times10^{-5}$  & $-0.002\;(-0.097,0.094)$ & 0.975 \\
+\textbf{CAMKK1} & rs753513 & $-0.386\;(-0.566,-0.206)$ & $2.70\times10^{-5}$ & $ 0.093\;(-0.235,0.422)$ & 0.578 \\
+BTN1A1    & rs12202419 & $-0.431\;(-0.646,-0.216)$ & $8.79\times10^{-5}$  & $-0.096\;(-0.579,0.388)$ & 0.698 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\topic{CAMKK1}
+The only non-MHC hit carried no PAV flag. The T allele of rs753513 lowered
+the plasma assay reading by 0.28565 units ($F=1{,}690$) and increased
+FinnGen log odds by 0.11030. The Wald ratio was $0.11030/(-0.28565)=-0.386$.
+The variant explained an estimated 3.13\% of assay variance and 0.134\%
+of variance in FinnGen disease status.
+
+CAMKK1 ranked eighth. Among ranks 9 through 1,765, the smallest
+$mP_{(j)}/j$ was 0.01723 at rank nine. Rank eight therefore attained
+the Benjamini--Hochberg minimum,
+$q_{(8)}=1{,}765(2.7001\times10^{-5})/8=0.00596<0.01723$.
+In MVP the same allele gave log odds $-0.02664$, reversing the ratio.
+Even the smallest MVP $P$ among the nine hits was 0.079
+(CFB, Table~\ref{tab:hits}).
+
+\topic{Sensitivity to exclusions}
+Of 419 PAV-flagged targets, six lay in the MHC, including the two flagged
+hits CFB and MICB/MICA. Recomputing the adjustment without the MHC left
+CAMKK1 alone ($q=0.0471$), as did excluding both MHC and PAV targets
+($q=0.0359$ across 1,331 tests). EIF2AK3 narrowly missed the full-screen
+cutoff ($q=0.05016$). It passed in separate analyses restricted to single
+nucleotide variants or matching rsIDs, but its MVP estimate reversed sign
+($P=0.191$).
+
+\section{Tissue and clinical evidence}
+\noindent
+Of 37 genes considered, 34 yielded salivary gland comparisons and 29
+also yielded blood comparisons. Fourteen of the 63 comparisons lacked the
+index pQTL. Both CAMKK1 windows included rs753513, with $\pp=0.012$
+in gland and 0.023 in blood (Figure~\ref{fig:fig2}).
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.94\linewidth]{figures/fig2.pdf}
+\caption{\textbf{GTEx colocalization and clinical trial phase.}
+The heatmaps show all nine discoveries and the nine of 18 clinical
+targets with FinnGen estimates. Across all 63 comparisons, peak $\pp$
+was 0.116 in gland (ATP6V1G2) and 0.487 in blood (IDUA), both below 0.80.}
+\label{fig:fig2}
+\end{figure}
+
+\topic{Evidence for sharing}
+For IDUA in blood the posterior also assigned 0.382 to expression alone
+and 0.131 to distinct variants. The maximum $\pp$ fell to 0.087 with
+$p_{12}=10^{-6}$ and was 0.492 when restricted to single nucleotide
+variants with frequency differences at most 0.10 under the original priors.
+
+\topic{Druggability and prior reports}
+We checked the top 30 and the 18 clinical targets against
+\href{https://platform.opentargets.org/disease/MONDO_0010030}{Open Targets
+26.09 (MONDO\_0010030)} and Europe PMC. CAMKK1 and METAP2 each had a
+ligand-bound structure and high-quality ligand evidence. IL31RA qualified
+on the strength of antibody evidence from advanced clinical trials.
+Open Targets listed no \sj{} association or drug for CAMKK1.
+For these three targets, we found no matching disease report in
+title and abstract searches, MR or pQTL searches, or seven
+open-access full texts screened for aliases. This search may miss
+supplements. IL31RA ($q=0.0605$) and METAP2 ($q=0.153$) missed discovery.
+
+\topic{Clinical targets}
+Only CD40 ($P=0.000518$, $q=0.065$) and CD40LG ($P=0.00754$, $q=0.391$)
+showed nominal FinnGen associations. CD40 changed sign in MVP ($P=0.614$).
+MVP supplied no chromosome X summary statistics, so we could not test
+CD40LG for replication. The other seven tested targets,
+including BAFF and BAFF receptor, had $q\ge0.93$.
+BTK, FCGRT, IFNAR2, JAK1, TYK2, MS4A1 and SYK were absent from the
+assay panel. CTLA4 lacked a significant cis lead and FinnGen lacked the
+TNF variant. No clinical target met the discovery criterion. These results
+cannot refute clinical benefit.
+
+\section{Methodological limitations}
+\noindent
+Causal interpretation requires relevant instruments independent of confounders
+and acting on disease only through the protein. A single cis variant cannot
+separate mediation from pleiotropy or linkage disequilibrium, especially in
+the MHC. A PAV can change antibody binding without changing abundance.
+Steiger filtering uses approximate effective sample sizes rather than
+liability-scale variance. ICD-10 and phecode definitions of sicca may
+capture different cases from AECG or ACR/EULAR classification. Small
+gland samples, missing variants and the assumption of one causal variant
+per trait limit colocalization power.
+
+\section{Biological questions and validation}
+\noindent
+Whether rs753513 alters CAMKK1 abundance or activity in salivary or immune
+cells remains unknown. Independent clinically classified cohorts, fine
+mapping and orthogonal protein assays should precede perturbation studies
+in these cells. Expression sharing alone cannot establish protein mediation.
+Therapeutic claims require randomized clinical trials.
+
+\begin{thebibliography}{4}
+\bibitem{sun} Sun BB et al. \href{https://doi.org/10.1038/s41586-023-06592-6}{Plasma proteomic associations with genetics and health in the UK Biobank}. \emph{Nature} 622 (2023), 329--338.
+\bibitem{steiger} Hemani G, Tilling K, Davey Smith G. \href{https://doi.org/10.1371/journal.pgen.1007081}{Orienting the causal relationship between imprecisely measured traits using GWAS summary data}. \emph{PLoS Genet} 13 (2017), e1007081.
+\bibitem{wakefield} Wakefield J. \href{https://doi.org/10.1002/gepi.20359}{Bayes factors for genome-wide association studies: comparison with P-values}. \emph{Genet Epidemiol} 33 (2009), 79--86.
+\bibitem{coloc} Giambartolomei C et al. \href{https://doi.org/10.1371/journal.pgen.1004383}{Bayesian test for colocalisation between pairs of genetic association studies using summary statistics}. \emph{PLoS Genet} 10 (2014), e1004383.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "fig1",
+    "pdf": "figures/fig1.pdf",
+    "png": "figures/fig1.png",
+    "title": "Plasma cis-pQTL MR for Sjögren’s disease in FinnGen and MVP",
+    "caption": "At 5% FDR, FinnGen identified 8 MHC hits and one non-MHC hit, CAMKK1 (q = 0.00596), among 1,765 plasma targets. No hit replicated in MVP at P < 0.05/9 with the same effect direction, and CAMKK1 reversed sign (P = 0.578)."
+  },
+  {
+    "id": "fig2",
+    "pdf": "figures/fig2.pdf",
+    "png": "figures/fig2.png",
+    "title": "GTEx colocalization and clinical trial phase",
+    "caption": "Across 63 GTEx expression and FinnGen disease comparisons, the highest PP.H4 was 0.487 for IDUA in whole blood, below the 0.80 threshold. The heatmaps show the 9 MR hits and 9 of 18 pursued clinical targets with FinnGen estimates, alongside the highest Sjögren’s trial phase in Open Targets."
+  }
+]
