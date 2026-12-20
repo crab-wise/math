@@ -11,3 +11,4 @@
 - 2026-12-20: Added `RobeyThreeClassInterval` (proof): [Global Optimality of Linear Interval Classifiers for Three-Class Collinear Gaussians Under ℓ₂ Adversaries](https://github.com/crab-wise/math/tree/main/preprints/RobeyThreeClassInterval)
 - 2026-12-20: Added `RobeyTriangleRobustOpt` (counterexample): [When a constant rule beats the nearest-mean classifier](https://github.com/crab-wise/math/tree/main/preprints/RobeyTriangleRobustOpt)
 - 2026-12-20: Added `CesistaStiefelAltProj` (proof): [Global Convergence of Alternating Projections Between the Stiefel Manifold and Its Tangent Space](https://github.com/crab-wise/math/tree/main/preprints/CesistaStiefelAltProj)
+- 2026-12-20: Added `BernsteinStiefelDualRate` (proof): [Strong Convexity and Linear Convergence Rate of Manifold Muon Dual Ascent on the Stiefel Manifold](https://github.com/crab-wise/math/tree/main/preprints/BernsteinStiefelDualRate)

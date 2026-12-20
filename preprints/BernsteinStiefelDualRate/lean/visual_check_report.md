@@ -1,0 +1,3 @@
+VISUAL_CHECK: PASS
+
+The left panel correctly plots the Hessian eigenvalues \(4/s\) and \(4/s^3\), with \(s=\sqrt{1+a^2}\), attaining Lean’s `curvatureBound` for \(B=I_2\). The right panel accurately depicts `LinearRate` at \(a=3/4\), including both minima and the open endpoint limits. The verifier passed independently computed rational Hessian checks at all 241 samples and validated the rate vertices and bounds. The caption, legend, formulas, and surrounding prose agree with the formal statements and rendered curves. All four PDF pages are legible, with no overlapping text, clipped elements, or broken floats.

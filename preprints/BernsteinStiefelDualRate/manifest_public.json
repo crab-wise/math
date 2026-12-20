@@ -1,0 +1,23 @@
+{
+  "id": "tml-bernstein-stiefel-dual-rate",
+  "slug": "BernsteinStiefelDualRate",
+  "title": "Strong Convexity and Linear Convergence Rate of Manifold Muon Dual Ascent on the Stiefel Manifold",
+  "paper_title": "Strong Convexity and Linear Convergence Rate of Manifold Muon Dual Ascent on the Stiefel Manifold",
+  "domain": "Matrix Analysis / Convex Optimization",
+  "subject": "math.OC",
+  "source": "Jeremy Bernstein (Sep 2025), Modular Manifolds, Thinking Machines Lab: Connectionism (https://thinkingmachines.ai/blog/modular-manifolds/, D",
+  "source_url": "https://thinkingmachines.ai/blog/modular-manifolds/",
+  "direction": "positive",
+  "abstract": "Let W have orthonormal columns and suppose (I - WW^T)G has least singular value sigma > 0. Manifold Muon dual ascent converges linearly for every constant step 0 < alpha < sigma/2. The nuclear norm objective has a globally Lipschitz gradient with constant 4/sigma but admits no global quadratic growth bound. At a minimizer, a rotation plane of a skew block of the polar factor gives a dimension-independent lower bound on the local strong convexity modulus. The bound is attained in dimension two. We also identify the sharp local one-step factor from the Hessian spectrum.",
+  "finished_at": "2026-12-20T07:08:03Z",
+  "pdf_pages": 4,
+  "lemma_count": 84,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "statement_sha256": "cd409a902eed953422dfdc8757a365dddacb1913cf9801cb728dcf7e9022be17",
+  "release_tag": "proof-BernsteinStiefelDualRate",
+  "tar_name": "lean_package.tar.gz"
+}

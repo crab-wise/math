@@ -1,0 +1,9 @@
+[
+  {
+    "id": "fig1",
+    "pdf": "figures/fig1.pdf",
+    "png": "figures/fig1.png",
+    "title": "Hessian spectrum and local contraction",
+    "caption": "For B = I and A a two-dimensional skew matrix of spectral norm a, the least Hessian eigenvalue at zero attains the curvature bound 4/(1 + a²)^(3/2). At a = 3/4 the sharp local factor ρ and its upper bound q are shown for 0 < α < 1/2, with open circles at the limits."
+  }
+]

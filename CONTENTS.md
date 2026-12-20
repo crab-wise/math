@@ -1,6 +1,16 @@
 # All problems
 
-11 problems solved so far.
+12 problems solved so far.
+
+## Strong Convexity and Linear Convergence Rate of Manifold Muon Dual Ascent on the Stiefel Manifold (`BernsteinStiefelDualRate`)
+
+- Problem: Strong Convexity and Linear Convergence Rate of Manifold Muon Dual Ascent on the Stiefel Manifold
+- Source: Jeremy Bernstein (Sep 2025), Modular Manifolds, Thinking Machines Lab: Connectionism (https://thinkingmachines.ai/blog/modular-manifolds/, D (https://thinkingmachines.ai/blog/modular-manifolds/)
+- Outcome: proof (4-page PDF, 84 Lean lemmas, 0 sorry)
+- Statement SHA-256: `cd409a902eed953422dfdc8757a365dddacb1913cf9801cb728dcf7e9022be17`
+- Links: [folder](https://github.com/crab-wise/math/tree/main/preprints/BernsteinStiefelDualRate) | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/BernsteinStiefelDualRate/paper.pdf) | [lean/](https://github.com/crab-wise/math/tree/main/preprints/BernsteinStiefelDualRate/lean) | [release](https://github.com/crab-wise/math/releases/tag/proof-BernsteinStiefelDualRate) | [lean_package.tar.gz](https://github.com/crab-wise/math/releases/download/proof-BernsteinStiefelDualRate/lean_package.tar.gz)
+
+Let W have orthonormal columns and suppose (I - WW^T)G has least singular value sigma > 0. Manifold Muon dual ascent converges linearly for every constant step 0 < alpha < sigma/2. The nuclear norm objective has a globally Lipschitz gradient with constant 4/sigma but admits no global quadratic growth bound. At a minimizer, a rotation plane of a skew block of the polar factor gives a dimension-independent lower bound on the local strong convexity modulus. The bound is attained in dimension two. We also identify the sharp local one-step factor from the Hessian spectrum.
 
 ## Global Convergence of Alternating Projections Between the Stiefel Manifold and Its Tangent Space (`CesistaStiefelAltProj`)
 

@@ -1,0 +1,5 @@
+AUDIT: PASS
+
+The Lean statement faithfully captures [Bernstein’s dual iteration](https://docs.modula.systems/algorithms/manifold/stiefel/), with nonvacuous hypotheses and proven minimizer existence. All 11 modules compiled and passed kernel replay using only the three reported axioms. The nontrivial polar decomposition argument establishes global gradient Lipschitz constant \(4/\sigma\), positive local curvature, failure of global quadratic growth, and geometric convergence for \(0<\alpha<\sigma/2\). Sharpness concerns the local modulus and worst-case contraction factor, with potentially faster convergence from the prescribed initialization. I found no exact prior solution across the requested sources, including [Buchanan’s ADMM method](https://sdbuchanan.com/blog/manifold-muon/) and [Skewon](https://arxiv.org/abs/2608.06218), although Google Scholar blocked direct access.
+
+EMAIL_SUMMARY: The Lean proof establishes explicit smoothness and positive local curvature bounds for Manifold Muon, proving geometric convergence for suitable constant step sizes. Independent kernel verification passed, and no exact prior solution was found.

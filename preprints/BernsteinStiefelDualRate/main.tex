@@ -1,0 +1,290 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{microtype}
+\definecolor{inkblue}{RGB}{24,72,120}
+\usepackage[colorlinks=true,linkcolor=inkblue,citecolor=inkblue,urlcolor=inkblue]{hyperref}
+\hypersetup{pdfauthor={Jesse Silver},
+  pdftitle={Strong Convexity and Linear Convergence Rate of Manifold Muon Dual Ascent on the Stiefel Manifold}}
+
+\newtheorem*{theorem}{Theorem}
+\DeclareMathOperator{\tr}{tr}
+\newcommand{\Sym}{\mathcal S_n}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\F}[1]{\lVert #1\rVert_F}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+
+\title[Manifold Muon dual ascent on the Stiefel manifold]
+  {Strong Convexity and Linear Convergence Rate of\\
+   Manifold Muon Dual Ascent on the Stiefel Manifold}
+\author{Jesse Silver}
+
+\begin{document}
+\begin{abstract}
+Let $W$ have orthonormal columns and let $\sigma>0$ be the least singular
+value of $(I-WW^\top)G$. Manifold Muon dual ascent converges linearly for
+every constant step $0<\alpha<\sigma/2$, although the nuclear norm objective
+has no global quadratic growth. At a minimizer, an eigenvalue argument for
+the skew block of the polar factor gives a lower bound on the local strong
+convexity modulus that is attained in dimension two.
+\end{abstract}
+\maketitle
+
+In Bernstein's dual ascent for Manifold Muon~\cite{Bernstein}, the multiplier
+can move the columns of $G$ only within the column space of $W$.
+The fixed perpendicular component controls the step size.
+
+Let $W,G\in\mathbb R^{m\times n}$, $1\le n<m$, with $W^\top W=I$.
+On the space $\Sym$ of real symmetric $n\times n$ matrices we use the
+Frobenius inner product $\ip{H}{J}=\tr(H^\top J)$ and norm $\F{\cdot}$.
+In this normalization dual ascent minimizes
+\[
+  F(\Lambda)=\|G+2W\Lambda\|_*,
+  \qquad \|Y\|_*=\tr\sqrt{Y^\top Y}.
+\]
+Write $N=(I-WW^\top)G$, assume $B=N^\top N\succ0$, and set
+\[
+  \Lambda_0=-\tfrac14(W^\top G+G^\top W),\qquad
+  A=\tfrac12(W^\top G-G^\top W).
+\]
+For $\Lambda=\Lambda_0+Z$ we have $Y=G+2W\Lambda=WX+N$ with $X=A+2Z$.
+Since $W^\top N=0$, we obtain
+\[
+  Y^\top Y=X^\top X+B,\qquad
+  F(\Lambda_0+Z)=f(Z)\coloneqq\tr\sqrt{X^\top X+B}.
+\]
+For $Q=Y(Y^\top Y)^{-1/2}$ we shall prove
+\begin{equation}\label{eq:gradient}
+  \nabla F(\Lambda_0+Z)=\nabla f(Z)=W^\top Q+Q^\top W.
+\end{equation}
+Thus for every real $\alpha$, the updates $\Lambda_{k+1}=\Lambda_k-\alpha\nabla F(\Lambda_k)$
+satisfy $\Lambda_k=\Lambda_0+Z_k$ for all $k\ge0$, where
+$Z_0=0$ and $Z_{k+1}=T_\alpha(Z_k)\coloneqq Z_k-\alpha\nabla f(Z_k)$.
+
+Allow now any real $n\times n$ matrices $A^\top=-A$ and $B=B^\top\succ0$,
+$n\ge1$. With $\|\cdot\|_2$ the spectral norm, put
+\[
+  \sigma=\sqrt{\lambda_{\min}(B)},\qquad
+  \beta=\sqrt{\lambda_{\max}(B)},\qquad a=\|A\|_2,\qquad L=4/\sigma.
+\]
+
+\begin{theorem}
+The function $f$ is convex and $C^\infty$ on $\Sym$, has $L$-Lipschitz
+gradient and attains its minimum. At any minimizer $Z_*$, the Hessian
+$\mathcal H=\nabla^2 f(Z_*)$ on $\Sym$ satisfies
+\begin{equation}\label{eq:mu}
+  \mu\coloneqq\min_{\F{H}=1}\ip{H}{\mathcal H H}
+       \ \ge\ \frac{4\sigma^3}{\beta(\sigma^2+a^2)^{3/2}}>0 .
+\end{equation}
+Here $\mu$ is the supremum of the $c$ for which $f-\tfrac c2\F{\cdot}^2$
+is convex on some open ball about $Z_*$. No $c>0$ gives
+$f(Z)\ge f(Z_*)+\tfrac c2\F{Z-Z_*}^2$ for all $Z$.
+
+For every $0<\alpha<2/L=\sigma/2$,
+\[
+  \rho\coloneqq\|I-\alpha\mathcal H\|_{\op}
+  \ \le\ q\coloneqq\max\{|1-\alpha\mu|,|1-\alpha L|\}<1 .
+\]
+The norm is induced by $\F{\cdot}$, and $\rho$ is the infimum of the $c$
+such that $\F{T_\alpha(Z)-Z_*}\le c\F{Z-Z_*}$ throughout some open ball
+about $Z_*$. For each $\rho<c<1$ there exists $C>0$ with
+$\F{Z_k-Z_*}\le Cc^k$ for all $k\ge0$.
+\end{theorem}
+
+\begin{proof}
+Stack the fixed block $B^{1/2}$ below $X$ and write
+\[
+ M=\begin{pmatrix}X\\B^{1/2}\end{pmatrix}=UP,\qquad
+ P=(X^\top X+B)^{1/2}\succeq\sigma I,\qquad U=MP^{-1}.
+\]
+Then $U^\top U=I$ and the top block of $U$ is $K=XP^{-1}$.
+On all real $n\times n$ matrices the derivative of squaring at $P$ is
+$E\mapsto PE+EP$. By cyclicity of trace,
+\[
+ \ip{E}{PE+EP}=\F{P^{1/2}E}^2+\F{EP^{1/2}}^2 .
+\]
+Since $P^{1/2}$ is invertible, the derivative is injective and hence
+bijective by finite dimensionality. The inverse function theorem gives a
+smooth local inverse of squaring near $P^2$. By continuity of the positive square root,
+for $S\succ0$ near $P^2$ the matrix $S^{1/2}$ lies in the neighborhood
+of $P$ where squaring is one-to-one. Thus the inverse sends $S$ to
+$S^{1/2}$. Composition with the polynomial Gram matrix and trace gives
+$f\in C^\infty$.
+
+Use subscripts for evaluation and write $\Delta M=M_T-M_Z$,
+$\Delta U=U_T-U_Z$. Put
+\[
+ g_Z=K_Z+K_Z^\top,\qquad R(Z,T)=f(T)-f(Z)-\ip{g_Z}{T-Z}.
+\]
+Since $\Delta M=\left(\begin{smallmatrix}2(T-Z)\\0\end{smallmatrix}\right)$, we have
+$\ip{U_Z}{\Delta M}=\ip{g_Z}{T-Z}$. Expanding the square using
+$U_Z^\top U_Z=U_T^\top U_T=I$ and symmetry of $P_T$ gives
+\begin{equation}\label{eq:polar}
+ 2R(Z,T)=2\bigl(\tr P_T-\ip{U_Z}{M_T}\bigr)
+ =\tr\bigl((\Delta U)^\top\Delta U P_T\bigr).
+\end{equation}
+As $P_T\succeq\sigma I$ and $\F{g_T-g_Z}\le2\F{\Delta U}$,
+\[
+ R(Z,T)\ge\tfrac{\sigma}{2}\F{\Delta U}^2
+ \ge\tfrac{\sigma}{8}\F{g_T-g_Z}^2 .
+\]
+Adding both orientations gives
+\[
+ \tfrac{\sigma}{4}\F{g_T-g_Z}^2
+ \le R(Z,T)+R(T,Z)=\ip{g_T-g_Z}{T-Z}
+ \le\F{g_T-g_Z}\F{T-Z}.
+\]
+Thus $g$ is $L$-Lipschitz and $0\le R(Z,T)\le L\F{T-Z}^2$, proving
+$\nabla f(Z)=g_Z$. For $Y=(1-t)Z+tT$, $0\le t\le1$,
+convexity follows from
+$(1-t)f(Z)+tf(T)-f(Y)=(1-t)R(Y,Z)+tR(Y,T)\ge0$. In the Stiefel problem $K=W^\top Q$,
+giving~\eqref{eq:gradient} by translation.
+
+Since $\ip{A}{Z}=0$, comparison of the sum and Euclidean norm of the
+singular values of $M$ gives, with $D_0=\F A^2+\tr B$,
+\[
+ D_0+4\F Z^2=\F M^2\le f(Z)^2\le n\F M^2 .
+\]
+Thus $f(Z)\ge2\F Z$. The minimum on the compact ball $\F Z\le f(0)$
+is global since outside it $f(Z)>f(0)$. Given $c>0$, put
+$\ell=\sqrt{n(D_0+16)}$ and choose $V\in\Sym$ of norm
+$t=\F{Z_*}+2\ell/c+1$, possible since $n\ge1$. Then
+$\F{Z_*+V}\le2t$ and $t\ge1$, so the upper bound gives
+\[
+ f(Z_*+V)\le\ell t<\tfrac c2 t^2\le f(Z_*)+\tfrac c2\F V^2 .
+\]
+
+\smallskip
+\noindent\textit{Curvature at the minimum.}
+Let $\Pi=I-U_ZU_Z^\top$. For $E^\top U_Z=0$ we have
+$E^\top\Delta U P_T=E^\top\Delta M$. Expanding
+$\F{(\Delta U-E)P_T^{1/2}}^2\ge0$ in~\eqref{eq:polar} gives
+\[
+ 2R(Z,T)\ge 2\ip E{\Delta M}-\tr(E^\top E P_T).
+\]
+If $P_T\preceq cI$ with $c>0$, take $E=c^{-1}\Pi\Delta M$.
+Since $\Pi$ is an orthogonal projection and
+$\tr(E^\top E P_T)\le c\F E^2$, this yields
+$\F{\Pi\Delta M}^2\le 2cR(Z,T)$.
+
+Now assume $P_Z\preceq cI$ and $I-K_ZK_Z^\top\succeq dI$.
+For $T=Z+tH$ we have $P_T\preceq c_t I$ with
+$c_t=c+\|P_T-P_Z\|_2\to c$. Hence
+\[
+ 4dt^2\F H^2\le4t^2\tr\bigl(H^\top(I-K_ZK_Z^\top)H\bigr)
+ =\F{\Pi\Delta M}^2\le 2c_tR(Z,T).
+\]
+Divide by $t^2$ and let $t\to0$. For $\phi(t)=f(Z+tH)$,
+l'H\^opital's rule gives
+$2R(Z,T)/t^2\to\lim_{t\to0}(\phi'(t)-\phi'(0))/t=\phi''(0)$.
+Thus
+\begin{equation}\label{eq:projection}
+ \ip H{\nabla^2 f(Z)H}\ge\frac{4d}{c}\F H^2 .
+\end{equation}
+
+At $Z_*$, stationarity gives $K^\top=-K$. Since $KP=X$ and
+$P^2=X^\top X+B$, we have
+\[
+ KP+PK=2A,\qquad D\coloneqq I-K^\top K=I-KK^\top,\qquad PDP=B .
+\]
+Put $p=\sqrt{\sigma^2+a^2}$ and $r=\sigma/p$. Take any unit vector $x$ with
+$Dx=sx$ and suppose $sp^2<\sigma^2$. Since $D=I+K^2$ commutes with $K$,
+$y=Kx$ satisfies $Dy=sy$, $K^\top y=(1-s)x$ and $\|y\|^2=1-s$.
+For $u=x,y$ set $v=P^{-1}u$. Then
+$\sigma^2\|v\|^2\le v^\top Bv=s\|u\|^2$, so $p^2\|v\|^2\le\|u\|^2$.
+Expanding $\|u-pv\|^2\ge0$ gives $p\,u^\top v\le\|u\|^2$. Hence
+\[
+ 0\le(u-pv)^\top P(u-pv)
+ =u^\top Pu-2p\|u\|^2+p^2u^\top v
+ \le u^\top Pu-p\|u\|^2 .
+\]
+Testing $KP+PK=2A$ gives $2y^\top Ax=(1-s)x^\top Px+y^\top Py$.
+Using also $\|py-Ax\|^2\ge0$ and $\|Ax\|\le a$ yields
+\[
+ 2p^2(1-s)\le 2p\,y^\top Ax\le p^2(1-s)+a^2 .
+\]
+This forces $sp^2\ge p^2-a^2=\sigma^2$, a contradiction. Thus
+$D\succeq r^2I$, so $r^2P^2\preceq PDP=B\preceq\beta^2 I$.
+Each eigenvalue of $P$ is therefore at most $\beta/r$.
+Taking $d=r^2$ and $c=\beta/r$ in~\eqref{eq:projection} gives
+$4d/c=4r^3/\beta$, proving~\eqref{eq:mu}.
+
+The unit sphere in $\Sym$ is nonempty and compact, so $\mu$ is attained.
+By restriction to lines, $f-\tfrac c2\F{\cdot}^2$ is convex on an open
+ball exactly when $\nabla^2 f\succeq cI$ there. At $Z_*$ this forces
+$c\le\mu$, and continuity gives such a ball for every $c<\mu$.
+
+\smallskip
+\noindent\textit{The rate.}
+Fix $0<\alpha<2/L$. By symmetry of second derivatives,
+$J=\nabla^2 f(Z)$ is self-adjoint. Convexity makes
+$t\mapsto\ip{\nabla f(Z+tH)}H$ nondecreasing, so its derivative at zero
+is $\ip H{JH}\ge0$. The global Lipschitz bound on $\nabla f$ gives
+$\|J\|_{\op}\le L$ by difference quotients. If $\ip H{JH}\ge b$ for
+every unit $H$, the absolute Rayleigh quotients give
+\[
+ \|DT_\alpha(Z)\|_{\op}
+ =\sup_{\F H=1}|1-\alpha\ip H{JH}|
+ \le\max\{|1-\alpha b|,|1-\alpha L|\}.
+\]
+With $b=0$ this is at most one, so the mean value inequality gives
+nonexpansiveness. At the fixed point $Z_*$ take $b=\mu$.
+Since $0<\alpha\mu\le\alpha L<2$, we get $\rho\le q<1$.
+
+Differentiability at $Z_*$ gives the one-step inequality on some ball
+for every $c>\rho$. Conversely, testing it at $Z_*+tH$, dividing by
+$|t|$ and letting $t\to0$ gives $\F{DT_\alpha(Z_*)H}\le c\F{H}$, so
+$c\ge\rho$.
+
+Fix $\rho<c<1$ and let $\delta>0$ be a radius for this inequality.
+Nonexpansiveness gives $\F{Z_k-Z_*}\le\F{Z_*}$.
+Take $\theta=\min\{1,\delta/(\F{Z_*}+1)\}>0$, so $\theta\F{Z_*}<\delta$.
+The point $Y_k=Z_*+\theta(Z_k-Z_*)$ lies in the ball, so
+\[
+ \F{Z_{k+1}-Z_*}
+ \le \F{Z_k-Y_k}+c\F{Y_k-Z_*}
+ =(1-\theta+\theta c)\F{Z_k-Z_*}.
+\]
+Thus $Z_k\to Z_*$, and from some index $N$ on the factor $c$ itself
+applies. The bound follows by induction with
+\[
+ C=\max\left\{1,\max_{0\le k\le N}c^{-k}\F{Z_k-Z_*}\right\}.\qedhere
+\]
+\end{proof}
+
+\noindent\textit{Equality in dimension two.}
+Let $B=I_2$, $A=a\bigl(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\bigr)$,
+$a\ge0$, and $s=\sqrt{1+a^2}$. At $Z=0$ we have $P=sI$ and $K=A/s$,
+so $\nabla f(0)=K+K^\top=0$ and zero minimizes $f$ by convexity.
+Differentiating $P^2=X^\top X+I$ and $KP=X$ along $Z=tH$ at zero gives
+\[
+ \dot P=(HA-AH)/s,\qquad \dot K=2H/s-A(HA-AH)/s^3 .
+\]
+For scalar $H$ the commutator vanishes, while for traceless symmetric
+$H$ one has $HA=-AH$. Thus $\mathcal H H=\dot K+\dot K^\top$ equals
+$4H/s$ and $4H/s^3$, respectively. Figure~\ref{fig:fig1} compares the
+resulting local factor with $q$. The orbit from zero is constant.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/fig1.pdf}
+\caption{For $B=I_2$ the least curvature $4/(1+a^2)^{3/2}$ attains
+\eqref{eq:mu}. At $a=3/4$ the solid curve gives $\rho$ and the dashed
+curve gives $q$ for $0<\alpha<1/2$. Open circles mark the limits.}
+\label{fig:fig1}
+\end{figure}
+
+\noindent The theorem and the Stiefel reduction have been verified in Lean~4.
+
+\begin{thebibliography}{1}
+\raggedright
+\bibitem{Bernstein}
+Jeremy Bernstein, \href{https://thinkingmachines.ai/blog/modular-manifolds/}{\emph{Modular Manifolds}},
+Thinking Machines Lab: Connectionism, September 2025.
+\href{https://doi.org/10.64434/tml.20250926}{doi:10.64434/tml.20250926}.
+\end{thebibliography}
+\end{document}
