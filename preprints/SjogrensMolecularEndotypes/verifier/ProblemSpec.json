@@ -1,0 +1,48 @@
+{
+  "schema_version": "sjogrens_omics_v2",
+  "analysis_mode": "molecular_endotyping",
+  "id": "sj-omics-molecular-endotyping-cross-cohort",
+  "slug": "SjogrensMolecularEndotypes",
+  "title": "Zero-Leakage Cross-Cohort Molecular Endotyping & Clinical-Trial Pathway Stratification Across 793 Blood & Salivary Transcriptomes (Discover GSE140161+GSE51092 -> Held-Out GSE66795, GSE84844 & GSE173808)",
+  "source": "NCBI GEO GSE140161 (French ASSESS, n=351), GSE51092 (OMRF, n=222) -> Held-Out GSE66795 (UKPSSR fatigue, n=160), GSE84844 (ESSDAI/SSA/IgG, n=60), GSE173808 (salivary IHC %CD45/focus score/ESSDAI, n=114) + Open Targets MONDO_0010030",
+  "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140161",
+  "statement": "Repeated Phase 3 trial failures in Sjogren's disease (rituximab, abatacept, tocilizumab) reflect unstratified patient heterogeneity across IFN-driven, B-cell/plasmablast-driven, and IFN-low/symptom-dominant endotypes. Strictly inside discovery whole-blood cohorts GSE140161 (ASSESS, n=351 with anti-SSA/SSB) and GSE51092 (n=222), derive and freeze a 4-axis therapeutic-pathway coordinate model (Type I IFN, B-cell/BAFF-CD40-BTK, T-cell/IFN-gamma, Myeloid/JAK-STAT) and k >= 3 molecular endotype centroids without ever touching held-out data (enforced by physical discovery-only isolation). Assign samples in three strictly held-out cohorts without refitting: GSE66795 (n=160, fatigue strata), GSE84844 (n=60, ESSDAI/anti-SSA/IgG), and GSE173808 (n=114 salivary biopsies, IHC %CD45/focus score/SSA). Certify exact held-out cluster silhouette scores, Kruskal-Wallis & 2,000-permutation p-values for clinical phenotype separation, and endotype-to-therapy mapping (anifrolumab vs ianalumab/telitacicept vs dazodalibep vs remibrutinib vs JAK1) via Open Targets MONDO_0010030.",
+  "discovery_cohorts": [
+    "GSE140161",
+    "GSE51092"
+  ],
+  "heldout_cohorts": [
+    "GSE66795",
+    "GSE84844",
+    "GSE173808"
+  ],
+  "heldout_eval_strata": [
+    "GSE66795",
+    "GSE84844",
+    "GSE173808"
+  ],
+  "required_cohort_min_samples": {
+    "GSE66795": 120,
+    "GSE84844": 30,
+    "GSE173808": 100
+  },
+  "cohort_urls": {
+    "GSE140161_matrix": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE140nnn/GSE140161/matrix/GSE140161_series_matrix.txt.gz",
+    "GSE140161_proc": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE140nnn/GSE140161/suppl/GSE140161_Processed_data.txt.gz",
+    "GSE51092": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE51nnn/GSE51092/matrix/GSE51092_series_matrix.txt.gz",
+    "GSE66795": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE66nnn/GSE66795/matrix/GSE66795_series_matrix.txt.gz",
+    "GSE84844": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE84nnn/GSE84844/matrix/GSE84844_series_matrix.txt.gz",
+    "GSE173808_matrix": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE173nnn/GSE173808/matrix/GSE173808_series_matrix.txt.gz",
+    "GSE173808_counts": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE173nnn/GSE173808/suppl/GSE173808_Raw_gene_counts_matrix.csv.gz"
+  },
+  "comparison_contrast": "cross-cohort molecular endotypes (IFN-I / B-cell / T-cell / Myeloid) and clinical phenotype stratification (ESSDAI, anti-SSA, IgG, fatigue, IHC %CD45)",
+  "published_biomarkers_to_audit": [],
+  "min_audited_biomarkers": 20,
+  "min_endotypes": 3,
+  "min_signature_genes": 24,
+  "n_permutations": 2000,
+  "permutation_seed": 20261219,
+  "opentargets_disease_id": "MONDO_0010030",
+  "require_opentargets": true,
+  "scientific_boundary": "Zero-leakage cross-cohort deconvolution, molecular endotyping, and stratification establish reproducible transcriptional and cellular-composition findings across independent human cohorts; prospective clinical trials and wet-lab perturbation remain required before diagnostic or therapeutic adoption."
+}

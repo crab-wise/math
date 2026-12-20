@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "rc": 0,
+  "elapsed_sec": 54.11,
+  "replay_label": "clean-room zero-leakage replay",
+  "output_tail": "{\"replay_solved\": true, \"errors\": []}",
+  "metrics": {},
+  "error": ""
+}

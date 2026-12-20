@@ -1,0 +1,1226 @@
+{
+  "discovery_sha256": {
+    "GSE140161_series_matrix.txt.gz": "69ae8f70dae0b8b4b847c899835db491c142403df0727fc61df8ff347ef33150",
+    "GSE140161_Processed_data.txt.gz": "ee2cd35f0d289b519dd9c2c7614da619549d278bcdff03dfe8670cd483773fd1",
+    "GSE51092_series_matrix.txt.gz": "1580beb89d959e1a9c9cef21203d38059c3577f86730fc0591c0fc13b5cda3e8",
+    "GPL6884.annot.gz": "8bef75ebe5b7e28bf61cf398a31e28d63d3a9884405a3510f60ac534a0b59abb"
+  },
+  "discovery_cases": {
+    "GSE140161": 351,
+    "GSE51092": 190
+  },
+  "excluded_controls": {
+    "GSE51092": 32
+  },
+  "axes": [
+    "ifn1_score",
+    "bcell_score",
+    "tcell_score",
+    "myeloid_score"
+  ],
+  "genes": [
+    {
+      "symbol": "IFI27",
+      "axis": "ifn1_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "GPD1L",
+        "WDR59",
+        "TNPO2",
+        "STUB1",
+        "EXOSC10",
+        "DDX42",
+        "GOLGA5",
+        "RBM17",
+        "LMF2",
+        "TAX1BP3",
+        "STX5",
+        "SECISBP2",
+        "RPAIN",
+        "CCDC117",
+        "ARID3B",
+        "ABRACL"
+      ]
+    },
+    {
+      "symbol": "IFI44",
+      "axis": "ifn1_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "CNOT11",
+        "DDOST",
+        "ZFP91",
+        "PSMC5",
+        "PIN1",
+        "DGUOK",
+        "FOXN3",
+        "DEF6",
+        "COPS5",
+        "LSM14A",
+        "ERP29",
+        "SEC61A1",
+        "AKAP17A",
+        "SGSM2",
+        "SNRPB",
+        "KCTD12"
+      ]
+    },
+    {
+      "symbol": "IFI44L",
+      "axis": "ifn1_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "PLEKHM2",
+        "AKR1B1",
+        "ROMO1",
+        "XPC",
+        "IFFO1",
+        "DERA",
+        "FOXJ2",
+        "JARID2",
+        "AIP",
+        "SUMO3",
+        "TMEM14B",
+        "CHCHD10",
+        "HMG20B",
+        "EFR3A",
+        "ATP6V0E2",
+        "MARCKSL1"
+      ]
+    },
+    {
+      "symbol": "IFIT1",
+      "axis": "ifn1_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "EMC7",
+        "TSG101",
+        "ASXL2",
+        "AHCYL1",
+        "NECAP2",
+        "NCSTN",
+        "SNRK",
+        "ACAP1",
+        "RNF114",
+        "ARHGAP4",
+        "RAF1",
+        "WDR83OS",
+        "VAMP3",
+        "CD7",
+        "PSMB6",
+        "DDT"
+      ]
+    },
+    {
+      "symbol": "IFIT2",
+      "axis": "ifn1_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "RPL36AL",
+        "GSTK1",
+        "FAM120A",
+        "LASP1",
+        "ANP32B",
+        "ARHGEF18",
+        "NFKBIA",
+        "SLC44A2",
+        "RPS5",
+        "EIF4B",
+        "PLEK",
+        "RNASET2",
+        "SERF2",
+        "FGD3",
+        "SPCS1",
+        "EIF3E"
+      ]
+    },
+    {
+      "symbol": "IFIT3",
+      "axis": "ifn1_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "XRCC6",
+        "CCDC6",
+        "TMED2",
+        "DYNLRB1",
+        "DYRK1A",
+        "UBE4A",
+        "TUBB",
+        "ERCC5",
+        "PSME1",
+        "ITPK1",
+        "LPP",
+        "TNFAIP3",
+        "HBP1",
+        "OXA1L",
+        "SF3A2",
+        "FYN"
+      ]
+    },
+    {
+      "symbol": "ISG15",
+      "axis": "ifn1_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "ARL2BP",
+        "AKR7A2",
+        "POLR3GL",
+        "LSM2",
+        "TMED9",
+        "SLC25A28",
+        "PSMD6",
+        "NXF1",
+        "YARS",
+        "TMEM147",
+        "SDF2",
+        "ZNF787",
+        "TOMM40",
+        "ASH2L",
+        "GID8",
+        "INTS6"
+      ]
+    },
+    {
+      "symbol": "MX1",
+      "axis": "ifn1_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "FGD3",
+        "PLEK",
+        "WAS",
+        "PPP1R18",
+        "GIMAP4",
+        "GNS",
+        "SLC44A2",
+        "HLA-DMB",
+        "RHOG",
+        "SEMA4D",
+        "NFKBIA",
+        "RPS9",
+        "LTB",
+        "CHCHD2",
+        "MYL12B",
+        "LTA4H"
+      ]
+    },
+    {
+      "symbol": "OAS1",
+      "axis": "ifn1_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "USP39",
+        "UQCRC2",
+        "ETV6",
+        "ABI1",
+        "KCTD5",
+        "JMJD1C",
+        "ARF4",
+        "SNAP23",
+        "SKP1",
+        "HMGN2",
+        "CS",
+        "TRIP12",
+        "N4BP2L2",
+        "VKORC1",
+        "RAB5A",
+        "RPN2"
+      ]
+    },
+    {
+      "symbol": "OAS2",
+      "axis": "ifn1_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "HADHB",
+        "TBP",
+        "TMED4",
+        "TSC1",
+        "CDK12",
+        "ZDHHC12",
+        "STK25",
+        "BLCAP",
+        "DPP8",
+        "NUP153",
+        "SP2",
+        "AAR2",
+        "ACO2",
+        "TMEM33",
+        "GADD45B",
+        "NDRG3"
+      ]
+    },
+    {
+      "symbol": "RSAD2",
+      "axis": "ifn1_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "ACTR1A",
+        "GGNBP2",
+        "ANKRD11",
+        "FAF2",
+        "SMAD4",
+        "EWSR1",
+        "CDC123",
+        "DERL1",
+        "MANBA",
+        "CHMP4B",
+        "DDA1",
+        "GLYR1",
+        "VAMP2",
+        "INTS3",
+        "GMPR2",
+        "SMS"
+      ]
+    },
+    {
+      "symbol": "USP18",
+      "axis": "ifn1_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "ZNF436",
+        "ARSK",
+        "CYP2U1",
+        "CDYL2",
+        "KDM4A",
+        "HLCS",
+        "MMAB",
+        "RPP25",
+        "ADH5",
+        "LIMS2",
+        "FSTL3",
+        "BMP1",
+        "REEP6",
+        "ZDHHC23",
+        "IPPK",
+        "STAG3"
+      ]
+    },
+    {
+      "symbol": "CD19",
+      "axis": "bcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "PCCB",
+        "ATG16L1",
+        "COMMD4",
+        "GORASP1",
+        "PEF1",
+        "ZC3HC1",
+        "ZNF324",
+        "CRLS1",
+        "BCL7C",
+        "IARS2",
+        "INTS9",
+        "MRGBP",
+        "SKIV2L",
+        "DHRS4",
+        "FAM214A",
+        "HMCES"
+      ]
+    },
+    {
+      "symbol": "CD79A",
+      "axis": "bcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "GNAS",
+        "CALR",
+        "ARPC2",
+        "EIF4G3",
+        "STT3A",
+        "DMTF1",
+        "TOR1A",
+        "PYCARD",
+        "ST8SIA4",
+        "SRPRA",
+        "ASB8",
+        "ANXA2",
+        "PRKAA1",
+        "G3BP2",
+        "SERBP1",
+        "PLXNC1"
+      ]
+    },
+    {
+      "symbol": "CD79B",
+      "axis": "bcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "SAFB2",
+        "LAMTOR2",
+        "SGSH",
+        "PMPCB",
+        "DENR",
+        "KLHL24",
+        "ELMO2",
+        "ADRM1",
+        "DDX24",
+        "WDR37",
+        "ARPC1A",
+        "MRPL37",
+        "ACLY",
+        "ITPKB",
+        "RBSN",
+        "RAB37"
+      ]
+    },
+    {
+      "symbol": "MS4A1",
+      "axis": "bcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "FARSA",
+        "EXOC4",
+        "OTUB1",
+        "GBF1",
+        "TTYH2",
+        "MRPS18A",
+        "MFAP3",
+        "RNPEPL1",
+        "SUPT6H",
+        "DEDD",
+        "ELAVL1",
+        "TMEM11",
+        "SAP30BP",
+        "ZNF417",
+        "PSMD13",
+        "SNX20"
+      ]
+    },
+    {
+      "symbol": "BANK1",
+      "axis": "bcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "CRELD2",
+        "INTS10",
+        "GMEB2",
+        "NELFCD",
+        "SKIV2L",
+        "ATG16L1",
+        "EDC4",
+        "PCCB",
+        "COMMD1",
+        "SCAF11",
+        "PARL",
+        "DUSP12",
+        "IARS2",
+        "CARD9",
+        "GTPBP4",
+        "BRAT1"
+      ]
+    },
+    {
+      "symbol": "CD40",
+      "axis": "bcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "DOLK",
+        "INO80B",
+        "MLYCD",
+        "HSCB",
+        "CASZ1",
+        "PAOX",
+        "KIF22",
+        "PRADC1",
+        "PSMG3",
+        "GOLGA2",
+        "ARMC6",
+        "IPO4",
+        "PACS2",
+        "ZNF551",
+        "PLCD1",
+        "SLC25A12"
+      ]
+    },
+    {
+      "symbol": "BTK",
+      "axis": "bcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "COPS5",
+        "AKAP17A",
+        "CBX6",
+        "HSBP1",
+        "FOXN3",
+        "LMO4",
+        "DEF6",
+        "RBM25",
+        "AXIN1",
+        "BSDC1",
+        "PSMC5",
+        "EIF3I",
+        "BBX",
+        "PPP3CB",
+        "SYF2",
+        "DDX18"
+      ]
+    },
+    {
+      "symbol": "TNFSF13B",
+      "axis": "bcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "SEMA4D",
+        "CSTB",
+        "PPP1R18",
+        "APBB1IP",
+        "SH3KBP1",
+        "TGFBR2",
+        "TRAM1",
+        "HLA-DMB",
+        "LTA4H",
+        "COX8A",
+        "SLC44A2",
+        "ATP6AP2",
+        "TSC22D3",
+        "FGR",
+        "RHOG",
+        "GNS"
+      ]
+    },
+    {
+      "symbol": "MZB1",
+      "axis": "bcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "PIDD1",
+        "NKAP",
+        "TMEM177",
+        "MSANTD2",
+        "SLC25A4",
+        "POMGNT2",
+        "EFNA4",
+        "DOLPP1",
+        "IFT43",
+        "FNIP2",
+        "MAP2K5",
+        "THUMPD2",
+        "MSANTD3",
+        "ZBTB3",
+        "TUBD1",
+        "TMEM8B"
+      ]
+    },
+    {
+      "symbol": "JCHAIN",
+      "axis": "bcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "LRRC37B",
+        "CSNK2A2",
+        "MCM5",
+        "PRRC1",
+        "MYO5A",
+        "SRSF3",
+        "CLPP",
+        "STX12",
+        "ACSS1",
+        "PQBP1",
+        "SSNA1",
+        "MTX1",
+        "TOMM22",
+        "RMDN3",
+        "COASY",
+        "FAM160A2"
+      ]
+    },
+    {
+      "symbol": "BLK",
+      "axis": "bcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "PYM1",
+        "MUS81",
+        "BRMS1",
+        "TTI2",
+        "PITRM1",
+        "GMEB1",
+        "VEGFB",
+        "DUS3L",
+        "ESRRA",
+        "ZNF816",
+        "NUP54",
+        "ING1",
+        "KCTD2",
+        "INSIG1",
+        "EIF2D",
+        "VPS18"
+      ]
+    },
+    {
+      "symbol": "TNFRSF17",
+      "axis": "bcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "GPR119",
+        "OR11L1",
+        "PUS7",
+        "IFNA10",
+        "SQLE",
+        "CDC14B",
+        "OCRL",
+        "HUS1B",
+        "ANTXR1",
+        "NUDCD2",
+        "CEP41",
+        "ECT2",
+        "RPL39L",
+        "COQ3",
+        "WNT16",
+        "TRIM69"
+      ]
+    },
+    {
+      "symbol": "CD3D",
+      "axis": "tcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "CHFR",
+        "PSMC1",
+        "PPM1M",
+        "SNX17",
+        "NOL7",
+        "PCMT1",
+        "TRIM8",
+        "ATP6AP1",
+        "UQCRFS1",
+        "PLIN3",
+        "ARHGEF3",
+        "CCDC130",
+        "AURKAIP1",
+        "DNAJC8",
+        "RNF7",
+        "SRRT"
+      ]
+    },
+    {
+      "symbol": "CD3E",
+      "axis": "tcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "GNAS",
+        "CALR",
+        "ST8SIA4",
+        "STT3A",
+        "ANXA2",
+        "ARPC2",
+        "DMTF1",
+        "EIF4G3",
+        "TOR1A",
+        "PYCARD",
+        "PLXNC1",
+        "LGALS9",
+        "SRPRA",
+        "ASB8",
+        "SBNO2",
+        "SERBP1"
+      ]
+    },
+    {
+      "symbol": "CD3G",
+      "axis": "tcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "RPUSD3",
+        "DCAF5",
+        "MBOAT1",
+        "OGDH",
+        "YTHDF3",
+        "NDRG3",
+        "MPV17",
+        "VCP",
+        "COPS6",
+        "KIAA0319L",
+        "STK40",
+        "ACO2",
+        "UBAP2L",
+        "ST6GAL1",
+        "SUPT20H",
+        "RBM4"
+      ]
+    },
+    {
+      "symbol": "CD247",
+      "axis": "tcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "CSK",
+        "H2AFZ",
+        "MTCH1",
+        "PPP1R11",
+        "SARAF",
+        "CD81",
+        "ARL6IP1",
+        "PSMB10",
+        "TRABD",
+        "XBP1",
+        "TNFRSF14",
+        "LILRA2",
+        "S100A6",
+        "ARHGEF6",
+        "NDUFB8",
+        "SSU72"
+      ]
+    },
+    {
+      "symbol": "CD2",
+      "axis": "tcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "MAPRE1",
+        "SRSF4",
+        "RAB5B",
+        "ARHGAP30",
+        "MAPKAPK3",
+        "TMEM59",
+        "CNDP2",
+        "GDI2",
+        "SEC11A",
+        "UBXN1",
+        "MYO1G",
+        "NUP214",
+        "ZFAND5",
+        "AKNA",
+        "HDAC1",
+        "BRI3"
+      ]
+    },
+    {
+      "symbol": "CD8A",
+      "axis": "tcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "NECAP2",
+        "AP1M1",
+        "RNF114",
+        "ATRAID",
+        "TSG101",
+        "P4HB",
+        "PAN3",
+        "TPRG1L",
+        "EMC7",
+        "CDKN1B",
+        "RCC2",
+        "VEZF1",
+        "PUM1",
+        "ASXL2",
+        "ARCN1",
+        "ZNFX1"
+      ]
+    },
+    {
+      "symbol": "IL7R",
+      "axis": "tcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "RAB7A",
+        "EIF1",
+        "ATP6V0E1",
+        "UBE2D3",
+        "ADGRE5",
+        "YBX1",
+        "STAT1",
+        "TUBA1C",
+        "CD74",
+        "FCGR2A",
+        "ZFP36",
+        "NAMPT",
+        "GAPDH",
+        "YPEL3",
+        "S100A11",
+        "CD37"
+      ]
+    },
+    {
+      "symbol": "LCK",
+      "axis": "tcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "LPIN2",
+        "AUP1",
+        "ADAM10",
+        "WBP1",
+        "TMEM50A",
+        "HERC3",
+        "UBA3",
+        "CCNDBP1",
+        "BANF1",
+        "OGFRL1",
+        "QPCT",
+        "SERINC3",
+        "HIF1A",
+        "SNRPA",
+        "FAM49A",
+        "TREML2"
+      ]
+    },
+    {
+      "symbol": "IFNG",
+      "axis": "tcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "RAD51",
+        "KCNQ3",
+        "CMYA5",
+        "SERPINI1",
+        "KHDRBS3",
+        "FAM124B",
+        "KCNH8",
+        "ICA1",
+        "AFAP1L2",
+        "PRR16",
+        "COPZ2",
+        "LGALS13",
+        "MAP1A",
+        "PPM1H",
+        "RAPH1",
+        "RSPO2"
+      ]
+    },
+    {
+      "symbol": "CXCL9",
+      "axis": "tcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "FRMD6",
+        "OR5K4",
+        "ZNF536",
+        "PRAMEF10",
+        "PPFIBP1",
+        "CCDC96",
+        "PLAC8L1",
+        "HMGB3",
+        "SORCS3",
+        "ASIC1",
+        "CRH",
+        "OR4D6",
+        "AIFM2",
+        "ZRANB3",
+        "TBX3",
+        "CNTN6"
+      ]
+    },
+    {
+      "symbol": "GBP1",
+      "axis": "tcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "ATF4",
+        "VEZF1",
+        "EGLN2",
+        "TINF2",
+        "ANAPC5",
+        "PARK7",
+        "TCF25",
+        "ARCN1",
+        "PQLC3",
+        "POLR2A",
+        "GLG1",
+        "NDUFB5",
+        "SCPEP1",
+        "P4HB",
+        "PTGES3",
+        "TPRG1L"
+      ]
+    },
+    {
+      "symbol": "CD40LG",
+      "axis": "tcell_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "FBXL6",
+        "BTD",
+        "RAI1",
+        "RRP15",
+        "P4HTM",
+        "ZFP3",
+        "ISCA2",
+        "CHERP",
+        "SLC35A2",
+        "SLC25A42",
+        "TRAF6",
+        "ZFYVE1",
+        "WDR53",
+        "ALDH3A2",
+        "FCRLB",
+        "DCUN1D3"
+      ]
+    },
+    {
+      "symbol": "LYZ",
+      "axis": "myeloid_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "TYROBP",
+        "ALOX5AP",
+        "RPL38",
+        "DAZAP2",
+        "IFITM1",
+        "B2M",
+        "IFITM2",
+        "ITM2B",
+        "HBB",
+        "EEF1A1",
+        "UBB",
+        "PFN1",
+        "HBA1",
+        "FPR1",
+        "OAZ1",
+        "FTL"
+      ]
+    },
+    {
+      "symbol": "FCGR3A",
+      "axis": "myeloid_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "ARRB2",
+        "RNF38",
+        "HNRNPU",
+        "EPB41",
+        "UNC119",
+        "RAC1",
+        "POLR2J",
+        "QKI",
+        "SLC6A6",
+        "VPS13B",
+        "LMAN2",
+        "SLC2A14",
+        "KLF3",
+        "TMEM127",
+        "IDH3G",
+        "FCGR2B"
+      ]
+    },
+    {
+      "symbol": "FCGR1A",
+      "axis": "myeloid_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "NOTCH2",
+        "RAB1A",
+        "MAX",
+        "RAC1",
+        "LAPTM4A",
+        "CRTAP",
+        "ANKRD44",
+        "MED15",
+        "SCAMP2",
+        "PSENEN",
+        "SIGLEC9",
+        "CDIPT",
+        "HNRNPU",
+        "TMEM127",
+        "NR3C1",
+        "KMT2E"
+      ]
+    },
+    {
+      "symbol": "CD14",
+      "axis": "myeloid_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "YWHAB",
+        "ARPC5",
+        "CLIC1",
+        "MYL12A",
+        "ATP6V1B2",
+        "SAT1",
+        "MYL12B",
+        "GBP2",
+        "RHOG",
+        "KLF2",
+        "TKT",
+        "BTF3",
+        "ENO1",
+        "CHCHD2",
+        "RPS6",
+        "GNS"
+      ]
+    },
+    {
+      "symbol": "S100A8",
+      "axis": "myeloid_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "ACTB",
+        "ATP6V1B2",
+        "WBP2",
+        "RPL19",
+        "KLF2",
+        "CCND3",
+        "FCN1",
+        "RPS16",
+        "ARHGDIB",
+        "MYL12A",
+        "KLF6",
+        "RPL18A",
+        "CYBA",
+        "RPS12",
+        "GLIPR2",
+        "RPS19"
+      ]
+    },
+    {
+      "symbol": "S100A9",
+      "axis": "myeloid_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "HLA-B",
+        "SRGN",
+        "HLA-DRA",
+        "RAC2",
+        "LYN",
+        "UBC",
+        "LCP1",
+        "CAP1",
+        "CCNI",
+        "HLA-A",
+        "MSRB1",
+        "RPL18",
+        "UBA52",
+        "LITAF",
+        "YBX3",
+        "GYPC"
+      ]
+    },
+    {
+      "symbol": "LST1",
+      "axis": "myeloid_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "ATP6V0D1",
+        "PRDX6",
+        "MYD88",
+        "CAPNS1",
+        "TBXAS1",
+        "CCND2",
+        "HSD17B11",
+        "HIST1H2AC",
+        "ARPC4",
+        "EIF1B",
+        "LRP10",
+        "CTSB",
+        "TAF10",
+        "NINJ2",
+        "TUBA4A",
+        "PIAS1"
+      ]
+    },
+    {
+      "symbol": "JAK1",
+      "axis": "myeloid_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "H2AFY",
+        "PNPLA6",
+        "COPE",
+        "SUMO2",
+        "INPP5D",
+        "LRMP",
+        "LAT2",
+        "NBEAL2",
+        "MAPK3",
+        "EMC4",
+        "MIDN",
+        "M6PR",
+        "PRR14",
+        "TRAF3IP3",
+        "GNA13",
+        "IL10RA"
+      ]
+    },
+    {
+      "symbol": "JAK2",
+      "axis": "myeloid_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "MANBAL",
+        "MRPL55",
+        "TIAL1",
+        "UNK",
+        "ATXN1L",
+        "MTA1",
+        "COPS7B",
+        "RBBP5",
+        "KDM6A",
+        "CUTC",
+        "LRRFIP2",
+        "CCT6A",
+        "METTL22",
+        "PFKL",
+        "TMEM115",
+        "MAD2L1BP"
+      ]
+    },
+    {
+      "symbol": "STAT3",
+      "axis": "myeloid_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "AATF",
+        "PPP1R14B",
+        "PAFAH1B1",
+        "TRIP12",
+        "BID",
+        "SKP1",
+        "CS",
+        "LPP",
+        "UBALD2",
+        "UBE4A",
+        "TMEM109",
+        "JUNB",
+        "CBFB",
+        "ATP2B4",
+        "NUAK2",
+        "CANX"
+      ]
+    },
+    {
+      "symbol": "SOCS3",
+      "axis": "myeloid_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "ZNF174",
+        "CNNM4",
+        "GPANK1",
+        "DBR1",
+        "DNAJC11",
+        "REPIN1",
+        "ANO9",
+        "SERPINH1",
+        "AURKA",
+        "TMEM87B",
+        "PIP4K2B",
+        "KCTD11",
+        "SPRYD4",
+        "USP30",
+        "USP19",
+        "CA11"
+      ]
+    },
+    {
+      "symbol": "CSF3R",
+      "axis": "myeloid_score",
+      "weight": 0.08333333333333333,
+      "references": [
+        "EMP3",
+        "BCL6",
+        "MXD1",
+        "SELL",
+        "IFNGR2",
+        "SHISA5",
+        "YPEL3",
+        "RHOA",
+        "CD74",
+        "SH3BGRL3",
+        "LAPTM5",
+        "HLA-E",
+        "SMAP2",
+        "ATP6V0C",
+        "UBE2D3",
+        "GNAI2"
+      ]
+    }
+  ],
+  "mean": [
+    0.5678623690696247,
+    0.5276734827479973,
+    0.5492384858287125,
+    0.5450795209488607
+  ],
+  "sd": [
+    0.42511121579093286,
+    0.24067866315252795,
+    0.19798022720292718,
+    0.12044765285414771
+  ],
+  "scoring": "Within each sample take each marker's fraction of measured discovery references below it, giving half credit for ties. Use weighted means over available markers per axis, then subtract the fitted mean and divide by population SD. Choose the nearest Euclidean center, breaking ties in listed order.",
+  "training": "Median over unambiguous probes per symbol. For each marker choose the 16 non-panel genes minimizing summed squared differences of mean within-sample percentile across two discovery platforms plus 0.25 times summed variance. K-means with 30 initializations. Five groups distinguish B-high and B-low states within high IFN and retain myeloid versus T-cell contrasts.",
+  "seed": 20261219,
+  "endotype_centroids": {
+    "E1_IFNlow_myeloid": {
+      "ifn1_score": -1.1252211706834965,
+      "bcell_score": -0.654633415294265,
+      "tcell_score": -0.911183189728492,
+      "myeloid_score": 0.678167776314195
+    },
+    "E2_IFNlow_T": {
+      "ifn1_score": -1.1060529940416899,
+      "bcell_score": -0.35469458714859015,
+      "tcell_score": 0.5189142072676304,
+      "myeloid_score": -0.7335573928809083
+    },
+    "E3_IFNhigh_Blow": {
+      "ifn1_score": 0.6776441291193488,
+      "bcell_score": -0.722062058562821,
+      "tcell_score": -0.4553316188355969,
+      "myeloid_score": 0.5556349775480274
+    },
+    "E4_IFNhigh_B_myeloid": {
+      "ifn1_score": 0.7716921065695617,
+      "bcell_score": 1.0467251571759848,
+      "tcell_score": -0.38702975342252577,
+      "myeloid_score": 0.7641930154360219
+    },
+    "E5_IFNhigh_B_T": {
+      "ifn1_score": 0.8135003130355596,
+      "bcell_score": 0.6626920198581783,
+      "tcell_score": 0.8455560518125186,
+      "myeloid_score": -0.8188642882921476
+    }
+  },
+  "primary_traits": {
+    "GSE66795": "fatigue_ordinal",
+    "GSE84844": "ESSDAI",
+    "GSE173808": "IHC_CD45_percent"
+  },
+  "clinical_population": "Cases with observed outcomes only",
+  "discovery_silhouette": 0.2514069069124372,
+  "discovery_axis_rank": 4,
+  "shared_discovery_symbols": 9483,
+  "discovery_distance_p95": 2.0016234547294802,
+  "discovery_profiles": {
+    "E1_IFNlow_myeloid": {
+      "GSE140161": 66,
+      "GSE51092": 30,
+      "ASSESS_positive_counts": {
+        "antissa status": 13,
+        "antissb status": 6
+      }
+    },
+    "E2_IFNlow_T": {
+      "GSE140161": 77,
+      "GSE51092": 46,
+      "ASSESS_positive_counts": {
+        "antissa status": 16,
+        "antissb status": 4
+      }
+    },
+    "E3_IFNhigh_Blow": {
+      "GSE140161": 60,
+      "GSE51092": 43,
+      "ASSESS_positive_counts": {
+        "antissa status": 47,
+        "antissb status": 24
+      }
+    },
+    "E4_IFNhigh_B_myeloid": {
+      "GSE140161": 59,
+      "GSE51092": 34,
+      "ASSESS_positive_counts": {
+        "antissa status": 45,
+        "antissb status": 33
+      }
+    },
+    "E5_IFNhigh_B_T": {
+      "GSE140161": 89,
+      "GSE51092": 37,
+      "ASSESS_positive_counts": {
+        "antissa status": 80,
+        "antissb status": 48
+      }
+    }
+  }
+}

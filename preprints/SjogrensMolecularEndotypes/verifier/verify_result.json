@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-12-20T04:32:08Z",
+  "build_ok": true,
+  "solved": true,
+  "direction": "audited_molecular_endotyping",
+  "spec_sha256_ok": true,
+  "actual_spec_sha256": "139a6d6339b73faa4e8fa36e61c8f013d5c84d289a3b4dcb9d362c684c28cd51",
+  "progress_count": 5,
+  "progress_label": "audit checks",
+  "incomplete_count": 0,
+  "incomplete_label": "failed checks",
+  "forbidden_hits": [],
+  "certificates": [
+    "/home/exedev/verifier-hub/loops/astra-lean-math-loop-1/categories/sjogrens_omics/work/SjogrensMolecularEndotypes/attempt/results.json"
+  ],
+  "metrics": {
+    "analysis_mode": "molecular_endotyping",
+    "heldout_strata_verified": 3,
+    "signature_genes": 48,
+    "checks_passed": 5
+  },
+  "output_tail": "[\n  {\n    \"check\": \"geo_and_opentargets_provenance_sha256\",\n    \"ok\": true,\n    \"cohorts_verified\": [\n      \"GSE140161\",\n      \"GSE173808\",\n      \"GSE51092\",\n      \"GSE66795\",\n      \"GSE84844\",\n      \"OPENTARGETS\",\n      \"PUBMED\"\n    ]\n  },\n  {\n    \"check\": \"zero_leakage_discovery_isolation\",\n    \"ok\": true,\n    \"signature_genes\": 48\n  },\n  {\n    \"check\": \"independent_heldout_endotyping_and_clinical_perm\",\n    \"ok\": true,\n    \"heldout_cohorts_verified\": 3,\n    \"n_permutations\": 2000\n  },\n  {\n    \"check\": \"opentargets_therapeutic_audit\",\n    \"ok\": true,\n    \"targets_annotated\": 10\n  },\n  {\n    \"check\": \"scientific_honesty_note\",\n    \"ok\": true\n  }\n]",
+  "elapsed_sec": 65.21,
+  "error": ""
+}

@@ -1,6 +1,13 @@
 # All problems
 
-7 problems solved so far.
+8 problems solved so far.
+
+## Zero-Leakage Cross-Cohort Molecular Endotyping & Clinical-Trial Pathway Stratification Across 793 Blood & Salivary Transcriptomes (Discover GSE140161+GSE51092 -> Held-Out GSE66795, GSE84844 & GSE173808) (`SjogrensMolecularEndotypes`)
+
+- Problem: Zero-Leakage Cross-Cohort Molecular Endotyping & Clinical-Trial Pathway Stratification Across 793 Blood & Salivary Transcriptomes (Discover GSE140161+GSE51092 -> Held-Out GSE66795, GSE84844 & GSE173808)
+- Source: NCBI GEO GSE140161 (French ASSESS, n=351), GSE51092 (OMRF, n=222) -> Held-Out GSE66795 (UKPSSR fatigue, n=160), GSE84844 (ESSDAI/SSA/IgG, n=60), GSE173808 (salivary IHC %CD45/focus score/ESSDAI, n=114) + Open Targets MONDO_0010030 (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140161)
+- Outcome: audited_molecular_endotyping (6-page PDF)
+- Links: [folder](https://github.com/crab-wise/math/tree/main/preprints/SjogrensMolecularEndotypes) | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/SjogrensMolecularEndotypes/paper.pdf) | [verifier/](https://github.com/crab-wise/math/tree/main/preprints/SjogrensMolecularEndotypes/verifier) | [release](https://github.com/crab-wise/math/releases/tag/proof-SjogrensMolecularEndotypes) | [SjogrensMolecularEndotypes_omics_bundle.tar.gz](https://github.com/crab-wise/math/releases/download/proof-SjogrensMolecularEndotypes/SjogrensMolecularEndotypes_omics_bundle.tar.gz)
 
 ## Unbiased Proteome-Wide Plasma cis-pQTL Mendelian Randomization, Cross-Biobank Replication & Salivary Colocalization in Sjogren's Disease (UKB-PPP 2,045 Proteins -> FinnGen R12 + MVP) (`SjogrensUKBPPPProteomeMR`)
 

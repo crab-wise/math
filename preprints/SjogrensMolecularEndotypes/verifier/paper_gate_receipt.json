@@ -1,0 +1,18 @@
+{
+  "schema": "astra-paper-gate-receipt/v1",
+  "certified_at": "2026-12-20T05:18:17Z",
+  "slug": "SjogrensMolecularEndotypes",
+  "spec_sha256": "139a6d6339b73faa4e8fa36e61c8f013d5c84d289a3b4dcb9d362c684c28cd51",
+  "final_tex_sha256": "57a30e9e993c3f075b1c7323b2463e81497513c25f57eb511c91c0599ad6c7da",
+  "final_pdf_sha256": "00a5d2b38ab11d4295cf55f8212cb9ea193838ab9753aed12db4178dcbd0925c",
+  "final_figures_sha256": "431780d0f576e670e35d43a48002c8b0ed2f5f8552fb68a78c43d7bf7364dabf",
+  "doublecheck_status": "PASS",
+  "doublecheck_tex_sha256": "57a30e9e993c3f075b1c7323b2463e81497513c25f57eb511c91c0599ad6c7da",
+  "doublecheck_pdf_sha256": "00a5d2b38ab11d4295cf55f8212cb9ea193838ab9753aed12db4178dcbd0925c",
+  "visual_check_status": "PASS",
+  "visual_programmatic_ok": true,
+  "visual_check_figures_sha256": "431780d0f576e670e35d43a48002c8b0ed2f5f8552fb68a78c43d7bf7364dabf",
+  "visual_check_pdf_sha256": "00a5d2b38ab11d4295cf55f8212cb9ea193838ab9753aed12db4178dcbd0925c",
+  "clarity_status": "PASS",
+  "clarity_rounds": 2
+}

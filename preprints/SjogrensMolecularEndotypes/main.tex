@@ -1,0 +1,346 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[letterpaper,hmargin=0.92in,top=0.74in,bottom=0.82in]{geometry}
+\usepackage{graphicx,booktabs,array,xcolor,caption}
+\usepackage{hyperref}
+
+\definecolor{ink}{HTML}{192F43}
+\definecolor{link}{HTML}{176073}
+\hypersetup{colorlinks=true,linkcolor=link,urlcolor=link,
+  pdftitle={Cross-cohort molecular endotyping and trial stratification in Sj\"ogren's disease}}
+\captionsetup{font=small,labelfont={bf,color=ink},labelsep=period,skip=6pt}
+\captionsetup[figure]{width=0.94\textwidth}
+\captionsetup[table]{position=top}
+\DeclareCaptionLabelFormat{continued}{#1~#2 (continued)}
+\setlength{\textfloatsep}{12pt}
+\setlength{\intextsep}{10pt}
+\linespread{1.10}
+\pagestyle{plain}
+\raggedbottom
+\makeatletter
+\renewcommand{\@settitle}{\begin{center}\color{ink}\LARGE\bfseries
+  \@title\par\end{center}}
+\makeatother
+\newcommand{\geo}[1]{\href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE#1}{GSE#1}}
+\newcommand{\topic}[1]{\par\medskip\noindent\textbf{\textcolor{ink}{#1.}}\enspace}
+
+\title[Cross-cohort endotyping in Sj\"ogren's disease]{Cross-cohort molecular endotyping and\\
+  trial stratification in Sj\"ogren's disease}
+
+\begin{document}
+\begin{abstract}
+Using four standardized immune pathway scores, we derived five molecular
+endotypes from 541 blood profiles of patients with Sj\"ogren's disease and
+assigned 334 held-out profiles to the nearest centroid without refitting.
+Of three primary outcomes, only the fraction of salivary gland tissue staining
+for CD45 differed by endotype (72 biopsies from 37 donors, adjusted
+\(q=0.0015\)). Fatigue and systemic disease activity showed little separation
+by blood endotype. In 94 of 114 biopsies, the distance to the nearest blood
+centroid exceeded the discovery cohort's 95th percentile (2.002), limiting
+the evidence for shared biological states across tissues.
+\end{abstract}
+\maketitle
+
+\section{A blood model for five cohorts}
+We derived five endotypes from 541 whole-blood profiles, using only the
+351 French ASSESS cases (\geo{140161}) and the 190 cases among 222 OMRF
+profiles (\geo{51092}). We scored the 32 OMRF controls after fitting.
+An offline refit with access only to discovery data reproduced the marker
+weights, reference genes, scaling constants and centroids exactly.
+
+\topic{Held-out outcomes}
+We reserved 160 UKPSSR blood profiles for ordinal fatigue (\geo{66795})
+and 60 independent blood profiles for the EULAR Sj\"ogren's Syndrome Disease
+Activity Index (ESSDAI, \geo{84844}). In 114 held-out salivary gland biopsies
+(\geo{173808}), the outcome was the
+\href{https://pmc.ncbi.nlm.nih.gov/articles/PMC8291032/}{percentage of tissue area
+staining for CD45} by immunohistochemistry (IHC).
+
+\begin{table}[ht]
+\caption{The four prespecified panels. Each marker has weight \(1/12\) within its panel.}
+\label{tab:panels}
+\centering\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+Pathway & Gene symbols \\
+\midrule
+Type I interferon & IFI27 IFI44 IFI44L IFIT1 IFIT2 IFIT3 ISG15 MX1 OAS1 OAS2 RSAD2 USP18 \\
+B cell & CD19 CD79A CD79B MS4A1 BANK1 CD40 BTK TNFSF13B MZB1 JCHAIN BLK TNFRSF17 \\
+T cell & CD3D CD3E CD3G CD247 CD2 CD8A IL7R LCK IFNG CXCL9 GBP1 CD40LG \\
+Myeloid & LYZ FCGR3A FCGR1A CD14 S100A8 S100A9 LST1 JAK1 JAK2 STAT3 SOCS3 CSF3R \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\topic{Choice of reference genes}
+The 48 markers in Table~\ref{tab:panels} span the type I interferon (IFN),
+B-cell (BAFF/\allowbreak CD40/\allowbreak BTK), T-cell (IFN-\(\gamma\)) and
+myeloid (JAK/\allowbreak STAT) pathways.
+Ranking only these markers and dividing by 49
+would fix the sum of the four panel means at \(48\cdot49/(2\cdot12\cdot49)=2\)
+because midranks preserve the rank sum. The centered scores would therefore
+have rank at most three.
+
+We matched symbols exactly, taking within-sample medians over unambiguous
+array probes or duplicate RNA-seq count rows. In each of the 541 discovery
+cases, we ranked all 9,483 shared genes and divided midranks by 9,484.
+For each gene \(g\) in each cohort \(d\), we computed the mean \(u_{dg}\)
+and population variance \(v_{dg}\) of these scaled ranks.
+
+We sought reference genes with stable ranks and mean ranks close to the
+marker's in both discovery cohorts. We considered only nonpanel genes
+whose symbols start with an uppercase letter followed by one or more
+uppercase letters, digits or hyphens. For each marker \(m\), we chose the
+16 eligible genes \(g\) with the lowest cost
+\[
+  \sum_{d=1}^{2}\bigl[(u_{dg}-u_{dm})^2+v_{dg}/4\bigr].
+\]
+We broke ties by ascending gene symbol. Across the four marker panels,
+we selected 705 distinct reference genes.
+
+\topic{Assignment}
+We assigned a profile only if every axis had at least one measured
+marker--reference pair. Each marker scored the fraction of its measured
+references with lower expression, counting ties as half. We averaged scores
+within panels, rescaling weights to sum to one over markers with at least
+one comparison.
+
+We standardized panel scores using discovery case means and population
+standard deviations (SDs). The resulting matrix had rank four. We fitted
+\(k\)-means with 30 starts (seed 20261219) and ordered the five centroids
+by increasing IFN. We assigned each profile to the nearest centroid by
+Euclidean distance, taking the first in a tie. Only that profile and the
+fixed parameters in Supplementary Table~\ref{tab:assignment} are needed.
+Scoring each held-out profile alone reproduced all 334 batch assignments.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig1.pdf}
+\caption{\textbf{Sj\"ogren's endotypes across blood and salivary cohorts.}
+Points project four-axis assignments onto two axes. Strips show proportions
+among 793 blood profiles and 114 biopsies. The 573 discovery profiles
+from GSE140161 and GSE51092 include 541 cases used for fitting and
+32 controls scored afterward. Dark dots mark trial hypotheses requiring
+at least 0.5 discovery SD on each indicated axis, both B and T for CD40L.
+They convey no estimate of efficacy.}
+\label{fig:fig1}
+\end{figure}
+
+\section{Transfer to independent cohorts}
+E1 and E2 had low IFN scores. Of the three IFN-high groups, E3 had low
+B-cell scores, while E4 and E5 had high B-cell scores and differed on the
+myeloid and T-cell axes (Figure~\ref{fig:fig1}). Each group included at least
+30 cases from each discovery series.
+
+\topic{Distance from the blood model}
+The fatigue cohort retained all 48 markers. Each other cohort retained 47
+because the ESSDAI cohort lacked an unambiguous FCGR3A measurement and
+the biopsies lacked JCHAIN under that symbol. Among the 541 discovery cases,
+the 95th percentile of distance to the nearest centroid was 2.002.
+None of the 220 held-out blood profiles exceeded it, but 94 of 114 biopsies
+did. Of 59 donors, 55 provided both labial and parotid samples. Endotypes
+agreed in 42 of these pairs.
+
+\topic{Silhouette}
+Using Euclidean distances, let \(a\) be a profile's mean distance to the
+other members of its group and \(b\) its smallest mean distance to another
+group. The silhouette is \((b-a)/\max(a,b)\) for nonsingletons and zero
+for singletons. Larger values indicate better separation between groups.
+The mean silhouette was 0.2514 across the 541 discovery cases. Each of the
+three held-out means includes all profiles in that cohort (Table~\ref{tab:tests}).
+
+\topic{Clinical eligibility}
+We tested only cases with observed outcomes. Of 114 biopsies, we excluded
+39 from ACR/EULAR-negative donors. Three of the 75 biopsies from
+ACR/EULAR-positive donors lacked CD45 measurements, leaving 72 biopsies
+from 37 donors. Each rank test required at least two occupied groups and
+a nonconstant outcome.
+
+\topic{Permutation tests}
+For \(n\) observations with outcome midranks \(R_i\), set
+\(r_i=2R_i-(n+1)\). The tie-corrected Kruskal--Wallis statistic is \(n-1\)
+times the ratio of between-group to total rank variation,
+\[
+ H=(n-1)\frac{\sum_j(\sum_{i\in j}r_i)^2/n_j}{\sum_i r_i^2},
+ \qquad n_j=\text{size of occupied group }j .
+\]
+For each trait we reset the seed to 20261219 and permuted ranks 2,000 times.
+For biopsies we exchanged whole donor vectors only among donors with identical
+observed sites, preserving site order. Let \(H^*\) be the statistic for a
+permutation. Since permutations preserve the denominator and group sizes,
+scaling both numerators by the least common multiple of the \(n_j\) gives
+an exact integer comparison of \(H^*\) with \(H\).
+
+\begin{table}[htbp]
+\caption{\textbf{Held-out primary tests.} \(N\) counts all assignments and \(n\)
+counts eligible case profiles. \(P_{\chi^2}\) uses one fewer degree of freedom
+than occupied groups and is descriptive for paired biopsies. We applied
+Benjamini--Hochberg adjustment to the three permutation \(P\) values
+\((1+\#\{H^*\ge H\})/2001\) to obtain \(q\).}
+\label{tab:tests}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+GEO series & Outcome & \(N/n\) & Silhouette & \(H\) & \(P_{\chi^2}\) & Permutation \(P\) & \(q\) \\
+\midrule
+GSE66795 & Fatigue & 160/131 & 0.1851 & 0.2747 & 0.9914 & \(1989/2001\) & 0.9940 \\
+GSE84844 & ESSDAI & 60/30 & 0.1785 & 5.2156 & 0.1567 & \(246/2001\) & 0.1844 \\
+GSE173808 & CD45 (\%) & 114/72 & 0.2141 & 34.2303 & \(6.68\times10^{-7}\) & \(1/2001\) & 0.0015 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\section{Clinical findings and trial hypotheses}
+\topic{Primary outcomes}
+Median fatigue was moderate in every group. For blood ESSDAI, 22 of 30
+cases fell in E5 and none in E1 (Figure~\ref{fig:fig2}). The two
+largest gland groups had median CD45-positive areas of 7.28\% (E1, \(n=37\))
+and 29.24\% (E2, \(n=28\)). Only seven of the 72 eligible case biopsies
+with CD45 measurements fell in E3 to E5.
+The omnibus CD45 test included 35 pairs and two single sites. None of the
+2,000 sampled donor-blocked permutations equaled or exceeded the observed
+\(H\), giving the minimum attainable \(P=1/2001\).
+Restricting to histology groups I to IV retained 70 biopsies and gave the
+same donor-blocked \(P\).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig2.pdf}
+\caption{\textbf{Clinical traits by held-out endotype.}
+Only gland CD45 separated groups among the three primary outcomes
+(72 biopsies from 37 donors, donor-blocked \(q=0.0015\)). Boxes show case
+medians and quartiles. Whiskers extend to observations within 1.5 interquartile
+ranges of the box. Dots denote outliers and diamonds singletons. The top row
+gives adjusted permutation \(q\) values and the bottom row exploratory
+permutation \(P\) values.}
+\label{fig:fig2}
+\end{figure}
+
+\topic{Exploratory outcomes}
+Blood anti-SSA and IgG on the deposited scales gave \(P=0.0295\) and
+\(0.0280\). In the gland cohort, donor-blocked \(P\) was \(1/2001\) for
+focus score, \(0.0195\) for SSA positivity and \(0.0970\) for ESSDAI.
+
+\topic{Trial strata}
+We linked the discovery centroids to
+\href{https://platform.opentargets.org/disease/MONDO_0010030}{Open Targets
+records for Sj\"ogren's disease (MONDO\_0010030)}.
+The IFN rule selected E3 to E5 for anifrolumab. The B-cell rule selected
+E4 and E5 for ianalumab (BAFF receptor), telitacicept (BAFF and APRIL)
+and remibrutinib (BTK). The
+\href{https://pubmed.ncbi.nlm.nih.gov/37932009/}{NCT04035668 report}
+supplied the BTK link. Only E5 met both thresholds for dazodalibep (CD40L).
+The myeloid rule selected E1, E3 and E4 for JAK inhibitors including JAK1
+(upadacitinib or filgotinib). E2 met none of these rules.
+
+\begin{samepage}
+\topic{Confounding}
+Bulk expression mixes cell abundance with activity within cells. CD45 was
+an outcome. No infiltration-adjusted test established which biomarkers
+persisted or disappeared, and no diagnostic AUROC was estimated. Tissue,
+microarray and RNA-seq dynamic range, probe effects, cohort ascertainment
+and immunosuppressive exposure could all shift the scores.\par
+\end{samepage}
+
+\topic{What remains unknown}
+Independent paired blood and gland samples with measured cell fractions
+could test whether the same states occur in both tissues. Perturbing the
+proposed pathways in sorted cells could test mechanism. Prospective randomized
+trials must test treatment-by-endotype interactions before clinical use.
+These associations establish neither benefit nor the causes of past trial failures.
+
+\setcounter{table}{0}
+\renewcommand{\thetable}{S\arabic{table}}
+\begin{table}[!hb]
+\captionsetup{name=Supplementary Table,width=\linewidth}
+\caption{\textbf{Parameters for individual assignment.}
+The mean and population SD refer to the raw panel scores of the 541 discovery
+cases. Rows E1 to E5 give the full-precision centroids in standardized units.}
+\label{tab:assignment}
+\centering
+\linespread{1}\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Parameter & Type I IFN & B cell & T cell & Myeloid \\
+\midrule
+Mean & \(0.5678623690696247\)\phantom{0} & \(0.5276734827479973\)\phantom{0} & \(0.5492384858287125\)\phantom{0} & \(0.5450795209488607\)\phantom{0} \\
+SD & \(0.42511121579093286\) & \(0.24067866315252795\) & \(0.19798022720292718\) & \(0.12044765285414771\) \\
+\midrule
+E1 & \(-1.1252211706834965\)\phantom{0} & \(-0.654633415294265\)\phantom{0}\phantom{0} & \(-0.911183189728492\)\phantom{0}\phantom{0} & \(0.678167776314195\)\phantom{0}\phantom{0} \\
+E2 & \(-1.1060529940416899\)\phantom{0} & \(-0.35469458714859015\) & \(0.5189142072676304\)\phantom{0} & \(-0.7335573928809083\)\phantom{0} \\
+E3 & \(0.6776441291193488\)\phantom{0} & \(-0.722062058562821\)\phantom{0}\phantom{0} & \(-0.4553316188355969\)\phantom{0} & \(0.5556349775480274\)\phantom{0} \\
+E4 & \(0.7716921065695617\)\phantom{0} & \(1.0467251571759848\)\phantom{0} & \(-0.38702975342252577\) & \(0.7641930154360219\)\phantom{0} \\
+E5 & \(0.8135003130355596\)\phantom{0} & \(0.6626920198581783\)\phantom{0} & \(0.8455560518125186\)\phantom{0} & \(-0.8188642882921476\)\phantom{0} \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[p]
+\ContinuedFloat
+\captionsetup{name=Supplementary Table,labelformat=continued,width=\linewidth}
+\caption[]{\textbf{Reference genes for individual assignment.}
+Each marker's 16 reference genes appear in order of increasing selection cost.}
+\centering
+\linespread{1}\fontfamily{qhv}\fontseries{c}\fontsize{9}{12.4}\selectfont
+\setlength{\tabcolsep}{3pt}
+\makebox[\linewidth][c]{%
+\begin{tabular}{@{}l>{\color{ink}\fontseries{bc}\selectfont}ll@{}}
+\toprule
+Panel & Marker & Reference genes \\
+\midrule
+IFN & IFI27 & GPD1L WDR59 TNPO2 STUB1 EXOSC10 DDX42 GOLGA5 RBM17 LMF2 TAX1BP3 STX5 SECISBP2 RPAIN CCDC117 ARID3B ABRACL \\
+ & IFI44 & CNOT11 DDOST ZFP91 PSMC5 PIN1 DGUOK FOXN3 DEF6 COPS5 LSM14A ERP29 SEC61A1 AKAP17A SGSM2 SNRPB KCTD12 \\
+ & IFI44L & PLEKHM2 AKR1B1 ROMO1 XPC IFFO1 DERA FOXJ2 JARID2 AIP SUMO3 TMEM14B CHCHD10 HMG20B EFR3A ATP6V0E2 MARCKSL1 \\
+ & IFIT1 & EMC7 TSG101 ASXL2 AHCYL1 NECAP2 NCSTN SNRK ACAP1 RNF114 ARHGAP4 RAF1 WDR83OS VAMP3 CD7 PSMB6 DDT \\
+ & IFIT2 & RPL36AL GSTK1 FAM120A LASP1 ANP32B ARHGEF18 NFKBIA SLC44A2 RPS5 EIF4B PLEK RNASET2 SERF2 FGD3 SPCS1 EIF3E \\
+ & IFIT3 & XRCC6 CCDC6 TMED2 DYNLRB1 DYRK1A UBE4A TUBB ERCC5 PSME1 ITPK1 LPP TNFAIP3 HBP1 OXA1L SF3A2 FYN \\
+ & ISG15 & ARL2BP AKR7A2 POLR3GL LSM2 TMED9 SLC25A28 PSMD6 NXF1 YARS TMEM147 SDF2 ZNF787 TOMM40 ASH2L GID8 INTS6 \\
+ & MX1 & FGD3 PLEK WAS PPP1R18 GIMAP4 GNS SLC44A2 HLA-DMB RHOG SEMA4D NFKBIA RPS9 LTB CHCHD2 MYL12B LTA4H \\
+ & OAS1 & USP39 UQCRC2 ETV6 ABI1 KCTD5 JMJD1C ARF4 SNAP23 SKP1 HMGN2 CS TRIP12 N4BP2L2 VKORC1 RAB5A RPN2 \\
+ & OAS2 & HADHB TBP TMED4 TSC1 CDK12 ZDHHC12 STK25 BLCAP DPP8 NUP153 SP2 AAR2 ACO2 TMEM33 GADD45B NDRG3 \\
+ & RSAD2 & ACTR1A GGNBP2 ANKRD11 FAF2 SMAD4 EWSR1 CDC123 DERL1 MANBA CHMP4B DDA1 GLYR1 VAMP2 INTS3 GMPR2 SMS \\
+ & USP18 & ZNF436 ARSK CYP2U1 CDYL2 KDM4A HLCS MMAB RPP25 ADH5 LIMS2 FSTL3 BMP1 REEP6 ZDHHC23 IPPK STAG3 \\
+\midrule
+B cell & CD19 & PCCB ATG16L1 COMMD4 GORASP1 PEF1 ZC3HC1 ZNF324 CRLS1 BCL7C IARS2 INTS9 MRGBP SKIV2L DHRS4 FAM214A HMCES \\
+ & CD79A & GNAS CALR ARPC2 EIF4G3 STT3A DMTF1 TOR1A PYCARD ST8SIA4 SRPRA ASB8 ANXA2 PRKAA1 G3BP2 SERBP1 PLXNC1 \\
+ & CD79B & SAFB2 LAMTOR2 SGSH PMPCB DENR KLHL24 ELMO2 ADRM1 DDX24 WDR37 ARPC1A MRPL37 ACLY ITPKB RBSN RAB37 \\
+ & MS4A1 & FARSA EXOC4 OTUB1 GBF1 TTYH2 MRPS18A MFAP3 RNPEPL1 SUPT6H DEDD ELAVL1 TMEM11 SAP30BP ZNF417 PSMD13 SNX20 \\
+ & BANK1 & CRELD2 INTS10 GMEB2 NELFCD SKIV2L ATG16L1 EDC4 PCCB COMMD1 SCAF11 PARL DUSP12 IARS2 CARD9 GTPBP4 BRAT1 \\
+ & CD40 & DOLK INO80B MLYCD HSCB CASZ1 PAOX KIF22 PRADC1 PSMG3 GOLGA2 ARMC6 IPO4 PACS2 ZNF551 PLCD1 SLC25A12 \\
+ & BTK & COPS5 AKAP17A CBX6 HSBP1 FOXN3 LMO4 DEF6 RBM25 AXIN1 BSDC1 PSMC5 EIF3I BBX PPP3CB SYF2 DDX18 \\
+ & TNFSF13B & SEMA4D CSTB PPP1R18 APBB1IP SH3KBP1 TGFBR2 TRAM1 HLA-DMB LTA4H COX8A SLC44A2 ATP6AP2 TSC22D3 FGR RHOG GNS \\
+ & MZB1 & PIDD1 NKAP TMEM177 MSANTD2 SLC25A4 POMGNT2 EFNA4 DOLPP1 IFT43 FNIP2 MAP2K5 THUMPD2 MSANTD3 ZBTB3 TUBD1 TMEM8B \\
+ & JCHAIN & LRRC37B CSNK2A2 MCM5 PRRC1 MYO5A SRSF3 CLPP STX12 ACSS1 PQBP1 SSNA1 MTX1 TOMM22 RMDN3 COASY FAM160A2 \\
+ & BLK & PYM1 MUS81 BRMS1 TTI2 PITRM1 GMEB1 VEGFB DUS3L ESRRA ZNF816 NUP54 ING1 KCTD2 INSIG1 EIF2D VPS18 \\
+ & TNFRSF17 & GPR119 OR11L1 PUS7 IFNA10 SQLE CDC14B OCRL HUS1B ANTXR1 NUDCD2 CEP41 ECT2 RPL39L COQ3 WNT16 TRIM69 \\
+\midrule
+T cell & CD3D & CHFR PSMC1 PPM1M SNX17 NOL7 PCMT1 TRIM8 ATP6AP1 UQCRFS1 PLIN3 ARHGEF3 CCDC130 AURKAIP1 DNAJC8 RNF7 SRRT \\
+ & CD3E & GNAS CALR ST8SIA4 STT3A ANXA2 ARPC2 DMTF1 EIF4G3 TOR1A PYCARD PLXNC1 LGALS9 SRPRA ASB8 SBNO2 SERBP1 \\
+ & CD3G & RPUSD3 DCAF5 MBOAT1 OGDH YTHDF3 NDRG3 MPV17 VCP COPS6 KIAA0319L STK40 ACO2 UBAP2L ST6GAL1 SUPT20H RBM4 \\
+ & CD247 & CSK H2AFZ MTCH1 PPP1R11 SARAF CD81 ARL6IP1 PSMB10 TRABD XBP1 TNFRSF14 LILRA2 S100A6 ARHGEF6 NDUFB8 SSU72 \\
+ & CD2 & MAPRE1 SRSF4 RAB5B ARHGAP30 MAPKAPK3 TMEM59 CNDP2 GDI2 SEC11A UBXN1 MYO1G NUP214 ZFAND5 AKNA HDAC1 BRI3 \\
+ & CD8A & NECAP2 AP1M1 RNF114 ATRAID TSG101 P4HB PAN3 TPRG1L EMC7 CDKN1B RCC2 VEZF1 PUM1 ASXL2 ARCN1 ZNFX1 \\
+ & IL7R & RAB7A EIF1 ATP6V0E1 UBE2D3 ADGRE5 YBX1 STAT1 TUBA1C CD74 FCGR2A ZFP36 NAMPT GAPDH YPEL3 S100A11 CD37 \\
+ & LCK & LPIN2 AUP1 ADAM10 WBP1 TMEM50A HERC3 UBA3 CCNDBP1 BANF1 OGFRL1 QPCT SERINC3 HIF1A SNRPA FAM49A TREML2 \\
+ & IFNG & RAD51 KCNQ3 CMYA5 SERPINI1 KHDRBS3 FAM124B KCNH8 ICA1 AFAP1L2 PRR16 COPZ2 LGALS13 MAP1A PPM1H RAPH1 RSPO2 \\
+ & CXCL9 & FRMD6 OR5K4 ZNF536 PRAMEF10 PPFIBP1 CCDC96 PLAC8L1 HMGB3 SORCS3 ASIC1 CRH OR4D6 AIFM2 ZRANB3 TBX3 CNTN6 \\
+ & GBP1 & ATF4 VEZF1 EGLN2 TINF2 ANAPC5 PARK7 TCF25 ARCN1 PQLC3 POLR2A GLG1 NDUFB5 SCPEP1 P4HB PTGES3 TPRG1L \\
+ & CD40LG & FBXL6 BTD RAI1 RRP15 P4HTM ZFP3 ISCA2 CHERP SLC35A2 SLC25A42 TRAF6 ZFYVE1 WDR53 ALDH3A2 FCRLB DCUN1D3 \\
+\midrule
+Myeloid & LYZ & TYROBP ALOX5AP RPL38 DAZAP2 IFITM1 B2M IFITM2 ITM2B HBB EEF1A1 UBB PFN1 HBA1 FPR1 OAZ1 FTL \\
+ & FCGR3A & ARRB2 RNF38 HNRNPU EPB41 UNC119 RAC1 POLR2J QKI SLC6A6 VPS13B LMAN2 SLC2A14 KLF3 TMEM127 IDH3G FCGR2B \\
+ & FCGR1A & NOTCH2 RAB1A MAX RAC1 LAPTM4A CRTAP ANKRD44 MED15 SCAMP2 PSENEN SIGLEC9 CDIPT HNRNPU TMEM127 NR3C1 KMT2E \\
+ & CD14 & YWHAB ARPC5 CLIC1 MYL12A ATP6V1B2 SAT1 MYL12B GBP2 RHOG KLF2 TKT BTF3 ENO1 CHCHD2 RPS6 GNS \\
+ & S100A8 & ACTB ATP6V1B2 WBP2 RPL19 KLF2 CCND3 FCN1 RPS16 ARHGDIB MYL12A KLF6 RPL18A CYBA RPS12 GLIPR2 RPS19 \\
+ & S100A9 & HLA-B SRGN HLA-DRA RAC2 LYN UBC LCP1 CAP1 CCNI HLA-A MSRB1 RPL18 UBA52 LITAF YBX3 GYPC \\
+ & LST1 & ATP6V0D1 PRDX6 MYD88 CAPNS1 TBXAS1 CCND2 HSD17B11 HIST1H2AC ARPC4 EIF1B LRP10 CTSB TAF10 NINJ2 TUBA4A PIAS1 \\
+ & JAK1 & H2AFY PNPLA6 COPE SUMO2 INPP5D LRMP LAT2 NBEAL2 MAPK3 EMC4 MIDN M6PR PRR14 TRAF3IP3 GNA13 IL10RA \\
+ & JAK2 & MANBAL MRPL55 TIAL1 UNK ATXN1L MTA1 COPS7B RBBP5 KDM6A CUTC LRRFIP2 CCT6A METTL22 PFKL TMEM115 MAD2L1BP \\
+ & STAT3 & AATF PPP1R14B PAFAH1B1 TRIP12 BID SKP1 CS LPP UBALD2 UBE4A TMEM109 JUNB CBFB ATP2B4 NUAK2 CANX \\
+ & SOCS3 & ZNF174 CNNM4 GPANK1 DBR1 DNAJC11 REPIN1 ANO9 SERPINH1 AURKA TMEM87B PIP4K2B KCTD11 SPRYD4 USP30 USP19 CA11 \\
+ & CSF3R & EMP3 BCL6 MXD1 SELL IFNGR2 SHISA5 YPEL3 RHOA CD74 SH3BGRL3 LAPTM5 HLA-E SMAP2 ATP6V0C UBE2D3 GNAI2 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+\end{document}

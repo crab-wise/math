@@ -1,0 +1,1525 @@
+{
+  "status": "completed",
+  "analysis_mode": "molecular_endotyping",
+  "frozen_signature_sha256": "d88f2f436e9f59c07bdcb32d6bb7f412f0a9248d29dfdeb67b6a32d684829ec0",
+  "n_discovery": 573,
+  "n_fit_cases": 541,
+  "n_heldout": 334,
+  "discovery_profiles": {
+    "E1_IFNlow_myeloid": {
+      "GSE140161": 66,
+      "GSE51092": 30,
+      "ASSESS_positive_counts": {
+        "antissa status": 13,
+        "antissb status": 6
+      }
+    },
+    "E2_IFNlow_T": {
+      "GSE140161": 77,
+      "GSE51092": 46,
+      "ASSESS_positive_counts": {
+        "antissa status": 16,
+        "antissb status": 4
+      }
+    },
+    "E3_IFNhigh_Blow": {
+      "GSE140161": 60,
+      "GSE51092": 43,
+      "ASSESS_positive_counts": {
+        "antissa status": 47,
+        "antissb status": 24
+      }
+    },
+    "E4_IFNhigh_B_myeloid": {
+      "GSE140161": 59,
+      "GSE51092": 34,
+      "ASSESS_positive_counts": {
+        "antissa status": 45,
+        "antissb status": 33
+      }
+    },
+    "E5_IFNhigh_B_T": {
+      "GSE140161": 89,
+      "GSE51092": 37,
+      "ASSESS_positive_counts": {
+        "antissa status": 80,
+        "antissb status": 48
+      }
+    }
+  },
+  "primary_analysis": "All samples receive nearest-center assignments and enter Euclidean silhouette estimates. Only observed outcomes from cases enter clinical tests. GSE66795 fatigue uses Low=1, Mid=2, High=3. GSE84844 ro_ssa and igg retain GEO numeric scales. GSE173808 cases are ACR/EULAR positive, with CD45 and focus scores taken from the sampled gland. Gene symbols match exactly after within-sample medians over unambiguous probes or duplicate symbols. RNA-seq uses raw gene counts. No cross-sample recalibration.",
+  "permutation_seed": 20261219,
+  "n_permutations": 2000,
+  "tests": "Tie-corrected Kruskal-Wallis H with asymptotic chi-square p. Reset default_rng per trait and shuffle midranks in GEO order into groups of fixed size in label order. Permutation p = (1 + number at least as extreme)/(1 + draws). Pooled biopsy tests are descriptive. For inference, shuffle donors with the same set of observed glands as whole blocks, preserving site order. Primary BH adjustment covers fatigue, blood ESSDAI and donor-blocked CD45. Secondary and per-site tests are exploratory.",
+  "heldout_endotype_validation": [
+    {
+      "cohort": "GSE66795",
+      "n_samples": 160,
+      "n_cases": 131,
+      "silhouette_score": 0.18510046102691302,
+      "clinical_trait": "fatigue_ordinal",
+      "n_clinical": 131,
+      "n_donors": 131,
+      "group_sizes": {
+        "E1_IFNlow_myeloid": 10,
+        "E2_IFNlow_T": 18,
+        "E3_IFNhigh_Blow": 38,
+        "E4_IFNhigh_B_myeloid": 13,
+        "E5_IFNhigh_B_T": 52
+      },
+      "kruskal_h": 0.2747350061827003,
+      "kruskal_p": 0.9913861944189274,
+      "permutation_ge": 1988,
+      "permutation_p": 0.9940029985007496,
+      "secondary_traits": {},
+      "endotype_profiles": {
+        "E1_IFNlow_myeloid": {
+          "n": 14,
+          "n_cases": 10,
+          "pathway_means": {
+            "ifn1_score": -0.899986868647863,
+            "bcell_score": -0.49368446095294277,
+            "tcell_score": -0.4741955512322071,
+            "myeloid_score": 0.13557100385876988
+          },
+          "case_pathway_means": {
+            "ifn1_score": -0.8800341067773921,
+            "bcell_score": -0.45906014808623824,
+            "tcell_score": -0.5223004032083984,
+            "myeloid_score": 0.1103262229840724
+          },
+          "case_traits": {
+            "fatigue_ordinal": {
+              "n": 10,
+              "mean": 2.2,
+              "median": 2.0,
+              "quartiles": [
+                2.0,
+                2.0
+              ]
+            }
+          }
+        },
+        "E2_IFNlow_T": {
+          "n": 40,
+          "n_cases": 18,
+          "pathway_means": {
+            "ifn1_score": -0.8426664343269925,
+            "bcell_score": -0.3990086054580475,
+            "tcell_score": 0.15379825855072707,
+            "myeloid_score": -0.6784702234739033
+          },
+          "case_pathway_means": {
+            "ifn1_score": -0.6755669154458801,
+            "bcell_score": -0.46843756615430404,
+            "tcell_score": 0.18975162448084923,
+            "myeloid_score": -0.6007236654447627
+          },
+          "case_traits": {
+            "fatigue_ordinal": {
+              "n": 18,
+              "mean": 2.0555555555555554,
+              "median": 2.0,
+              "quartiles": [
+                2.0,
+                2.75
+              ]
+            }
+          }
+        },
+        "E3_IFNhigh_Blow": {
+          "n": 40,
+          "n_cases": 38,
+          "pathway_means": {
+            "ifn1_score": 0.5662785924913482,
+            "bcell_score": -0.5134311393847353,
+            "tcell_score": -0.2529790004940386,
+            "myeloid_score": 0.04337401661043507
+          },
+          "case_pathway_means": {
+            "ifn1_score": 0.5873966472411426,
+            "bcell_score": -0.4996639886684099,
+            "tcell_score": -0.2580500866064548,
+            "myeloid_score": 0.0473757489612473
+          },
+          "case_traits": {
+            "fatigue_ordinal": {
+              "n": 38,
+              "mean": 2.1315789473684212,
+              "median": 2.0,
+              "quartiles": [
+                2.0,
+                2.0
+              ]
+            }
+          }
+        },
+        "E4_IFNhigh_B_myeloid": {
+          "n": 13,
+          "n_cases": 13,
+          "pathway_means": {
+            "ifn1_score": 0.6320136531071202,
+            "bcell_score": 0.5600265988847496,
+            "tcell_score": -0.3286379011720371,
+            "myeloid_score": -0.02877825348585443
+          },
+          "case_pathway_means": {
+            "ifn1_score": 0.6320136531071202,
+            "bcell_score": 0.5600265988847496,
+            "tcell_score": -0.3286379011720371,
+            "myeloid_score": -0.02877825348585443
+          },
+          "case_traits": {
+            "fatigue_ordinal": {
+              "n": 13,
+              "mean": 2.1538461538461537,
+              "median": 2.0,
+              "quartiles": [
+                2.0,
+                2.0
+              ]
+            }
+          }
+        },
+        "E5_IFNhigh_B_T": {
+          "n": 53,
+          "n_cases": 52,
+          "pathway_means": {
+            "ifn1_score": 0.6332583827326301,
+            "bcell_score": 0.11530330603632477,
+            "tcell_score": 0.4471995645971399,
+            "myeloid_score": -0.7306414626220507
+          },
+          "case_pathway_means": {
+            "ifn1_score": 0.648035101572613,
+            "bcell_score": 0.1064148077223939,
+            "tcell_score": 0.44995820811207987,
+            "myeloid_score": -0.7429831675469359
+          },
+          "case_traits": {
+            "fatigue_ordinal": {
+              "n": 52,
+              "mean": 2.0961538461538463,
+              "median": 2.0,
+              "quartiles": [
+                2.0,
+                3.0
+              ]
+            }
+          }
+        }
+      },
+      "missing_markers": [],
+      "min_measured_markers": {
+        "ifn1_score": 12,
+        "bcell_score": 12,
+        "tcell_score": 12,
+        "myeloid_score": 12
+      },
+      "median_measured_pairs": 767,
+      "n_above_discovery_distance_p95": 0,
+      "primary_bh_q": 0.9940029985007496
+    },
+    {
+      "cohort": "GSE84844",
+      "n_samples": 60,
+      "n_cases": 30,
+      "silhouette_score": 0.17848962732810145,
+      "clinical_trait": "ESSDAI",
+      "n_clinical": 30,
+      "n_donors": 30,
+      "group_sizes": {
+        "E2_IFNlow_T": 3,
+        "E3_IFNhigh_Blow": 1,
+        "E4_IFNhigh_B_myeloid": 4,
+        "E5_IFNhigh_B_T": 22
+      },
+      "kruskal_h": 5.215555314632646,
+      "kruskal_p": 0.15667669195921716,
+      "permutation_ge": 245,
+      "permutation_p": 0.12293853073463268,
+      "secondary_traits": {
+        "anti_SSA_GEO": {
+          "n_clinical": 30,
+          "n_donors": 30,
+          "group_sizes": {
+            "E2_IFNlow_T": 3,
+            "E3_IFNhigh_Blow": 1,
+            "E4_IFNhigh_B_myeloid": 4,
+            "E5_IFNhigh_B_T": 22
+          },
+          "kruskal_h": 7.231223744850932,
+          "kruskal_p": 0.0648818913513768,
+          "permutation_ge": 58,
+          "permutation_p": 0.02948525737131434
+        },
+        "IgG_GEO": {
+          "n_clinical": 30,
+          "n_donors": 30,
+          "group_sizes": {
+            "E2_IFNlow_T": 3,
+            "E3_IFNhigh_Blow": 1,
+            "E4_IFNhigh_B_myeloid": 4,
+            "E5_IFNhigh_B_T": 22
+          },
+          "kruskal_h": 7.415774905260894,
+          "kruskal_p": 0.05976250841183182,
+          "permutation_ge": 55,
+          "permutation_p": 0.02798600699650175
+        }
+      },
+      "endotype_profiles": {
+        "E1_IFNlow_myeloid": {
+          "n": 0,
+          "n_cases": 0,
+          "pathway_means": null,
+          "case_pathway_means": null,
+          "case_traits": {
+            "ESSDAI": {
+              "n": 0
+            },
+            "anti_SSA_GEO": {
+              "n": 0
+            },
+            "IgG_GEO": {
+              "n": 0
+            }
+          }
+        },
+        "E2_IFNlow_T": {
+          "n": 20,
+          "n_cases": 3,
+          "pathway_means": {
+            "ifn1_score": -0.39605128031872083,
+            "bcell_score": -0.18431210354692934,
+            "tcell_score": 0.2597792605607734,
+            "myeloid_score": -0.37033545314818267
+          },
+          "case_pathway_means": {
+            "ifn1_score": -0.34014270809511765,
+            "bcell_score": 0.26574900449345806,
+            "tcell_score": 0.30500283234047393,
+            "myeloid_score": -0.058734813640385325
+          },
+          "case_traits": {
+            "ESSDAI": {
+              "n": 3,
+              "mean": 0.0,
+              "median": 0.0,
+              "quartiles": [
+                0.0,
+                0.0
+              ]
+            },
+            "anti_SSA_GEO": {
+              "n": 3,
+              "mean": 1.32192809488736,
+              "median": 1.32192809488736,
+              "quartiles": [
+                1.32192809488736,
+                1.32192809488736
+              ]
+            },
+            "IgG_GEO": {
+              "n": 3,
+              "mean": 9.82613171202765,
+              "median": 9.78135971352466,
+              "quartiles": [
+                9.700789769516074,
+                9.92908765528773
+              ]
+            }
+          }
+        },
+        "E3_IFNhigh_Blow": {
+          "n": 3,
+          "n_cases": 1,
+          "pathway_means": {
+            "ifn1_score": 0.3337005656006105,
+            "bcell_score": -0.42110393209644786,
+            "tcell_score": 0.34884840054794,
+            "myeloid_score": -0.07655553986959472
+          },
+          "case_pathway_means": {
+            "ifn1_score": 0.6024210953532101,
+            "bcell_score": -0.3264366639807359,
+            "tcell_score": 0.4127376570788196,
+            "myeloid_score": 0.025127427438248157
+          },
+          "case_traits": {
+            "ESSDAI": {
+              "n": 1,
+              "mean": 0.0,
+              "median": 0.0,
+              "quartiles": [
+                0.0,
+                0.0
+              ]
+            },
+            "anti_SSA_GEO": {
+              "n": 1,
+              "mean": 5.99095486039699,
+              "median": 5.99095486039699,
+              "quartiles": [
+                5.99095486039699,
+                5.99095486039699
+              ]
+            },
+            "IgG_GEO": {
+              "n": 1,
+              "mean": 10.2934716488381,
+              "median": 10.2934716488381,
+              "quartiles": [
+                10.2934716488381,
+                10.2934716488381
+              ]
+            }
+          }
+        },
+        "E4_IFNhigh_B_myeloid": {
+          "n": 4,
+          "n_cases": 4,
+          "pathway_means": {
+            "ifn1_score": 0.598745586587597,
+            "bcell_score": 0.49522095102720776,
+            "tcell_score": 0.01249025587066535,
+            "myeloid_score": 0.1831553379707988
+          },
+          "case_pathway_means": {
+            "ifn1_score": 0.598745586587597,
+            "bcell_score": 0.49522095102720776,
+            "tcell_score": 0.01249025587066535,
+            "myeloid_score": 0.1831553379707988
+          },
+          "case_traits": {
+            "ESSDAI": {
+              "n": 4,
+              "mean": 2.25,
+              "median": 2.0,
+              "quartiles": [
+                1.75,
+                2.5
+              ]
+            },
+            "anti_SSA_GEO": {
+              "n": 4,
+              "mean": 6.7365532855769885,
+              "median": 7.11759576275806,
+              "quartiles": [
+                6.66442510070831,
+                7.189723947626738
+              ]
+            },
+            "IgG_GEO": {
+              "n": 4,
+              "mean": 10.660416609933451,
+              "median": 10.6611016204448,
+              "quartiles": [
+                10.46098011789485,
+                10.8605381124834
+              ]
+            }
+          }
+        },
+        "E5_IFNhigh_B_T": {
+          "n": 33,
+          "n_cases": 22,
+          "pathway_means": {
+            "ifn1_score": 0.623583115518861,
+            "bcell_score": 0.30756797977402306,
+            "tcell_score": 0.4425754203784453,
+            "myeloid_score": -0.4082878821363257
+          },
+          "case_pathway_means": {
+            "ifn1_score": 0.7254578231233281,
+            "bcell_score": 0.3804108140310232,
+            "tcell_score": 0.4949053907455376,
+            "myeloid_score": -0.40785904113081
+          },
+          "case_traits": {
+            "ESSDAI": {
+              "n": 22,
+              "mean": 2.0,
+              "median": 1.5,
+              "quartiles": [
+                0.0,
+                3.0
+              ]
+            },
+            "anti_SSA_GEO": {
+              "n": 22,
+              "mean": 6.233667874479312,
+              "median": 6.88718763640103,
+              "quartiles": [
+                6.520136506144755,
+                7.07681559705083
+              ]
+            },
+            "IgG_GEO": {
+              "n": 22,
+              "mean": 10.672596760561872,
+              "median": 10.5424489498109,
+              "quartiles": [
+                10.28135276214935,
+                11.041316608112025
+              ]
+            }
+          }
+        }
+      },
+      "missing_markers": [
+        "FCGR3A"
+      ],
+      "min_measured_markers": {
+        "ifn1_score": 12,
+        "bcell_score": 12,
+        "tcell_score": 12,
+        "myeloid_score": 11
+      },
+      "median_measured_pairs": 733,
+      "n_above_discovery_distance_p95": 0,
+      "primary_bh_q": 0.18440779610194902
+    },
+    {
+      "cohort": "GSE173808",
+      "n_samples": 114,
+      "n_cases": 75,
+      "silhouette_score": 0.21410183569707078,
+      "clinical_trait": "IHC_CD45_percent",
+      "n_clinical": 72,
+      "n_donors": 37,
+      "group_sizes": {
+        "E1_IFNlow_myeloid": 37,
+        "E2_IFNlow_T": 28,
+        "E3_IFNhigh_Blow": 2,
+        "E4_IFNhigh_B_myeloid": 1,
+        "E5_IFNhigh_B_T": 4
+      },
+      "kruskal_h": 34.23029934482003,
+      "kruskal_p": 6.683852649333371e-07,
+      "permutation_ge": 0,
+      "permutation_p": 0.0004997501249375312,
+      "donor_block_ge": 0,
+      "donor_block_permutation_p": 0.0004997501249375312,
+      "donors_by_observed_site_pattern": [
+        {
+          "n": 1,
+          "sites": [
+            "labial gland"
+          ]
+        },
+        {
+          "n": 35,
+          "sites": [
+            "labial gland",
+            "parotid gland"
+          ]
+        },
+        {
+          "n": 1,
+          "sites": [
+            "parotid gland"
+          ]
+        }
+      ],
+      "secondary_traits": {
+        "focus_score": {
+          "n_clinical": 74,
+          "n_donors": 38,
+          "group_sizes": {
+            "E1_IFNlow_myeloid": 38,
+            "E2_IFNlow_T": 29,
+            "E3_IFNhigh_Blow": 2,
+            "E4_IFNhigh_B_myeloid": 1,
+            "E5_IFNhigh_B_T": 4
+          },
+          "kruskal_h": 27.76280469764543,
+          "kruskal_p": 1.3932447579301012e-05,
+          "permutation_ge": 0,
+          "permutation_p": 0.0004997501249375312,
+          "donor_block_ge": 0,
+          "donor_block_permutation_p": 0.0004997501249375312,
+          "donors_by_observed_site_pattern": [
+            {
+              "n": 2,
+              "sites": [
+                "labial gland"
+              ]
+            },
+            {
+              "n": 36,
+              "sites": [
+                "labial gland",
+                "parotid gland"
+              ]
+            }
+          ]
+        },
+        "SSA_positive": {
+          "n_clinical": 75,
+          "n_donors": 39,
+          "group_sizes": {
+            "E1_IFNlow_myeloid": 38,
+            "E2_IFNlow_T": 30,
+            "E3_IFNhigh_Blow": 2,
+            "E4_IFNhigh_B_myeloid": 1,
+            "E5_IFNhigh_B_T": 4
+          },
+          "kruskal_h": 13.794808659074594,
+          "kruskal_p": 0.007979574498473968,
+          "permutation_ge": 10,
+          "permutation_p": 0.005497251374312844,
+          "donor_block_ge": 38,
+          "donor_block_permutation_p": 0.019490254872563718,
+          "donors_by_observed_site_pattern": [
+            {
+              "n": 2,
+              "sites": [
+                "labial gland"
+              ]
+            },
+            {
+              "n": 36,
+              "sites": [
+                "labial gland",
+                "parotid gland"
+              ]
+            },
+            {
+              "n": 1,
+              "sites": [
+                "parotid gland"
+              ]
+            }
+          ]
+        },
+        "ESSDAI": {
+          "n_clinical": 75,
+          "n_donors": 39,
+          "group_sizes": {
+            "E1_IFNlow_myeloid": 38,
+            "E2_IFNlow_T": 30,
+            "E3_IFNhigh_Blow": 2,
+            "E4_IFNhigh_B_myeloid": 1,
+            "E5_IFNhigh_B_T": 4
+          },
+          "kruskal_h": 10.008145111674335,
+          "kruskal_p": 0.04029070194748144,
+          "permutation_ge": 38,
+          "permutation_p": 0.019490254872563718,
+          "donor_block_ge": 193,
+          "donor_block_permutation_p": 0.09695152423788106,
+          "donors_by_observed_site_pattern": [
+            {
+              "n": 2,
+              "sites": [
+                "labial gland"
+              ]
+            },
+            {
+              "n": 36,
+              "sites": [
+                "labial gland",
+                "parotid gland"
+              ]
+            },
+            {
+              "n": 1,
+              "sites": [
+                "parotid gland"
+              ]
+            }
+          ]
+        }
+      },
+      "endotype_profiles": {
+        "E1_IFNlow_myeloid": {
+          "n": 73,
+          "n_cases": 38,
+          "pathway_means": {
+            "ifn1_score": -0.8047784843800907,
+            "bcell_score": -1.1516946259377385,
+            "tcell_score": -2.145967862595286,
+            "myeloid_score": -1.7177137498274364
+          },
+          "case_pathway_means": {
+            "ifn1_score": -0.7262753234159122,
+            "bcell_score": -1.0375781602876089,
+            "tcell_score": -2.095848616329814,
+            "myeloid_score": -1.6919933380420427
+          },
+          "case_traits": {
+            "IHC_CD45_percent": {
+              "n": 37,
+              "mean": 9.102162162162161,
+              "median": 7.28,
+              "quartiles": [
+                1.03,
+                15.37
+              ]
+            },
+            "focus_score": {
+              "n": 38,
+              "mean": 0.7973684210526317,
+              "median": 0.95,
+              "quartiles": [
+                0.0,
+                1.2
+              ]
+            },
+            "SSA_positive": {
+              "n": 38,
+              "mean": 0.5789473684210527,
+              "median": 1.0,
+              "quartiles": [
+                0.0,
+                1.0
+              ]
+            },
+            "ESSDAI": {
+              "n": 38,
+              "mean": 4.526315789473684,
+              "median": 3.0,
+              "quartiles": [
+                1.0,
+                6.0
+              ]
+            }
+          }
+        },
+        "E2_IFNlow_T": {
+          "n": 33,
+          "n_cases": 30,
+          "pathway_means": {
+            "ifn1_score": -0.5399938564314319,
+            "bcell_score": -0.059253064338726985,
+            "tcell_score": -1.1867069134455326,
+            "myeloid_score": -1.5732344736198334
+          },
+          "case_pathway_means": {
+            "ifn1_score": -0.5004357292621318,
+            "bcell_score": 0.03518880281594485,
+            "tcell_score": -1.129269219093752,
+            "myeloid_score": -1.5533171913636579
+          },
+          "case_traits": {
+            "IHC_CD45_percent": {
+              "n": 28,
+              "mean": 30.435,
+              "median": 29.240000000000002,
+              "quartiles": [
+                24.0775,
+                39.754999999999995
+              ]
+            },
+            "focus_score": {
+              "n": 29,
+              "mean": 2.5379310344827584,
+              "median": 2.0,
+              "quartiles": [
+                1.3,
+                2.9
+              ]
+            },
+            "SSA_positive": {
+              "n": 30,
+              "mean": 0.9333333333333333,
+              "median": 1.0,
+              "quartiles": [
+                1.0,
+                1.0
+              ]
+            },
+            "ESSDAI": {
+              "n": 30,
+              "mean": 7.333333333333333,
+              "median": 4.0,
+              "quartiles": [
+                2.0,
+                9.0
+              ]
+            }
+          }
+        },
+        "E3_IFNhigh_Blow": {
+          "n": 2,
+          "n_cases": 2,
+          "pathway_means": {
+            "ifn1_score": -0.018739886035397633,
+            "bcell_score": -0.9475383801773031,
+            "tcell_score": -1.8955435994662326,
+            "myeloid_score": -1.6931312714119424
+          },
+          "case_pathway_means": {
+            "ifn1_score": -0.018739886035397633,
+            "bcell_score": -0.9475383801773031,
+            "tcell_score": -1.8955435994662326,
+            "myeloid_score": -1.6931312714119424
+          },
+          "case_traits": {
+            "IHC_CD45_percent": {
+              "n": 2,
+              "mean": 9.625,
+              "median": 9.625,
+              "quartiles": [
+                6.6425,
+                12.6075
+              ]
+            },
+            "focus_score": {
+              "n": 2,
+              "mean": 0.7000000000000001,
+              "median": 0.7000000000000001,
+              "quartiles": [
+                0.5,
+                0.9000000000000001
+              ]
+            },
+            "SSA_positive": {
+              "n": 2,
+              "mean": 1.0,
+              "median": 1.0,
+              "quartiles": [
+                1.0,
+                1.0
+              ]
+            },
+            "ESSDAI": {
+              "n": 2,
+              "mean": 12.0,
+              "median": 12.0,
+              "quartiles": [
+                12.0,
+                12.0
+              ]
+            }
+          }
+        },
+        "E4_IFNhigh_B_myeloid": {
+          "n": 1,
+          "n_cases": 1,
+          "pathway_means": {
+            "ifn1_score": -0.3801649146540154,
+            "bcell_score": 1.0228997884187943,
+            "tcell_score": -1.1045695490035465,
+            "myeloid_score": -0.9580263144570449
+          },
+          "case_pathway_means": {
+            "ifn1_score": -0.3801649146540154,
+            "bcell_score": 1.0228997884187943,
+            "tcell_score": -1.1045695490035465,
+            "myeloid_score": -0.9580263144570449
+          },
+          "case_traits": {
+            "IHC_CD45_percent": {
+              "n": 1,
+              "mean": 90.68,
+              "median": 90.68,
+              "quartiles": [
+                90.68,
+                90.68
+              ]
+            },
+            "focus_score": {
+              "n": 1,
+              "mean": 12.0,
+              "median": 12.0,
+              "quartiles": [
+                12.0,
+                12.0
+              ]
+            },
+            "SSA_positive": {
+              "n": 1,
+              "mean": 1.0,
+              "median": 1.0,
+              "quartiles": [
+                1.0,
+                1.0
+              ]
+            },
+            "ESSDAI": {
+              "n": 1,
+              "mean": 16.0,
+              "median": 16.0,
+              "quartiles": [
+                16.0,
+                16.0
+              ]
+            }
+          }
+        },
+        "E5_IFNhigh_B_T": {
+          "n": 5,
+          "n_cases": 4,
+          "pathway_means": {
+            "ifn1_score": -0.1400316753006288,
+            "bcell_score": 0.8126357793737157,
+            "tcell_score": 0.2411386304199993,
+            "myeloid_score": -1.6023241884939843
+          },
+          "case_pathway_means": {
+            "ifn1_score": -0.0953129853190032,
+            "bcell_score": 0.8238099894352431,
+            "tcell_score": 0.2916925705632077,
+            "myeloid_score": -1.5742172342574736
+          },
+          "case_traits": {
+            "IHC_CD45_percent": {
+              "n": 4,
+              "mean": 36.7425,
+              "median": 29.799999999999997,
+              "quartiles": [
+                24.9725,
+                41.57
+              ]
+            },
+            "focus_score": {
+              "n": 4,
+              "mean": 4.075,
+              "median": 1.6,
+              "quartiles": [
+                1.325,
+                4.35
+              ]
+            },
+            "SSA_positive": {
+              "n": 4,
+              "mean": 1.0,
+              "median": 1.0,
+              "quartiles": [
+                1.0,
+                1.0
+              ]
+            },
+            "ESSDAI": {
+              "n": 4,
+              "mean": 13.0,
+              "median": 11.5,
+              "quartiles": [
+                9.25,
+                15.25
+              ]
+            }
+          }
+        }
+      },
+      "missing_markers": [
+        "JCHAIN"
+      ],
+      "min_measured_markers": {
+        "ifn1_score": 12,
+        "bcell_score": 11,
+        "tcell_score": 12,
+        "myeloid_score": 12
+      },
+      "median_measured_pairs": 745,
+      "n_above_discovery_distance_p95": 94,
+      "total_donors": 59,
+      "paired_donors": 55,
+      "paired_same_assignment": 42,
+      "histology_counts": {
+        "Group IV": 54,
+        "Group I": 33,
+        "Group III": 18,
+        "Group II": 4,
+        "lymph node present": 3,
+        "unclassified": 2
+      },
+      "clinical_tests_per_gland": {
+        "labial gland": {
+          "IHC_CD45_percent": {
+            "n_clinical": 36,
+            "n_donors": 36,
+            "group_sizes": {
+              "E1_IFNlow_myeloid": 18,
+              "E2_IFNlow_T": 16,
+              "E3_IFNhigh_Blow": 1,
+              "E4_IFNhigh_B_myeloid": 1
+            },
+            "kruskal_h": 25.258315811305643,
+            "kruskal_p": 1.3634571903862917e-05,
+            "permutation_ge": 0,
+            "permutation_p": 0.0004997501249375312
+          },
+          "focus_score": {
+            "n_clinical": 38,
+            "n_donors": 38,
+            "group_sizes": {
+              "E1_IFNlow_myeloid": 19,
+              "E2_IFNlow_T": 17,
+              "E3_IFNhigh_Blow": 1,
+              "E4_IFNhigh_B_myeloid": 1
+            },
+            "kruskal_h": 16.108238457589373,
+            "kruskal_p": 0.0010774875487090268,
+            "permutation_ge": 0,
+            "permutation_p": 0.0004997501249375312
+          },
+          "SSA_positive": {
+            "n_clinical": 38,
+            "n_donors": 38,
+            "group_sizes": {
+              "E1_IFNlow_myeloid": 19,
+              "E2_IFNlow_T": 17,
+              "E3_IFNhigh_Blow": 1,
+              "E4_IFNhigh_B_myeloid": 1
+            },
+            "kruskal_h": 6.979716024340779,
+            "kruskal_p": 0.07254710961894284,
+            "permutation_ge": 101,
+            "permutation_p": 0.050974512743628186
+          },
+          "ESSDAI": {
+            "n_clinical": 38,
+            "n_donors": 38,
+            "group_sizes": {
+              "E1_IFNlow_myeloid": 19,
+              "E2_IFNlow_T": 17,
+              "E3_IFNhigh_Blow": 1,
+              "E4_IFNhigh_B_myeloid": 1
+            },
+            "kruskal_h": 4.0092247564655485,
+            "kruskal_p": 0.26046974427753866,
+            "permutation_ge": 468,
+            "permutation_p": 0.23438280859570215
+          }
+        },
+        "parotid gland": {
+          "IHC_CD45_percent": {
+            "n_clinical": 36,
+            "n_donors": 36,
+            "group_sizes": {
+              "E1_IFNlow_myeloid": 19,
+              "E2_IFNlow_T": 12,
+              "E3_IFNhigh_Blow": 1,
+              "E5_IFNhigh_B_T": 4
+            },
+            "kruskal_h": 15.825193614667285,
+            "kruskal_p": 0.0012315015980169904,
+            "permutation_ge": 1,
+            "permutation_p": 0.0009995002498750624
+          },
+          "focus_score": {
+            "n_clinical": 36,
+            "n_donors": 36,
+            "group_sizes": {
+              "E1_IFNlow_myeloid": 19,
+              "E2_IFNlow_T": 12,
+              "E3_IFNhigh_Blow": 1,
+              "E5_IFNhigh_B_T": 4
+            },
+            "kruskal_h": 14.136670548980097,
+            "kruskal_p": 0.0027249015477020435,
+            "permutation_ge": 1,
+            "permutation_p": 0.0009995002498750624
+          },
+          "SSA_positive": {
+            "n_clinical": 37,
+            "n_donors": 37,
+            "group_sizes": {
+              "E1_IFNlow_myeloid": 19,
+              "E2_IFNlow_T": 13,
+              "E3_IFNhigh_Blow": 1,
+              "E5_IFNhigh_B_T": 4
+            },
+            "kruskal_h": 6.639676113360325,
+            "kruskal_p": 0.08431382325285736,
+            "permutation_ge": 105,
+            "permutation_p": 0.05297351324337831
+          },
+          "ESSDAI": {
+            "n_clinical": 37,
+            "n_donors": 37,
+            "group_sizes": {
+              "E1_IFNlow_myeloid": 19,
+              "E2_IFNlow_T": 13,
+              "E3_IFNhigh_Blow": 1,
+              "E5_IFNhigh_B_T": 4
+            },
+            "kruskal_h": 6.136500649757646,
+            "kruskal_p": 0.10515476900699826,
+            "permutation_ge": 193,
+            "permutation_p": 0.09695152423788106
+          }
+        }
+      },
+      "sensitivity_groups_I_to_IV": {
+        "n_clinical": 70,
+        "n_donors": 37,
+        "group_sizes": {
+          "E1_IFNlow_myeloid": 37,
+          "E2_IFNlow_T": 27,
+          "E3_IFNhigh_Blow": 2,
+          "E4_IFNhigh_B_myeloid": 1,
+          "E5_IFNhigh_B_T": 3
+        },
+        "kruskal_h": 36.90554456613979,
+        "kruskal_p": 1.8838413465166926e-07,
+        "permutation_ge": 0,
+        "permutation_p": 0.0004997501249375312,
+        "donor_block_ge": 0,
+        "donor_block_permutation_p": 0.0004997501249375312,
+        "donors_by_observed_site_pattern": [
+          {
+            "n": 3,
+            "sites": [
+              "labial gland"
+            ]
+          },
+          {
+            "n": 33,
+            "sites": [
+              "labial gland",
+              "parotid gland"
+            ]
+          },
+          {
+            "n": 1,
+            "sites": [
+              "parotid gland"
+            ]
+          }
+        ]
+      },
+      "primary_bh_q": 0.0014992503748125937
+    }
+  ],
+  "drug_mapping_rule": "Map a candidate when every indicated axis of the discovery centroid is at least 0.5 discovery SD above its mean. CD40 ligand requires both B and T. Unmatched groups remain unassigned. These are hypotheses for testing treatment-by-endotype interactions, with no inferred efficacy or reversal. Open Targets stages describe disease-specific records and their scores describe gene associations. Neither quantifies therapeutic response.",
+  "drug_target_audit": [
+    {
+      "disease_id": "MONDO_0010030",
+      "drug": "anifrolumab",
+      "drug_id": "CHEMBL2364653",
+      "drug_class": "Type I IFN receptor blockade",
+      "targets": [
+        "IFNAR1"
+      ],
+      "mechanism_source": "Open Targets drug mechanism",
+      "ot_mechanism_targets": [
+        "IFNAR1"
+      ],
+      "ot_max_stage": "PHASE_2",
+      "ot_associations": [
+        {
+          "score": 0.07456182911577233,
+          "target": {
+            "id": "ENSG00000142166",
+            "approvedSymbol": "IFNAR1"
+          }
+        }
+      ],
+      "trial_ids": [
+        "NCT05383677"
+      ],
+      "axes": [
+        "ifn1_score"
+      ],
+      "matched_endotypes": {
+        "E3_IFNhigh_Blow": {
+          "ifn1_score": 0.6776441291193488
+        },
+        "E4_IFNhigh_B_myeloid": {
+          "ifn1_score": 0.7716921065695617
+        },
+        "E5_IFNhigh_B_T": {
+          "ifn1_score": 0.8135003130355596
+        }
+      },
+      "purpose": "trial stratification hypothesis"
+    },
+    {
+      "disease_id": "MONDO_0010030",
+      "drug": "ianalumab",
+      "drug_id": "CHEMBL4594357",
+      "drug_class": "BAFF receptor binding",
+      "targets": [
+        "TNFRSF13C"
+      ],
+      "mechanism_source": "Open Targets drug mechanism",
+      "ot_mechanism_targets": [
+        "TNFRSF13C"
+      ],
+      "ot_max_stage": "PHASE_3",
+      "ot_associations": [
+        {
+          "score": 0.3825785283020951,
+          "target": {
+            "id": "ENSG00000159958",
+            "approvedSymbol": "TNFRSF13C"
+          }
+        }
+      ],
+      "trial_ids": [
+        "NCT02149420",
+        "NCT02495129",
+        "NCT02962895",
+        "NCT05124925",
+        "NCT05349214",
+        "NCT05350072",
+        "NCT05985915",
+        "NCT07244289",
+        "NCT07621809"
+      ],
+      "axes": [
+        "bcell_score"
+      ],
+      "matched_endotypes": {
+        "E4_IFNhigh_B_myeloid": {
+          "bcell_score": 1.0467251571759848
+        },
+        "E5_IFNhigh_B_T": {
+          "bcell_score": 0.6626920198581783
+        }
+      },
+      "purpose": "trial stratification hypothesis"
+    },
+    {
+      "disease_id": "MONDO_0010030",
+      "drug": "telitacicept",
+      "drug_id": "CHEMBL5095293",
+      "drug_class": "BAFF and APRIL inhibition",
+      "targets": [
+        "TNFSF13B",
+        "TNFSF13"
+      ],
+      "mechanism_source": "Open Targets drug mechanism",
+      "ot_mechanism_targets": [
+        "TNFSF13",
+        "TNFSF13B"
+      ],
+      "ot_max_stage": "PHASE_3",
+      "ot_associations": [
+        {
+          "score": 0.3770900899682558,
+          "target": {
+            "id": "ENSG00000102524",
+            "approvedSymbol": "TNFSF13B"
+          }
+        },
+        {
+          "score": 0.35030020639414955,
+          "target": {
+            "id": "ENSG00000161955",
+            "approvedSymbol": "TNFSF13"
+          }
+        }
+      ],
+      "trial_ids": [
+        "NCT04078386",
+        "NCT05673993",
+        "NCT07404865",
+        "NCT07836660"
+      ],
+      "axes": [
+        "bcell_score"
+      ],
+      "matched_endotypes": {
+        "E4_IFNhigh_B_myeloid": {
+          "bcell_score": 1.0467251571759848
+        },
+        "E5_IFNhigh_B_T": {
+          "bcell_score": 0.6626920198581783
+        }
+      },
+      "purpose": "trial stratification hypothesis"
+    },
+    {
+      "disease_id": "MONDO_0010030",
+      "drug": "dazodalibep",
+      "drug_id": "CHEMBL4594331",
+      "drug_class": "CD40 ligand blockade",
+      "targets": [
+        "CD40LG"
+      ],
+      "mechanism_source": "Open Targets drug mechanism",
+      "ot_mechanism_targets": [
+        "CD40LG"
+      ],
+      "ot_max_stage": "PHASE_3",
+      "ot_associations": [
+        {
+          "score": 0.369391034536482,
+          "target": {
+            "id": "ENSG00000102245",
+            "approvedSymbol": "CD40LG"
+          }
+        }
+      ],
+      "trial_ids": [
+        "NCT04129164",
+        "NCT06104124",
+        "NCT06245408",
+        "NCT06747949"
+      ],
+      "axes": [
+        "bcell_score",
+        "tcell_score"
+      ],
+      "matched_endotypes": {
+        "E5_IFNhigh_B_T": {
+          "bcell_score": 0.6626920198581783,
+          "tcell_score": 0.8455560518125186
+        }
+      },
+      "purpose": "trial stratification hypothesis"
+    },
+    {
+      "disease_id": "MONDO_0010030",
+      "drug": "remibrutinib",
+      "drug_id": "CHEMBL4483575",
+      "drug_class": "BTK inhibition",
+      "targets": [
+        "BTK"
+      ],
+      "mechanism_source": "https://pubmed.ncbi.nlm.nih.gov/37932009/ links BTK to remibrutinib via NCT04035668. Open Targets lists the candidate and disease-target association separately.",
+      "ot_mechanism_targets": [],
+      "ot_max_stage": "PHASE_2",
+      "ot_associations": [
+        {
+          "score": 0.10442720894893436,
+          "target": {
+            "id": "ENSG00000010671",
+            "approvedSymbol": "BTK"
+          }
+        }
+      ],
+      "trial_ids": [
+        "NCT04035668"
+      ],
+      "axes": [
+        "bcell_score"
+      ],
+      "matched_endotypes": {
+        "E4_IFNhigh_B_myeloid": {
+          "bcell_score": 1.0467251571759848
+        },
+        "E5_IFNhigh_B_T": {
+          "bcell_score": 0.6626920198581783
+        }
+      },
+      "purpose": "trial stratification hypothesis"
+    },
+    {
+      "disease_id": "MONDO_0010030",
+      "drug": "upadacitinib",
+      "drug_id": "CHEMBL3622821",
+      "drug_class": "JAK inhibition including JAK1",
+      "targets": [
+        "JAK1"
+      ],
+      "mechanism_source": "Open Targets drug mechanism",
+      "ot_mechanism_targets": [
+        "JAK1",
+        "JAK2",
+        "JAK3",
+        "TYK2"
+      ],
+      "ot_max_stage": "PHASE_2",
+      "ot_associations": [
+        {
+          "score": 0.11551564604688527,
+          "target": {
+            "id": "ENSG00000162434",
+            "approvedSymbol": "JAK1"
+          }
+        }
+      ],
+      "trial_ids": [
+        "NCT06862284"
+      ],
+      "axes": [
+        "myeloid_score"
+      ],
+      "matched_endotypes": {
+        "E1_IFNlow_myeloid": {
+          "myeloid_score": 0.678167776314195
+        },
+        "E3_IFNhigh_Blow": {
+          "myeloid_score": 0.5556349775480274
+        },
+        "E4_IFNhigh_B_myeloid": {
+          "myeloid_score": 0.7641930154360219
+        }
+      },
+      "purpose": "trial stratification hypothesis"
+    },
+    {
+      "disease_id": "MONDO_0010030",
+      "drug": "filgotinib",
+      "drug_id": "CHEMBL3301607",
+      "drug_class": "JAK inhibition including JAK1",
+      "targets": [
+        "JAK1"
+      ],
+      "mechanism_source": "Open Targets drug mechanism",
+      "ot_mechanism_targets": [
+        "JAK1",
+        "JAK2",
+        "JAK3",
+        "TYK2"
+      ],
+      "ot_max_stage": "PHASE_2",
+      "ot_associations": [
+        {
+          "score": 0.11551564604688527,
+          "target": {
+            "id": "ENSG00000162434",
+            "approvedSymbol": "JAK1"
+          }
+        }
+      ],
+      "trial_ids": [
+        "NCT03100942"
+      ],
+      "axes": [
+        "myeloid_score"
+      ],
+      "matched_endotypes": {
+        "E1_IFNlow_myeloid": {
+          "myeloid_score": 0.678167776314195
+        },
+        "E3_IFNhigh_Blow": {
+          "myeloid_score": 0.5556349775480274
+        },
+        "E4_IFNhigh_B_myeloid": {
+          "myeloid_score": 0.7641930154360219
+        }
+      },
+      "purpose": "trial stratification hypothesis"
+    },
+    {
+      "disease_id": "MONDO_0010030",
+      "drug": "rituximab",
+      "drug_id": "CHEMBL1201576",
+      "drug_class": "CD20 binding",
+      "targets": [
+        "MS4A1"
+      ],
+      "mechanism_source": "Open Targets drug mechanism",
+      "ot_mechanism_targets": [
+        "MS4A1"
+      ],
+      "ot_max_stage": "PHASE_2_3",
+      "ot_associations": [
+        {
+          "score": 0.22278855216846263,
+          "target": {
+            "id": "ENSG00000156738",
+            "approvedSymbol": "MS4A1"
+          }
+        }
+      ],
+      "trial_ids": [
+        "NCT00101829",
+        "NCT00363350",
+        "NCT00426543",
+        "NCT00740948",
+        "NCT02631538"
+      ],
+      "axes": [
+        "bcell_score"
+      ],
+      "matched_endotypes": {
+        "E4_IFNhigh_B_myeloid": {
+          "bcell_score": 1.0467251571759848
+        },
+        "E5_IFNhigh_B_T": {
+          "bcell_score": 0.6626920198581783
+        }
+      },
+      "purpose": "contextual comparator"
+    },
+    {
+      "disease_id": "MONDO_0010030",
+      "drug": "abatacept",
+      "drug_id": "CHEMBL1201823",
+      "drug_class": "CD80 and CD86 inhibition",
+      "targets": [
+        "CD80",
+        "CD86"
+      ],
+      "mechanism_source": "Open Targets drug mechanism",
+      "ot_mechanism_targets": [
+        "CD80",
+        "CD86"
+      ],
+      "ot_max_stage": "PHASE_3",
+      "ot_associations": [
+        {
+          "score": 0.3352297500021035,
+          "target": {
+            "id": "ENSG00000121594",
+            "approvedSymbol": "CD80"
+          }
+        },
+        {
+          "score": 0.3339265835751391,
+          "target": {
+            "id": "ENSG00000114013",
+            "approvedSymbol": "CD86"
+          }
+        }
+      ],
+      "trial_ids": [
+        "NCT02067910",
+        "NCT02915159",
+        "NCT03411850"
+      ],
+      "axes": [
+        "tcell_score"
+      ],
+      "matched_endotypes": {
+        "E2_IFNlow_T": {
+          "tcell_score": 0.5189142072676304
+        },
+        "E5_IFNhigh_B_T": {
+          "tcell_score": 0.8455560518125186
+        }
+      },
+      "purpose": "contextual comparator"
+    },
+    {
+      "disease_id": "MONDO_0010030",
+      "drug": "tocilizumab",
+      "drug_id": "CHEMBL1237022",
+      "drug_class": "IL-6 receptor blockade",
+      "targets": [
+        "IL6R"
+      ],
+      "mechanism_source": "Open Targets drug mechanism",
+      "ot_mechanism_targets": [
+        "IL6R"
+      ],
+      "ot_max_stage": "PHASE_2_3",
+      "ot_associations": [
+        {
+          "score": 0.1904927096123579,
+          "target": {
+            "id": "ENSG00000160712",
+            "approvedSymbol": "IL6R"
+          }
+        }
+      ],
+      "trial_ids": [
+        "NCT01782235"
+      ],
+      "axes": [
+        "myeloid_score"
+      ],
+      "matched_endotypes": {
+        "E1_IFNlow_myeloid": {
+          "myeloid_score": 0.678167776314195
+        },
+        "E3_IFNhigh_Blow": {
+          "myeloid_score": 0.5556349775480274
+        },
+        "E4_IFNhigh_B_myeloid": {
+          "myeloid_score": 0.7641930154360219
+        }
+      },
+      "purpose": "contextual comparator"
+    }
+  ],
+  "limitations_and_validation_note": "These bulk profiles mix cell abundance with transcriptional activity. IFN-low does not establish symptom dominance. Several groups are small or absent. Array probe effects, RNA-seq gene length bias and tissue shifts limit transfer, especially for biopsies beyond the discovery 95th percentile of nearest-center distance. Biopsies include paired sites, lymph node and unclassified histology. These data cannot establish causes of failed trials, diagnosis or treatment benefit. Validate with independent donors, measured cell fractions, perturbation studies and prospective randomized trials."
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "fig1",
+    "pdf": "figures/fig1.pdf",
+    "png": "figures/fig1.png",
+    "title": "Sjögren’s endotypes across blood and salivary cohorts",
+    "caption": "Points and proportion strips show four-axis assignments for 793 blood profiles and 114 biopsies. The 573 discovery profiles from GSE140161 and GSE51092 include 541 cases used for fitting and 32 controls scored afterward. Dark dots mark trial hypotheses requiring ≥0.5 SD on each indicated axis (both B and T cells for CD40L), without implying efficacy."
+  },
+  {
+    "id": "fig2",
+    "pdf": "figures/fig2.pdf",
+    "png": "figures/fig2.png",
+    "title": "Clinical traits by held-out endotype",
+    "caption": "Only gland CD45 separated endotypes among the three primary outcomes (72 biopsies from 37 donors, donor-blocked BH q = 0.0015). Boxes show case medians and quartiles with 1.5 IQR whiskers, outlier dots and singleton diamonds, with adjusted permutation q above and exploratory permutation P below."
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "slug": "SjogrensMolecularEndotypes",
+  "id": "sj-omics-molecular-endotyping-cross-cohort",
+  "title": "Zero-Leakage Cross-Cohort Molecular Endotyping & Clinical-Trial Pathway Stratification Across 793 Blood & Salivary Transcriptomes (Discover GSE140161+GSE51092 -> Held-Out GSE66795, GSE84844 & GSE173808)",
+  "paper_title": "Zero-Leakage Cross-Cohort Molecular Endotyping & Clinical-Trial Pathway Stratification Across 793 Blood & Salivary Transcriptomes (Discover GSE140161+GSE51092 -> Held-Out GSE66795, GSE84844 & GSE173808)",
+  "category": "sjogrens",
+  "category_label": "Sjogren's Disease",
+  "verifier_label": "Zero-Leakage Deconvolution, Endotyping & Cross-Cohort GEO Verifier",
+  "source": "NCBI GEO GSE140161 (French ASSESS, n=351), GSE51092 (OMRF, n=222) -> Held-Out GSE66795 (UKPSSR fatigue, n=160), GSE84844 (ESSDAI/SSA/IgG, n=60), GSE173808 (salivary IHC %CD45/focus score/ESSDAI, n=114) + Open Targets MONDO_0010030",
+  "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140161",
+  "abstract": "",
+  "direction": "audited_molecular_endotyping",
+  "pdf_pages": 6,
+  "finished_at": "2026-12-20T05:18:17Z",
+  "published_at": "2026-12-20T05:18:21Z",
+  "release_tag": "proof-SjogrensMolecularEndotypes",
+  "tar_name": "SjogrensMolecularEndotypes_omics_bundle.tar.gz"
+}

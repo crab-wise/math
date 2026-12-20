@@ -1,0 +1,109 @@
+{
+  "files": [
+    {
+      "cohort": "GSE140161",
+      "local_path": "data_cache/GSE140161_series_matrix.txt.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE140nnn/GSE140161/matrix/GSE140161_series_matrix.txt.gz",
+      "sha256": "69ae8f70dae0b8b4b847c899835db491c142403df0727fc61df8ff347ef33150"
+    },
+    {
+      "cohort": "GSE140161",
+      "local_path": "data_cache/GSE140161_Processed_data.txt.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE140nnn/GSE140161/suppl/GSE140161_Processed_data.txt.gz",
+      "sha256": "ee2cd35f0d289b519dd9c2c7614da619549d278bcdff03dfe8670cd483773fd1"
+    },
+    {
+      "cohort": "GSE51092",
+      "local_path": "data_cache/GSE51092_series_matrix.txt.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE51nnn/GSE51092/matrix/GSE51092_series_matrix.txt.gz",
+      "sha256": "1580beb89d959e1a9c9cef21203d38059c3577f86730fc0591c0fc13b5cda3e8"
+    },
+    {
+      "cohort": "GSE51092",
+      "local_path": "data_cache/GPL6884.annot.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL6nnn/GPL6884/annot/GPL6884.annot.gz",
+      "sha256": "8bef75ebe5b7e28bf61cf398a31e28d63d3a9884405a3510f60ac534a0b59abb"
+    },
+    {
+      "cohort": "GSE66795",
+      "local_path": "data_cache/GSE66795_series_matrix.txt.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE66nnn/GSE66795/matrix/GSE66795_series_matrix.txt.gz",
+      "sha256": "50743512c2c7b1e366bb8044ef43c027a7d059d74c053eb55ef3fddac648f56f"
+    },
+    {
+      "cohort": "GSE66795",
+      "local_path": "data_cache/GPL10558.annot.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL10nnn/GPL10558/annot/GPL10558.annot.gz",
+      "sha256": "c914fdbe1130906ce3b9c97f5a75280591c89c617c168fb687c641f683e76b45"
+    },
+    {
+      "cohort": "GSE84844",
+      "local_path": "data_cache/GSE84844_series_matrix.txt.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE84nnn/GSE84844/matrix/GSE84844_series_matrix.txt.gz",
+      "sha256": "822eae285525125ff43965cb821d592f74bdaa0737d4eb5ac3f7c1f8f1ea12e3"
+    },
+    {
+      "cohort": "GSE84844",
+      "local_path": "data_cache/GPL570.annot.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz",
+      "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394"
+    },
+    {
+      "cohort": "GSE173808",
+      "local_path": "data_cache/GSE173808_series_matrix.txt.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE173nnn/GSE173808/matrix/GSE173808_series_matrix.txt.gz",
+      "sha256": "8dce849a47b0ad4e5805da45dc434391f16bcc68796380787fa52700aeb71c14"
+    },
+    {
+      "cohort": "GSE173808",
+      "local_path": "data_cache/GSE173808_Raw_gene_counts_matrix.csv.gz",
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE173nnn/GSE173808/suppl/GSE173808_Raw_gene_counts_matrix.csv.gz",
+      "sha256": "aa38ed9cad79f0c418344fb6d3249c794380421bbc19ce5638614611d39f7e25"
+    },
+    {
+      "cohort": "OpenTargets",
+      "local_path": "data_cache/MONDO_0010030_candidates.json",
+      "source_url": "https://api.platform.opentargets.org/graphql",
+      "sha256": "c2ea021f3d7c58d7c64ece01f707d637827e861e7e6cfeccf7f62f62630cfd5b",
+      "method": "POST",
+      "json_body": {
+        "query": "\nquery SjogrenCandidates($disease: String!) {\n  disease(efoId: $disease) {\n    id name\n    drugAndClinicalCandidates(page: {index: 0, size: 1000}) {\n      count\n      rows {\n        maxClinicalStage\n        clinicalReports { id source url clinicalStage trialOverallStatus }\n        drug {\n          id name\n          mechanismsOfAction {\n            rows { mechanismOfAction actionType targetName curation targets { id approvedSymbol } }\n          }\n        }\n      }\n    }\n  }\n}\n",
+        "variables": {
+          "disease": "MONDO_0010030"
+        }
+      }
+    },
+    {
+      "cohort": "OpenTargets",
+      "local_path": "data_cache/MONDO_0010030_targets.json",
+      "source_url": "https://api.platform.opentargets.org/graphql",
+      "sha256": "709b7b1d746971766fc3cb5c52d3185e4ecf2477c66ed614cb32dc161ee14935",
+      "method": "POST",
+      "json_body": {
+        "query": "query Associations($disease: String!, $genes: [String!]!) {\n  disease(efoId: $disease) {\n    id name\n    associatedTargets(Bs: $genes, page: {index: 0, size: 100}) {\n      count rows {target {id approvedSymbol} score}\n    }\n  }\n}",
+        "variables": {
+          "disease": "MONDO_0010030",
+          "genes": [
+            "ENSG00000010671",
+            "ENSG00000102245",
+            "ENSG00000102524",
+            "ENSG00000114013",
+            "ENSG00000121594",
+            "ENSG00000142166",
+            "ENSG00000156738",
+            "ENSG00000159958",
+            "ENSG00000160712",
+            "ENSG00000161955",
+            "ENSG00000162434"
+          ]
+        }
+      }
+    },
+    {
+      "cohort": "PubMed",
+      "local_path": "data_cache/PMID37932009.xml",
+      "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=37932009&retmode=xml",
+      "sha256": "576f0504350aad7d59d159d0f6f167ddb09f7fdc01ad65ec2e870effbd7dff1e"
+    }
+  ]
+}
