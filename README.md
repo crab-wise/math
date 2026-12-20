@@ -2,19 +2,20 @@
 
 Just slopping it up in Lean 4 with Astra 6.3. This repo holds the math problems the robot managed to prove or break, along with the Lean files, computed figures, and short PDF writeups.
 
-Before anything lands in [`preprints/`](preprints/), it has to compile cleanly with `lake build` (0 `sorry`, standard axioms only) or its standalone verifier, pass an independent replay, match the PDF statement and figures against the checked code, and clear a quick prior-art search. The writeups are surely a bit rough on my part, and the checked files are the source of truth. If someone already solved one of these or got there first, all credit goes to them.
+Before anything lands in [`preprints/`](preprints/), it has to compile cleanly with `lake build` (0 `sorry`, standard axioms only), pass an independent `lake env leanchecker` run, match the PDF statement and figures against the Lean code, and clear a quick prior-art search. The writeups are surely a bit rough on my part, and the Lean files are the source of truth. If someone already solved one of these or got there first, all credit goes to them.
 
 ## What's in here
 
-- [`preprints/`](preprints/) has one folder per problem: `paper.pdf`, `main.tex`, `figures/`, helper scripts, and the browsable code under `lean/` (or `verifier/`).
+- [`preprints/`](preprints/) has one folder per problem: `paper.pdf`, `main.tex`, `figures/`, helper scripts, and the browsable Lean files under `lean/`.
 - [`CONTENTS.md`](CONTENTS.md) lists each problem with its short summary, check stats, and links.
 - [`history.md`](history.md) tracks what was added and when.
-- Each problem also has a GitHub Release with direct downloads for `paper.pdf`, a standalone verification tarball, and the TeX source zip.
+- Each problem also has a GitHub Release with direct downloads for `paper.pdf`, a standalone Lean tarball (`./verify.sh`), and the TeX source zip.
 
-## Results (8)
+## Results (9)
 
-| Problem | Area | Result | PDF | Code & tarball | Original paper |
+| Problem | Area | Result | PDF | Lean code & tarball | Original paper |
 |---|---|---|---|---|---|
+| [Global Optimality of Linear Interval Classifiers for Three-Class Collinear Gaussians Under ℓ₂ Adversaries](https://github.com/crab-wise/math/tree/main/preprints/RobeyThreeClassInterval) | math.ST | proof | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/RobeyThreeClassInterval/paper.pdf) | [lean/](https://github.com/crab-wise/math/tree/main/preprints/RobeyThreeClassInterval/lean) ([lean_package.tar.gz](https://github.com/crab-wise/math/releases/download/proof-RobeyThreeClassInterval/lean_package.tar.gz)) | [arXiv](https://arxiv.org/abs/2006.05161) |
 | [Zero-Leakage Cross-Cohort Molecular Endotyping & Clinical-Trial Pathway Stratification Across 793 Blood & Salivary Transcriptomes (Discover GSE140161+GSE51092 -> Held-Out GSE66795, GSE84844 & GSE173808)](https://github.com/crab-wise/math/tree/main/preprints/SjogrensMolecularEndotypes) | Sjogren's Disease | audited_molecular_endotyping | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/SjogrensMolecularEndotypes/paper.pdf) | [verifier/](https://github.com/crab-wise/math/tree/main/preprints/SjogrensMolecularEndotypes/verifier) ([SjogrensMolecularEndotypes_omics_bundle.tar.gz](https://github.com/crab-wise/math/releases/download/proof-SjogrensMolecularEndotypes/SjogrensMolecularEndotypes_omics_bundle.tar.gz)) | [paper](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140161) |
 | [Unbiased Proteome-Wide Plasma cis-pQTL Mendelian Randomization, Cross-Biobank Replication & Salivary Colocalization in Sjogren's Disease (UKB-PPP 2,045 Proteins -> FinnGen R12 + MVP)](https://github.com/crab-wise/math/tree/main/preprints/SjogrensUKBPPPProteomeMR) | Sjogren's Disease | audited_unbiased_genetic_screen | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/SjogrensUKBPPPProteomeMR/paper.pdf) | [verifier/](https://github.com/crab-wise/math/tree/main/preprints/SjogrensUKBPPPProteomeMR/verifier) ([SjogrensUKBPPPProteomeMR_genetics_bundle.tar.xz](https://github.com/crab-wise/math/releases/download/proof-SjogrensUKBPPPProteomeMR/SjogrensUKBPPPProteomeMR_genetics_bundle.tar.xz)) | [paper](https://doi.org/10.1038/s41586-023-06592-6) |
 | [Formal Z3/SMT Consistency Synthesis & Universal Combination-Therapy Inference Across 10 Phase 2/3 Sjogren's Clinical Trials (54-Node IFN-BAFF-CD40-BTK-FcRn-JAK-Epithelial Network)](https://github.com/crab-wise/math/tree/main/preprints/SjogrensClinicalSynthesisZ3) | Sjogren's Disease | formal_z3_clinical_synthesis | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/SjogrensClinicalSynthesisZ3/paper.pdf) | [verifier/](https://github.com/crab-wise/math/tree/main/preprints/SjogrensClinicalSynthesisZ3/verifier) ([SjogrensClinicalSynthesisZ3_z3_bundle.tar.gz](https://github.com/crab-wise/math/releases/download/proof-SjogrensClinicalSynthesisZ3/SjogrensClinicalSynthesisZ3_z3_bundle.tar.gz)) | [paper](https://doi.org/10.1038/s41591-024-03009-3) |

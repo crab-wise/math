@@ -1,0 +1,16 @@
+[
+  {
+    "id": "fig1",
+    "pdf": "figures/fig1.pdf",
+    "png": "figures/fig1.png",
+    "title": "When the optimal cuts coincide",
+    "caption": "For means −3, 0, 3 and equal outer priors, the common cut wins on and below the dark curve. At equal priors (dashed horizontal), the solid risk curves trace the minimum and meet at ε* ≈ 0.85014."
+  },
+  {
+    "id": "fig2",
+    "pdf": "figures/fig2.pdf",
+    "png": "figures/fig2.png",
+    "title": "Robustly correct intervals at equal priors",
+    "caption": "Dashed lines mark the optimal cuts and shading shows the safe mass under each prior-weighted Gaussian, with open or filled dots for excluded or included endpoints. The safe middle interval is [−1, 1] at ε = 0.5 and empty at ε = 1."
+  }
+]

@@ -1,0 +1,3 @@
+DOUBLECHECK: PASS
+
+The theorem matches the frozen Lean target, including all hypotheses, zero-prior conventions, infinite thresholds, endpoint assignments, and tie handling. The proof faithfully tracks the verified Gaussian reduction, ordering lemma, interval domination, and binary optimization arguments. Both embedded figures agree mathematically with the verified formulas, including the crossing at \(0.85014\) and both example risks. All references resolve, and the manuscript contains none of the prohibited material. Separately, the archives contain older artwork with identical numerical data, and their standalone verification scripts reference missing paths.

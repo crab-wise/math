@@ -1,0 +1,3 @@
+VISUAL_CHECK: PASS
+
+Figure 1 correctly depicts the `optimalThresholds` phase boundary, minimum-risk curves, and common-cut tie at \(\varepsilon_*\approx0.85014\). Figure 2 matches Lean’s `intervalMass` and endpoint conventions, including the closed middle safe interval \([-1,1]\) at \(\varepsilon=0.5\), its disappearance at \(\varepsilon=1\), and risks \(0.2115\) and \(0.3485\). The verifier independently checks Gaussian integrals, threshold crossings, risk comparisons, and Lean definitions using genuine mathematical assertions, and passed on rerun. Both captions and all three rendered manuscript pages agree with the figures, with legible labels, intact axes, and no overlapping text or broken floats.

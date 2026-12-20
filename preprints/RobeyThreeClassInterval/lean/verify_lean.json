@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-12-20T05:57:02Z",
+  "statement_sha256_ok": true,
+  "lake_build_ok": true,
+  "build_exit_code": 0,
+  "elapsed_sec": 10.86,
+  "sorry_count": 0,
+  "lemma_count": 52,
+  "forbidden_hits": [],
+  "solved": true,
+  "direction": "positive",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "axioms_clean": true,
+  "compiler_tail": "Build completed successfully (6574 jobs).",
+  "error": "",
+  "actual_statement_sha256": "dc5567898899a7c4e7ce95779dad69556c3b669aebe885cde533475677c07f5f",
+  "lean_modules": [
+    {
+      "path": "Binary.lean",
+      "bytes": 11339
+    },
+    {
+      "path": "Domination.lean",
+      "bytes": 5453
+    },
+    {
+      "path": "Fibers.lean",
+      "bytes": 8929
+    },
+    {
+      "path": "Interval.lean",
+      "bytes": 7971
+    },
+    {
+      "path": "Ordering.lean",
+      "bytes": 7997
+    },
+    {
+      "path": "Proof.lean",
+      "bytes": 2954
+    },
+    {
+      "path": "Statement.lean",
+      "bytes": 4168
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{174E70}
+\hypersetup{colorlinks=true,allcolors=ink,
+  pdftitle={Global Optimality of Linear Interval Classifiers for Three-Class Collinear Gaussians Under l2 Adversaries},
+  pdfauthor={Jesse Silver}}
+\captionsetup[figure]{width=0.92\linewidth,labelsep=period}
+\newtheorem*{theorem}{Theorem}
+\newtheorem*{lemma}{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\eps}{\varepsilon}
+
+\title[Interval classifiers for three collinear Gaussians]{Global optimality of linear interval classifiers\\
+  for three-class collinear Gaussians under $\ell_2$ adversaries}
+\author{Jesse Silver}
+\date{}
+
+\begin{document}
+\begin{abstract}
+For three Gaussian classes with collinear means and identity covariance,
+a linear interval rule minimizes adversarial error among all measurable
+classifiers. The priors are arbitrary and the Euclidean attack radius is
+positive and less than half the smallest distance between means.
+On lines parallel to the axis of the means, we reorder the labels of safe
+points without violating their separation or lowering any weighted density.
+\end{abstract}
+\maketitle
+
+An observation is \emph{safe} if the classifier gives its true label throughout
+its closed $\eps$-ball. Safe observations of different classes must be more
+than $2\eps$ apart, or their midpoint would have two labels.
+
+Let $\mu$ be a unit vector in $\R^p$, $p\in\mathbb N$ (so $p\ne0$).
+Write $-,0,+$ for the labels $-1,0,1$. Their priors $\pi_i\ge0$ sum to one,
+and their laws and the attack radius satisfy
+\[
+ P_i=N(\lambda_i\mu,I_p),\qquad \lambda_-<\lambda_0=0<\lambda_+,\qquad
+ 0<2\eps<\min\{-\lambda_-,\lambda_+\}.
+\]
+For a measurable classifier $f:\R^p\to\{-,0,+\}$ define
+\[
+ E_i(f)=\{x:\exists\,\delta,\ \|\delta\|_2\le\eps,\ f(x+\delta)\ne i\},
+ \qquad R_\eps(f)=\sum_i\pi_i P_i^*(E_i(f)),
+\]
+where the star denotes outer probability. For extended real cuts $\ell\le h$,
+the interval rule $I_{\ell,h}$ uses $t=\langle\mu,x\rangle$. It predicts
+$-$ for $t<\ell$, $+$ for $t>h$, and $0$ for $\ell\le t\le h$.
+
+For $i<j$ with positive priors put
+\[
+ c_{ij}=\frac{\lambda_i+\lambda_j}{2}
+       +\frac{\log(\pi_i/\pi_j)}{\lambda_j-\lambda_i-2\eps}.
+\]
+Set $c_{ij}=-\infty$ if $\pi_i=0$, even if both vanish, and $c_{ij}=+\infty$
+if $\pi_i>0=\pi_j$. Write $a=c_{-0}$, $b=c_{0+}$ and $c=c_{-+}$.
+
+\begin{theorem}
+Choose $I^*=I_{a,b}$ if $a\le b$ and $R_\eps(I_{a,b})<R_\eps(I_{c,c})$.
+Otherwise choose $I^*=I_{c,c}$. Then $R_\eps(I^*)\le R_\eps(f)$ for every
+measurable classifier $f$.
+\end{theorem}
+
+Dobriban, Hassani, Hong and Robey \cite[Theorem~5.1]{DHHR} optimized over
+linear interval rules. Our theorem proves their Conjecture~5.2.
+Figure~\ref{fig:fig1} shows the jump in the cuts $c_-^*,c_+^*$ of $I^*$.
+
+\begin{figure}[htb]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/fig1.pdf}
+\caption{\textbf{When the optimal cuts coincide.} For means $-3,0,3$ and
+equal outer priors, the dark curve separates two cuts from a common cut,
+which wins ties. At equal priors (dashed horizontal), the solid risk curves
+trace the minimum and meet at $\eps_*\approx0.85014$ (red).}
+\label{fig:fig1}
+\end{figure}
+
+\subsection*{Reduction to a line}
+For each $i$, intersect a minimizing sequence of Borel covers of $E_i(f)$
+to obtain a Borel cover of measure $P_i^*(E_i(f))$ under $P_i$.
+Its complement $S_i$ consists of safe points of class $i$, and
+$1-R_\eps(f)=\sum_i\pi_iP_i(S_i)$.
+
+Write $x=z+t\mu$ with $z\perp\mu$. Since
+$\|x-\lambda_i\mu\|^2=\|z\|^2+(t-\lambda_i)^2$, the coordinates $z,t$
+are independent under $P_i$, with laws $\nu$, the standard Gaussian
+on $\mu^\perp$, and $N(\lambda_i,1)$, respectively.
+With $\varphi$ the standard normal density, Fubini gives
+\[
+ 1-R_\eps(f)=\int F(z)\,d\nu(z),\qquad
+ F(z)=\sum_i\int_{\{t:\,z+t\mu\in S_i\}}q_i(t)\,dt,\qquad
+ q_i(t)=\pi_i\varphi(t-\lambda_i).
+\]
+We will bound $F(z)$ by the accuracy of one interval rule, independent of $z$.
+
+\begin{lemma}
+Suppose points of $S\subseteq\R$ carry labels $-,0,+$, with unlike labels
+at least $d>0$ apart. We can put the labels in nondecreasing order while
+keeping this separation and never lowering the score $q_i(t)$ of a point
+$t$ labeled $i$.
+\end{lemma}
+
+\begin{proof}
+For $i<j$, once $q_j$ exceeds $q_i$ it stays larger to the right.
+Indeed, for positive priors
+$\log(q_j/q_i)$ has slope $\lambda_j-\lambda_i>0$, and a zero prior makes
+$\{q_j>q_i\}$ empty or all of $\R$.
+
+Start with the lowest label $i=-$. Mark each $t$ whose current score
+exceeds $q_i(t)$. Keep the $i$-points $u$ that precede every mark.
+Give label $i$ to all $x\in S$ with $x\le u$ for some such $u$.
+This initial segment $P$ contains no mark, so no score drops.
+
+For $x\in P$ and $y\in S\setminus P$, take a kept $u$ with $x\le u<y$.
+If $y$ originally had a different label from $u$, then $y\ge u+d$.
+Otherwise $y$ was not kept, so some mark $z$ satisfies $u<z\le y$.
+Since $z$ had a different label from $u$, again $y\ge u+d$.
+
+Every remaining $i$-point lies to the right of a mark, whose label still
+beats $i$ there. The sets $\{q_j>q_i\}$ for $j>i$ are nested since they
+extend to the right, so one higher label beats $i$ at all these points.
+Give them all that label. This only merges labels outside $P$, preserving
+separation there. Repeat on $S\setminus P$ with $i=0$ and the sole higher label $+$.
+\end{proof}
+
+\subsection*{From labels to cuts}
+Fix $z$ and label $t$ by $i$ when $z+t\mu\in S_i$.
+By the midpoint observation the lemma applies with $d=2\eps$.
+Let $L,M,H$ be the resulting sets in label order and put
+\[
+ \ell=\sup_{t\in L}(t+\eps),\qquad
+ h=\sup_{t\in L\cup M}(t+\eps),\qquad \sup\varnothing=-\infty.
+\]
+Separation gives $t\le\ell-\eps$ on $L$,
+$\ell+\eps\le t\le h-\eps$ on $M$, and $t\ge h+\eps$ on $H$.
+
+By Cauchy--Schwarz an attack changes $t$ by at most $\eps$, and shifts
+along $\mu$ realize every such change. Thus the safe sets of $I_{\ell,h}$
+on the line are exactly
+\begin{equation}\label{eq:intervals}
+ (-\infty,\ell-\eps),\qquad [\ell+\eps,h-\eps],\qquad (h+\eps,\infty)
+ \quad\text{in }\R.
+\end{equation}
+These intervals contain $L,M,H$, respectively, except possibly at
+$\ell-\eps$ and $h+\eps$, which have zero mass.
+Since relabeling never lowered a score and all scores are nonnegative,
+integrating gives $F(z)\le A(\ell,h):=1-R_\eps(I_{\ell,h})$.
+Figure~\ref{fig:fig2} shows how the middle interval disappears.
+
+\begin{figure}[htb]
+\centering
+\includegraphics[width=0.92\linewidth]{figures/fig2.pdf}
+\caption{\textbf{Robustly correct intervals at equal priors.}
+In examples A and B of Figure~\ref{fig:fig1}, dashed lines mark the selected
+cuts. Shading gives the mass safe from attack under each weighted Gaussian.
+Open dots exclude endpoints and filled dots include them. At $\eps=1$
+no middle-class point is safe.}
+\label{fig:fig2}
+\end{figure}
+
+\subsection*{Choosing the cuts}
+Let $\Phi$ be the standard normal distribution function, extended by
+limits at infinity. For a cut $s$ write
+\[
+ L_i(s)=\pi_i\Phi(s-\eps-\lambda_i),\qquad
+ U_i(s)=\pi_i\Phi(\lambda_i-s-\eps),\qquad B_{ij}(s)=L_i(s)+U_j(s).
+\]
+The middle interval in \eqref{eq:intervals} has weighted mass
+$\max\{0,U_0(\ell)+L_0(h)-\pi_0\}$, the positive part of the difference
+of the weighted distribution function at its two ends. Hence
+\[
+ A(\ell,h)=\max\big\{L_-(\ell)+U_+(h),\
+                 B_{-0}(\ell)+B_{0+}(h)-\pi_0\big\}.
+\]
+For $i<j$, the binary accuracy $B_{ij}$ is nondecreasing up to $c_{ij}$
+and nonincreasing thereafter. Indeed $B'_{ij}(s)=q_i(s-\eps)-q_j(s+\eps)$,
+and for positive priors
+\[
+ \log\frac{q_i(s-\eps)}{q_j(s+\eps)}
+   =(\lambda_j-\lambda_i-2\eps)(c_{ij}-s).
+\]
+With a zero prior the derivative has constant weak sign, as required.
+
+The first term in the maximum is at most $B_{-+}(\ell)\le B_{-+}(c)=A(c,c)$, since
+$\ell\le h$ and coincident cuts leave no middle mass.
+If $a\le b$, the second term is maximized at $(a,b)$ and hence bounded
+by $A(a,b)$.
+
+If $a>b$, move both cuts to $s=\min\{h,\max\{\ell,b\}\}$.
+If $\ell<s$ then $s\le b<a$, and if $s<h$ then $s\ge b$.
+Thus neither binary accuracy decreases, and the second term is at most
+$A(s,s)\le A(c,c)$. In all cases $F(z)\le 1-R_\eps(I^*)$ for every $z$.
+Averaging proves the theorem.\hfill$\square$
+
+\medskip
+\noindent The proof has been verified in Lean~4.
+
+\begin{thebibliography}{1}
+\bibitem{DHHR}
+E.~Dobriban, H.~Hassani, D.~Hong and A.~Robey,
+\href{https://arxiv.org/abs/2006.05161}{\emph{Provable tradeoffs in adversarially robust classification}},
+\emph{IEEE Trans. Inform. Theory} \textbf{69} (2023), no.~12, 7793--7822.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,20 @@
+{
+  "schema": "astra-paper-gate-receipt/v1",
+  "certified_at": "2026-12-20T06:16:26Z",
+  "slug": "RobeyThreeClassInterval",
+  "statement_sha256": "dc5567898899a7c4e7ce95779dad69556c3b669aebe885cde533475677c07f5f",
+  "final_tex_sha256": "dd476305f0bf165b51939c9a3cdea9c72b9b882c02510d71f22b21fd0181da98",
+  "final_pdf_sha256": "fb3b68561829ba6a509dfeef4351dcdf3321505e66b45e7629a9711a836dcf9b",
+  "final_figures_sha256": "1cfc203482d338c3bc7d13f1519fc7ebf855e0e022bcdd7fcd2390751f7452be",
+  "doublecheck_status": "PASS",
+  "doublecheck_tex_sha256": "dd476305f0bf165b51939c9a3cdea9c72b9b882c02510d71f22b21fd0181da98",
+  "doublecheck_pdf_sha256": "fb3b68561829ba6a509dfeef4351dcdf3321505e66b45e7629a9711a836dcf9b",
+  "visual_check_status": "PASS",
+  "visual_programmatic_ok": true,
+  "visual_check_figures_sha256": "1cfc203482d338c3bc7d13f1519fc7ebf855e0e022bcdd7fcd2390751f7452be",
+  "visual_check_pdf_sha256": "fb3b68561829ba6a509dfeef4351dcdf3321505e66b45e7629a9711a836dcf9b",
+  "clarity_status": "PASS",
+  "clarity_rounds": 1,
+  "static_code_leaks": [],
+  "static_slop_flags": []
+}
