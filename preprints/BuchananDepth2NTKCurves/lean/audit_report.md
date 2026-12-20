@@ -1,0 +1,5 @@
+AUDIT: PASS
+
+The Lean statement faithfully captures the unrestricted full-sphere problem supplied here, and all eight modules recompiled with only the three reported axioms. The proof is nontrivial and sound, constructing antipodal curves for which depth-two separation is impossible while a depth-three cubic separator has polynomial norm. **Important qualification:** [Wang, Buchanan, Gilboa and Wright’s paper](https://arxiv.org/pdf/2107.14324#page=20) requires closed curves without antipodal pairs, so its restricted model remains unresolved by this construction. [Bietti and Bach](https://arxiv.org/abs/2009.14397) established the underlying parity phenomenon, but I found no prior proof of this exact curve-separation result across the requested sources. Direct Google Scholar access was blocked, limiting the novelty check.
+
+EMAIL_SUMMARY: The verified Lean proof establishes a depth separation for smooth curves on the unrestricted sphere, using antipodal pairs that the original paper’s narrower geometric assumptions exclude.

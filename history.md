@@ -12,3 +12,4 @@
 - 2026-12-20: Added `RobeyTriangleRobustOpt` (counterexample): [When a constant rule beats the nearest-mean classifier](https://github.com/crab-wise/math/tree/main/preprints/RobeyTriangleRobustOpt)
 - 2026-12-20: Added `CesistaStiefelAltProj` (proof): [Global Convergence of Alternating Projections Between the Stiefel Manifold and Its Tangent Space](https://github.com/crab-wise/math/tree/main/preprints/CesistaStiefelAltProj)
 - 2026-12-20: Added `BernsteinStiefelDualRate` (proof): [Strong Convexity and Linear Convergence Rate of Manifold Muon Dual Ascent on the Stiefel Manifold](https://github.com/crab-wise/math/tree/main/preprints/BernsteinStiefelDualRate)
+- 2026-12-20: Added `BuchananDepth2NTKCurves` (proof): [A depth gap for ReLU tangent kernels on spherical arcs](https://github.com/crab-wise/math/tree/main/preprints/BuchananDepth2NTKCurves)

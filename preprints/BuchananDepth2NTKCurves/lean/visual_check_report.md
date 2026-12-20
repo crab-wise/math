@@ -1,0 +1,3 @@
+VISUAL_CHECK: PASS
+
+Figure 1 faithfully depicts the Lean family at \(b=1/3\), including all eight marked points, the projected minimizing geodesic, and \(\Delta=\arccos(7/9)\). Figure 2 matches the kernel recursion, the identically zero shallow response, the depth-three signed responses, and the cubic separator \(f=27g/8\) with norm bound \(27\pi\). The independent verifier checks genuine mathematical predicates using exact rational and interval arithmetic and passed on rerun. Both figures reproduced byte for byte from the checked data, and all four PDF pages matched fresh renders pixel for pixel. The captions and referencing prose agree with Lean, and no overlapping text, clipping, broken floats, or visual distortion was found.

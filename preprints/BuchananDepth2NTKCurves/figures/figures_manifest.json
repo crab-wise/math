@@ -1,0 +1,16 @@
+[
+  {
+    "id": "fig1",
+    "pdf": "figures/fig1.pdf",
+    "png": "figures/fig1.png",
+    "title": "Antipodal arcs and their minimum angle",
+    "caption": "At $b=1/3$, the stereographic view marks $t=j\\pi/2$ for $j=0,1,2,3$ on $p_\\pm(t)=\\pm(a\\cos t,a\\sin t,b\\cos 2t,b\\sin 2t)$ with $a=\\sqrt{8}/3$. The dashed geodesic from $p_+(0)$ to $p_-(\\pi)$ attains $\\Delta=\\arccos(7/9)$."
+  },
+  {
+    "id": "fig2",
+    "pdf": "figures/fig2.pdf",
+    "png": "figures/fig2.png",
+    "title": "Depth two cancellation and a depth three separator",
+    "caption": "For $x_j=p_+(j\\pi/2)$, the signed sum $S_L(x)=\\sum_{j=0}^3[\\Theta_L(x,x_j)-\\Theta_L(x,-x_j)]$ vanishes identically at depth two. The cubic $f=27\\,\\mathrm{cubic}/8$ has $f(p_\\pm(t))=\\pm1$ and depth-three RKHS norm at most $27\\pi$."
+  }
+]

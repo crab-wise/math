@@ -1,0 +1,282 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{microtype}
+\usepackage{hyperref}
+
+\definecolor{inkblue}{HTML}{174F77}
+\hypersetup{colorlinks=true,linkcolor=inkblue,citecolor=inkblue,urlcolor=inkblue,
+  pdftitle={A depth gap for ReLU tangent kernels on spherical arcs},
+  pdfauthor={Jesse Silver}}
+\captionsetup{width=0.92\linewidth}
+\newtheorem*{theorem}{Theorem}
+\newcommand{\ReLU}{ReLU}
+\newcommand{\cost}{\mathcal C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+
+\title[A depth gap on spherical arcs]{A depth gap for \ReLU{} tangent kernels on spherical arcs}
+\author{Jesse Silver}
+
+\begin{document}
+\begin{abstract}
+We construct pairs of antipodal arcs in $S^3$ with uniformly bounded length
+and geodesic curvature whose minimum angle $\Delta$ tends to zero.
+Four points on one arc sum to zero, ruling out a unit-margin separator
+in the reproducing kernel Hilbert space of the depth-two homogeneous ReLU
+neural tangent kernel. At depth three an explicit cubic separates the arcs
+with unit margin and norm at most $16\pi^2/\Delta$.
+\end{abstract}
+\maketitle
+
+Let one circle turn twice as fast as another. In $\C^2=\R^4$, take
+\begin{equation}\label{eq:arcs}
+  p_\pm(t)=\pm(ae^{it},be^{2it}),\qquad
+  0\le t\le 3\pi/2,\qquad 0<b\le 1/3,\quad a=\sqrt{1-b^2}.
+\end{equation}
+A half-turn reverses only the first coordinate, bringing the two arcs close.
+Squaring the first coordinate matches the phase of the second on the
+positive arc and gives the opposite phase on the negative arc. Thus the cubic
+\[
+  g(z,w)=\operatorname{Re}(z^2\overline w)
+  \qquad\text{satisfies}\qquad g(p_\pm(t))=\pm a^2b .
+\]
+
+Wang, Buchanan, Gilboa and Wright~\cite[Sec.~5]{WBGW} ask whether depth two
+suffices for efficient separation of low-dimensional data by neural tangent
+kernels. We study unit-margin separation on the full sphere. Their
+two-curve model~\cite[Appendix C.1]{WBGW} requires closed curves with all
+pairwise angles at most $\pi/2$, so it excludes our antipodal pairs.
+
+A curve in $S^{d-1}\subset\R^d$ is parametrized by a smooth map
+$\gamma\colon\R\to\R^d$ taking values on the sphere at unit speed on
+$[0,l]$, $l>0$. It is injective there, or $l$-periodic and injective on
+$[0,l)$. For a disjoint pair $P=(M_+,M_-)$ of such images, let $\ell$ be
+the total length, $\kappa$ the maximum of $\|\gamma''+\gamma\|$ over both
+intervals and $\Delta>0$ the minimum of $\arccos\langle x,y\rangle$ over
+$M_+\times M_-$.
+
+For $L\in\mathbb N=\{0,1,\ldots\}$ and $f\colon S^{d-1}\to\R$ on the
+entire sphere, let $\|f\|_L$ denote the reproducing kernel Hilbert space
+(RKHS) norm for the depth-$L$ homogeneous ReLU neural tangent kernel
+$\Theta_L$, with value $\infty$ outside the space. Set
+\[
+  \cost_L(P)=\inf\{\|f\|_L : f\ge 1\ \text{on } M_+,\quad
+                                  f\le -1\ \text{on } M_-\}.
+\]
+
+\begin{theorem}
+For every $0<b\le 1/3$, the arcs \eqref{eq:arcs} form a disjoint simple
+pair $P(b)$ in $S^3$ with
+\[
+  \ell\le 16\pi,\qquad 0\le\kappa\le 10,\qquad
+  0<\Delta=\arccos(1-2b^2)\le\pi b .
+\]
+Their costs satisfy
+\[
+  \cost_2(P(b))=\infty,\qquad
+  0<\cost_3(P(b))\le \left\|\frac{g}{a^2b}\right\|_3
+     \le \frac{8\pi}{a^2b}\le\frac{16\pi}{b}\le\frac{16\pi^2}{\Delta}.
+\]
+\end{theorem}
+
+Put $H=1+\Delta^{-1}+\kappa$ and $R=H+\ell$.
+For $P_n=P(1/(n+3))$, $n=0,1,\ldots$, we have $\Delta_n\to0$ and
+$\ell_n,\kappa_n\le 16\pi+10$. Since $H\ge1$ and $R\ge\Delta^{-1}$,
+the same $A=3+16\pi^2$ and $m=1$ give
+\[
+  2\le L_n=3\le A H_n^m,\qquad 0<\cost_{L_n}(P_n)\le A R_n^m .
+\]
+For every $C>0$ and integer $k\ge0$, the finite product
+$C\Delta_n^{-k}\cost_{L_n}(P_n)$ is strictly less than $\cost_2(P_n)$
+for every $n$. Already $P_0$ rules out any bound
+$\cost_2(P)\le C R^k\cost_L(P)$ uniform over dimensions, pairs and
+$2\le L\le A H^m$ for the budget $A=3$, $m=0$.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.92\linewidth]{figures/fig1.pdf}
+  \caption{At $b=1/3$ and $a=\sqrt{8}/3$, the dots mark $t=j\pi/2$ for
+    $j=0,1,2,3$ on both arcs in stereographic projection. The dashed geodesic
+    from $p_+(0)$ to $p_-(\pi)$ realizes $\Delta=\arccos(7/9)$.}
+  \label{fig:fig1}
+\end{figure}
+
+\begin{proof}
+The arcs lie on $S^3$ since $a^2+b^2=1$. Their first coordinates determine
+$t$ on the given interval, and the opposite values of $g$ ensure disjointness.
+Both have constant speed $v=\sqrt{a^2+4b^2}\in[1,2]$, so
+$\gamma_\pm(s)=p_\pm(s/v)$ are smooth unit-speed parametrizations on
+$[0,3\pi v/2]$. Thus $\ell=3\pi v\le16\pi$. Twice differentiating gives
+the same constant squared curvature on both arcs,
+\[
+  \|\gamma_\pm''+\gamma_\pm\|^2
+  =a^2(1-v^{-2})^2+b^2(1-4v^{-2})^2.
+\]
+Using $v^4\ge1$ and $a^2+b^2=1$, then the triangle inequality, we get
+\[
+  \|\gamma_\pm''\|^2=\frac{a^2+16b^2}{v^4}\le16,\qquad
+  \|\gamma_\pm''+\gamma_\pm\|\le4+1\le10.
+\]
+
+The closest points occur half a turn apart, as in Figure~\ref{fig:fig1}.
+Indeed, writing $c=\cos(s-t)$ and using the real inner product gives
+\[
+  1-2b^2-\langle p_+(s),p_-(t)\rangle
+  =(1+c)\bigl(a^2-2b^2(1-c)\bigr)\ge0 ,
+\]
+since $a^2-4b^2=1-5b^2>0$. Equality at $(s,t)=(0,\pi)$ gives the stated
+minimum angle. Since $0<1-2b^2<1$, we have $0<\Delta<\pi/2$.
+Concavity of sine on $[0,\pi/2]$ gives
+\[
+  \frac{2\Delta}{\pi}\le\sin\Delta
+  =\sqrt{1-(1-2b^2)^2}\le2b.
+\]
+
+\medskip
+\noindent\textit{The kernels.}
+We use the variance-preserving scaling with all weights trained
+\cite[(4), (7)]{BB}. Write $T(x,y)=\langle x,y\rangle$ and put
+\[
+  D(u)=\frac12+\frac{\arcsin u}{\pi},\qquad
+  Q(u)=\frac{\sqrt{1-u^2}}{\pi}+uD(u) \qquad(-1\le u\le1).
+\]
+Counting the linear readout in the depth, start from $(T,T)$ and apply
+$(q,\theta)\mapsto(Q(q),Q(q)+\theta D(q))$ entrywise $\max(L-1,0)$ times.
+The second component is $\Theta_L$, so $\Theta_0=\Theta_1=T$.
+
+Write $K\succeq F$ if $K-F$ is positive semidefinite on every finite list
+of sphere points. For $r\ge0$ the RKHS ball is given by
+\begin{equation}\label{eq:ball}
+  \|f\|_L\le r\quad\Longleftrightarrow\quad
+  f\otimes f\preceq r^2\Theta_L,\qquad (f\otimes f)(x,y)=f(x)f(y).
+\end{equation}
+Indeed, the right side says exactly that
+$\sum_i c_i\Theta_L(\cdot,x_i)\mapsto\sum_i c_i f(x_i)$ is well defined
+with norm at most $r$. Its Riesz representative on the completion equals
+$f$ by evaluation, and the converse follows by Cauchy--Schwarz.
+
+\medskip
+\noindent\textit{Depth two.}
+The four points $x_j=p_+(j\pi/2)$, $0\le j\le3$, sum to zero since
+$\sum_j i^j=\sum_j(-1)^j=0$. As $D(u)+D(-u)=1$ and
+$\Theta_2=Q(T)+TD(T)$, we get
+\[
+ S_2(x)=2\Big\langle x,\sum_{j=0}^3 x_j\Big\rangle=0,\qquad
+ S_L(x)=\sum_{j=0}^3\bigl[\Theta_L(x,x_j)-\Theta_L(x,-x_j)\bigr].
+\]
+On $z=(x_0,\ldots,x_3,-x_0,\ldots,-x_3)$ take
+$w=(1,1,1,1,-1,-1,-1,-1)^\top$. Then $\Theta_2[z]w=(S_2(z_i))_i=0$,
+where $\Theta_2[z]$ is the Gram matrix on $z$. For any separator $f$,
+the vector $y=(f(z_i))_i$ satisfies $B=w^\top y=\sum_j(f(x_j)-f(-x_j))\ge8$.
+If $\|f\|_2\le r<\infty$, then \eqref{eq:ball} gives
+\[
+  0\le w^\top(r^2\Theta_2[z]-yy^\top)w=-B^2<0.
+\]
+Thus every separator has infinite extended norm at depth two.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.92\linewidth]{figures/fig2.pdf}
+  \caption{The kernels as functions of angle and their signed sums along
+    the arcs at $b=1/3$. Here $S_2$ vanishes identically. The dashed lines
+    give $f(p_\pm(t))=\pm1$ for $f=27g/8$, with $\|f\|_3\le27\pi$.}
+  \label{fig:fig2}
+\end{figure}
+
+\medskip
+\noindent\textit{Depth three.}
+Figure~\ref{fig:fig2} compares the signed sums with the cubic separator
+$f=g/(a^2b)$. To bound its norm, we extract a cubic term from the kernel
+in the positive semidefinite order. We apply scalar functions and powers
+entrywise and write $\circ$ for the entrywise product.
+
+For $K\succeq0$ with entries in $[-1,1]$, we have
+\begin{equation}\label{eq:positive}
+  D(K)\succeq K/\pi,\qquad Q(K)\succeq K/2 .
+\end{equation}
+For $|u|<1$ the binomial series gives
+\[
+  h(u)=(1-u^2)^{-1/2}-1
+  =\sum_{n\ge1}\binom{n-1/2}{n}u^{2n}.
+\]
+The coefficients are positive. By the Schur product theorem each even
+power of a positive semidefinite matrix is positive semidefinite.
+Taking limits in finite quadratic forms gives $h(K)\succeq0$ whenever
+all entries of $K$ lie in $(-1,1)$.
+
+Suppose $\phi$ is continuous on $[-1,1]$, $\phi(0)\ge0$, and
+$\phi'$ preserves positive semidefiniteness on $(-1,1)$.
+For $0<r<1$, $rK\succeq0$ has entries in $(-1,1)$. Thus for any
+finite coefficient vector $c$, the Schur product theorem gives
+\[
+  F(r)=c^\top\phi(rK)c,\qquad
+  F'(r)=c^\top\bigl(\phi'(rK)\circ K\bigr)c\ge0
+  \quad(0<r<1).
+\]
+Continuity at both endpoints gives $F(1)\ge F(0)=\phi(0)(\sum_i c_i)^2\ge0$.
+First take $\phi(u)=\arcsin u-u$, with derivative $h$ and $\phi(0)=0$.
+Thus $\arcsin K-K\succeq0$, giving the first inequality in
+\eqref{eq:positive} by scaling by $1/\pi$ and adding the constant
+matrix with entries $1/2$. Next take $\phi(u)=Q(u)-u/2$.
+Here $\phi(0)=1/\pi$ and $Q'=D$ on $(-1,1)$, so
+$\phi'(u)=\arcsin(u)/\pi$. Since $\arcsin K\succeq K\succeq0$,
+this gives the second inequality.
+
+As $Q(-1)=0$, $Q(1)=1$ and $Q'\ge0$ in the interior,
+\eqref{eq:positive} applies to the Gram kernel $T$ and then to $Q(T)$.
+In particular $Q(Q(T)),D(Q(T))\succeq0$, and
+\[
+\begin{aligned}
+ \Theta_2-\frac{T^2}{\pi}
+ &=Q(T)+T\circ\left(D(T)-\frac{T}{\pi}\right)\succeq0,\\
+ D(Q(T))-\frac{T}{4\pi}
+ &=\left(D(Q(T))-\frac{Q(T)}{\pi}\right)
+   +\frac{Q(T)-T/2}{\pi}+\frac{T}{4\pi}\succeq0.
+\end{aligned}
+\]
+The recursion gives
+\[
+  \Theta_3-\frac{T^3}{4\pi^2}
+  =Q(Q(T))+\left(\Theta_2-\frac{T^2}{\pi}\right)\circ D(Q(T))
+   +\frac{T^2}{\pi}\circ\left(D(Q(T))-\frac{T}{4\pi}\right).
+\]
+Each summand is positive semidefinite by the preceding bounds and the
+Schur product theorem.
+
+For $x\in S^3$ write $g(x)=(x_0^2-x_1^2)x_2+2x_0x_1x_3$.
+In any finite sum $v=\sum_x c_x x^{\otimes3}$ let $A,B,C$ be the
+coordinates indexed by the ordered triples $(0,0,2),(1,1,2),(0,1,3)$,
+respectively. Expanding over all ordered triples gives
+$\sum_i v_i^2=\sum_{x,y}c_x c_y T(x,y)^3$. Now
+\[
+  \left(\sum_x c_x g(x)\right)^2=(A-B+2C)^2
+  \le4(A^2+B^2+2C^2)\le16\sum_i v_i^2.
+\]
+The slack in the first inequality is $(A+B)^2+2(A-C)^2+2(B+C)^2$,
+and each coordinate square is at most $\sum_i v_i^2$. Hence
+\[
+  g\otimes g\preceq 16T^3\preceq (8\pi)^2\Theta_3 .
+\]
+Now \eqref{eq:ball} gives $\|f\|_3\le8\pi/(a^2b)$, and $a^2\ge1/2$ and
+$\Delta\le\pi b$ give the remaining upper bounds. Finally,
+$Q(1)=D(1)=1$ gives $\Theta_3(x,x)=3$, so every feasible radius satisfies
+$3r^2\ge1$ at any point of $M_+$. Hence the infimum is positive.
+\end{proof}
+
+The theorem and the polynomial comparison were verified in Lean~4.
+
+\begin{thebibliography}{9}
+\bibitem{BB}
+A. Bietti and F. Bach, \href{https://arxiv.org/abs/2009.14397}{\emph{Deep
+equals shallow for ReLU networks in kernel regimes}}, ICLR (2021).
+\bibitem{WBGW}
+T. Wang, S. Buchanan, D. Gilboa and J. Wright,
+\href{https://arxiv.org/abs/2107.14324}{\emph{Deep networks provably classify
+data on curves}}, Adv. Neural Inf. Process. Syst. \textbf{34} (2021), 28940--28953.
+\end{thebibliography}
+\end{document}
