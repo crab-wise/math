@@ -1,0 +1,129 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+\definecolor{linkblue}{HTML}{1B5078}
+\usepackage[colorlinks=true,allcolors=linkblue,pdfusetitle]{hyperref}
+
+\newtheorem*{theorem}{Theorem}
+\DeclarePairedDelimiter{\norm}{\lVert}{\rVert}
+\captionsetup[figure]{width=0.92\linewidth,skip=5pt}
+\setlength{\textfloatsep}{10pt plus 3pt minus 2pt}
+\title{When a constant rule beats the nearest-mean classifier}
+\author{Jesse Silver}
+
+\begin{document}
+\begin{abstract}
+Consider three equally likely planar Gaussians with identity covariance and
+means forming an equilateral triangle on the unit circle. From any $x$
+with $\norm{x}<4$, a Euclidean perturbation of length at most $5$ can
+reach any vertex. Markov's inequality gives the nearest-mean rule an
+adversarial risk of at least $13/16$, compared with $2/3$ for constant prediction.
+\end{abstract}
+\maketitle
+
+Fix $p\ge2$ and $\mu>0$. In each of the equally likely classes $k\in K=\{0,1,2\}$ we observe
+\[
+  X\sim\mathbb P_k=\mathcal N(m_k,I_p),\qquad
+  m_k=\mu\bigl(\cos(2\pi k/3),\sin(2\pi k/3),0,\ldots,0\bigr)\in\mathbb R^p.
+\]
+Using outer probability $\mathbb P_k^*$, define the risk of a Borel rule
+$f\colon\mathbb R^p\to K$ at Euclidean budget $\varepsilon\ge0$ by
+\[
+  R_\varepsilon(f)=\frac13\sum_{k\in K}
+  \mathbb P_k^*\bigl\{x:\exists\,\delta\in\mathbb R^p,\,
+  \norm{\delta}\le\varepsilon,\ f(x+\delta)\ne k\bigr\}.
+\]
+
+Let $g(x)$ be the least label minimizing $\norm{x-m_k}$. This rule is
+Borel by continuity of the distances and is a Bayes rule since the
+class densities are proportional to $\exp(-\norm{x-m_k}^2/2)$.
+
+Dobriban, Hassani, Hong and Robey~\cite[Conjecture~D.1]{DHHR} propose that
+$R_\varepsilon(g)\le R_\varepsilon(f)$ for all $p\ge2$, $\mu,\varepsilon>0$
+and all such $f$. In their distance formula we read $\arg\min$ for $\arg\max$, as in their diagram.
+
+\begin{theorem}
+For $p=2$, $\mu=1$ and $\varepsilon=5$, the constant rule $c(x)=0$ satisfies
+\[
+  R_5(c)=\frac23,\qquad R_5(g)\ge\frac{13}{16}=R_5(c)+\frac7{48}.
+\]
+\end{theorem}
+
+\begin{proof}
+The safe region $S_k$ in Figure~\ref{fig:fig1} consists of the centers
+of closed disks of radius $5$ contained in the Voronoi cell
+$V_k=\{z:g(z)=k\}$. The open red disk misses all three safe regions
+because every point in it can reach every vertex.
+
+Indeed, for true label $k$, choose $y=m_1$ if $k=0$ and $y=m_0$ otherwise.
+Each vertex is its own unique nearest mean, so $g(y)\ne k$.
+For $\norm{x}<4$ the perturbation $\delta=y-x$ forces an error since
+\[
+  \norm{\delta}\le\norm{y}+\norm{x}<1+4=5,\qquad
+  g(x+\delta)=g(y)\ne k.
+\]
+Figure~\ref{fig:fig2} shows the choice $y=m_0$ for class $1$.
+
+Under $\mathbb P_k$ each coordinate has variance one, so the sum of
+the two second moments is
+\[
+  \mathbb E_k\norm{X}^2
+    =\sum_{i=1}^2\bigl(1+(m_k)_i^2\bigr)=2+\norm{m_k}^2=3.
+\]
+By Markov's inequality the error probability in each class is at least
+\[
+  \mathbb P_k(\norm{X}<4)
+  =1-\mathbb P_k(\norm{X}^2\ge16)
+  \ge 1-\frac3{16}=\frac{13}{16}.
+\]
+Averaging gives $R_5(g)\ge13/16$.
+
+For any means and any $\varepsilon\ge0$, the Borel rule $c$ never errs
+on class $0$. On classes $1$ and $2$ it errs even for $\delta=0$.
+Thus $R_\varepsilon(c)=2/3$ and $R_5(g)-R_5(c)\ge13/16-2/3=7/48>0$,
+disproving the conjecture.
+\end{proof}
+
+\begin{figure}[!t]
+  \centering
+  \includegraphics[width=0.92\linewidth]{figures/fig1.pdf}
+  \caption{The circles about the unit means are Gaussian density contours
+  of radii $1/2$ and $1$. Eroding each $120^\circ$ Voronoi cell $V_k$ by a
+  closed disk of radius $5$ moves both sides inward by $5$. Facing edges
+  are then $10$ apart, and the apex of $\overline{S_k}$ lies at radius
+  $5/\sin 60^\circ=10/\sqrt3$.}
+  \label{fig:fig1}
+\end{figure}
+
+\begin{figure}[!t]
+  \centering
+  \includegraphics[width=0.92\linewidth]{figures/fig2.pdf}
+  \caption{For class $1$, the closed disk of radius $5$ about the wrong
+  vertex $m_0$ contains every $x$ with $\norm{x}<4$. Applying the same
+  argument to each class and using Markov's inequality gives the lower
+  bound $13/16$ for the nearest-mean rule, exactly $7/48$ above the constant
+  rule's risk of $2/3$.}
+  \label{fig:fig2}
+\end{figure}
+
+Dai et al.~\cite[Appendix~E.1]{Dai} compared the two rules on finite
+samples from three planar Gaussians. The counterexample above has been
+verified in Lean~4.
+
+\begin{thebibliography}{9}
+\bibitem{DHHR}
+E.~Dobriban, H.~Hassani, D.~Hong and A.~Robey,
+\href{https://doi.org/10.1109/TIT.2022.3205449}{\emph{Provable tradeoffs in adversarially robust classification}},
+IEEE Trans. Inform. Theory \textbf{69} (2023), no.~12, 7793--7822.
+See \href{https://arxiv.org/pdf/2006.05161\#page=42}{Appendix~D of arXiv:2006.05161}.
+
+\bibitem{Dai}
+S.~Dai, W.~Ding, A.~N.~Bhagoji, D.~Cullina, B.~Y.~Zhao, H.~Zheng and P.~Mittal,
+\href{https://doi.org/10.52202/075280-2153}{\emph{Characterizing the optimal $0$--$1$ loss for multi-class classification with a test-time attacker}},
+Adv. Neural Inf. Process. Syst. \textbf{36} (2023), 49467--49489.
+\end{thebibliography}
+\end{document}

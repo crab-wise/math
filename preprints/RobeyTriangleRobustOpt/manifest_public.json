@@ -1,0 +1,23 @@
+{
+  "id": "tml-robey-triangle-robust-opt",
+  "slug": "RobeyTriangleRobustOpt",
+  "title": "Optimal l_2-Robust Classifier for Balanced Gaussian Means on an Equilateral Triangle",
+  "paper_title": "When a constant rule beats the nearest-mean classifier",
+  "domain": "Gaussian Isoperimetry / Geometric Probability / Robust Learning Theory",
+  "subject": "math.ST",
+  "source": "Edgar Dobriban, Hamed Hassani, David Hong, and Alexander Robey (2023), Provable Tradeoffs in Adversarially Robust Classification, IEEE Trans",
+  "source_url": "https://arxiv.org/abs/2006.05161",
+  "direction": "counterexample",
+  "abstract": "Three equally likely planar Gaussian classes have identity covariance and means at the vertices of an equilateral triangle on the unit circle. From any point less than 4 units from the origin, a Euclidean perturbation of length at most 5 can reach any vertex. Markov's inequality then gives the nearest-mean rule an adversarial risk of at least 13/16, while a constant rule has risk 2/3. This gap of at least 7/48 disproves the unrestricted form of Conjecture D.1 of Dobriban, Hassani, Hong and Robey.",
+  "finished_at": "2026-12-20T06:20:06Z",
+  "pdf_pages": 2,
+  "lemma_count": 7,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "statement_sha256": "dfe360088769d6c6c715f1bf7dac907132f5d685ac110fa52b2188b507241fd7",
+  "release_tag": "proof-RobeyTriangleRobustOpt",
+  "tar_name": "lean_package.tar.gz"
+}

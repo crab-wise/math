@@ -1,0 +1,3 @@
+VISUAL_CHECK: PASS
+
+Figure 1 correctly depicts Lean’s unit means, equilateral triangle, Voronoi cells, density contours, and safe regions with the prescribed tie exclusions and perpendicular separation of 10. Figure 2 faithfully illustrates the wrong-vertex witness, perturbation length \(\sqrt{13}<5\), Markov bound \(13/16\), constant risk \(2/3\), and certified gap \(7/48\). The verifier passed genuine mathematical checks using exact arithmetic and independently reconstructed polygon intersections. All four PNGs matched fresh in-memory renders pixel for pixel, and both manuscript pages have accurate captions, legible labels, intact floats, and no visible clipping or text overlap.

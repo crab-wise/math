@@ -1,0 +1,16 @@
+[
+  {
+    "id": "fig1",
+    "title": "Voronoi cells and safe regions",
+    "caption": "The circles about the three unit means are Gaussian density contours of radii 1/2 and 1. Eroding each 120° cell by a closed disk of radius 5 separates facing edges by 10 and places the apices of the closures at radius 10/√3.",
+    "pdf": "figures/fig1.pdf",
+    "png": "figures/fig1.png"
+  },
+  {
+    "id": "fig2",
+    "title": "A wrong vertex and a certified risk gap",
+    "caption": "For class 1, every x with ‖x‖ < 4 can reach the wrong vertex m₀ within budget 5. Applying the same argument to each class and using Markov’s inequality gives nearest-mean risk at least 13/16, exceeding the constant rule’s 2/3 by at least 7/48.",
+    "pdf": "figures/fig2.pdf",
+    "png": "figures/fig2.png"
+  }
+]
