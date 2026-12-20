@@ -1,0 +1,9 @@
+[
+  {
+    "id": "fig1",
+    "title": "Alternating projections and energy decrease",
+    "caption": "For W = [e₁, e₂] and A₀ = [e₂, e₃] in four dimensions, the first three tangent projections Yₖ and polar updates are shown with the second columns of the iterates through A₃₃ and their limit L. The drop in squared Frobenius distance to the tangent space exceeds half the squared step length at each displayed iteration.",
+    "pdf": "figures/fig1.pdf",
+    "png": "figures/fig1.png"
+  }
+]

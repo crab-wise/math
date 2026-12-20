@@ -1,0 +1,11 @@
+name = "math_pipeline"
+version = "0.1.0"
+defaultTargets = ["Problems"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "master"
+
+[[lean_lib]]
+name = "Problems"

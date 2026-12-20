@@ -1,6 +1,16 @@
 # All problems
 
-10 problems solved so far.
+11 problems solved so far.
+
+## Global Convergence of Alternating Projections Between the Stiefel Manifold and Its Tangent Space (`CesistaStiefelAltProj`)
+
+- Problem: Global Convergence of Alternating Projections Between the Stiefel Manifold and Its Tangent Space
+- Source: Franz Louis Cesista (2025), Heuristic Solutions for Steepest Descent on the Stiefel Manifold, leloykun.github.io/ponder/steepest-descent-sti (https://leloykun.github.io/ponder/steepest-descent-stiefel/)
+- Outcome: proof (2-page PDF, 42 Lean lemmas, 0 sorry)
+- Statement SHA-256: `e0eb02907306a38cb16b4ae5bc0574f1519af423ca141e7a040bc44e3ba3525f`
+- Links: [folder](https://github.com/crab-wise/math/tree/main/preprints/CesistaStiefelAltProj) | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/CesistaStiefelAltProj/paper.pdf) | [lean/](https://github.com/crab-wise/math/tree/main/preprints/CesistaStiefelAltProj/lean) | [release](https://github.com/crab-wise/math/releases/tag/proof-CesistaStiefelAltProj) | [lean_package.tar.gz](https://github.com/crab-wise/math/releases/download/proof-CesistaStiefelAltProj/lean_package.tar.gz)
+
+Fix a tangent space of the real Stiefel manifold of m by n matrices, where m and n are positive integers and m is at least twice n. Starting from any point of the manifold, alternate orthogonal projection onto this tangent space with taking the polar factor. If every tangent projection has full column rank, the orbit has finite length and converges to a single point of the intersection. The component perpendicular to the columns of the base point gives a cubic bound on singular values above one. A trace identity controls those below one, and the fourth root of the squared distance to the tangent space bounds the remaining length up to a constant.
 
 ## When a constant rule beats the nearest-mean classifier (`RobeyTriangleRobustOpt`)
 

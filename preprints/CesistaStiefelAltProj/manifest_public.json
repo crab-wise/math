@@ -1,0 +1,23 @@
+{
+  "id": "mirendil-cesista-stiefel-altproj",
+  "slug": "CesistaStiefelAltProj",
+  "title": "Global Convergence of Alternating Projections Between the Stiefel Manifold and Its Tangent Space",
+  "paper_title": "Global Convergence of Alternating Projections Between the Stiefel Manifold and Its Tangent Space",
+  "domain": "Matrix Analysis / Riemannian Optimization / Dynamical Systems",
+  "subject": "math.OC",
+  "source": "Franz Louis Cesista (2025), Heuristic Solutions for Steepest Descent on the Stiefel Manifold, leloykun.github.io/ponder/steepest-descent-sti",
+  "source_url": "https://leloykun.github.io/ponder/steepest-descent-stiefel/",
+  "direction": "positive",
+  "abstract": "Fix a tangent space of the real Stiefel manifold of m by n matrices, where m and n are positive integers and m is at least twice n. Starting from any point of the manifold, alternate orthogonal projection onto this tangent space with taking the polar factor. If every tangent projection has full column rank, the orbit has finite length and converges to a single point of the intersection. The component perpendicular to the columns of the base point gives a cubic bound on singular values above one. A trace identity controls those below one, and the fourth root of the squared distance to the tangent space bounds the remaining length up to a constant.",
+  "finished_at": "2026-12-20T06:58:15Z",
+  "pdf_pages": 2,
+  "lemma_count": 42,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "statement_sha256": "e0eb02907306a38cb16b4ae5bc0574f1519af423ca141e7a040bc44e3ba3525f",
+  "release_tag": "proof-CesistaStiefelAltProj",
+  "tar_name": "lean_package.tar.gz"
+}

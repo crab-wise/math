@@ -1,0 +1,160 @@
+\documentclass[11pt]{amsart}
+\usepackage[hmargin=1in,vmargin=0.95in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx,booktabs,xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{microtype}
+\definecolor{inkblue}{RGB}{24,73,119}
+\usepackage[colorlinks=true,allcolors=inkblue]{hyperref}
+\hypersetup{pdfauthor={Jesse Silver},
+  pdftitle={Global Convergence of Alternating Projections Between the Stiefel Manifold and Its Tangent Space}}
+
+\newtheorem*{theorem}{Theorem}
+\DeclareMathOperator{\St}{St}
+\DeclareMathOperator{\rank}{rank}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{^{\mathsf T}}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+
+\title[Alternating projections on the Stiefel manifold]{Global Convergence of Alternating Projections\\
+  Between the Stiefel Manifold and Its Tangent Space}
+\author{Jesse Silver}
+
+\begin{document}
+\begin{abstract}
+For $m\ge 2n>0$, we alternate projections between the real Stiefel
+manifold $\St(m,n)$ and a fixed tangent space. Every orbit starting
+on the manifold with full-rank tangent projections has finite length
+and converges to a point of the intersection. A cubic estimate controls
+singular values above one, and a trace identity controls those below one.
+\end{abstract}
+\maketitle
+
+Projecting a frame onto a tangent space can destroy orthonormality.
+The polar factor restores it but can destroy tangency. Cesista~\cite[Section~5.2]{Cesista}
+proposed alternating these steps.
+
+In $\R^{m\times n}$ consider the Stiefel manifold and its tangent space at $W\in\St(m,n)$,
+\[
+  \St(m,n)=\{A\in\R^{m\times n}:A\T A=I_n\},\qquad
+  T_W=\{X\in\R^{m\times n}:W\T X+X\T W=0\}.
+\]
+The Frobenius projection onto $T_W$ is $PX=X-WM(X)$,
+where $M(X)=\tfrac12(W\T X+X\T W)$. Indeed, $W\T PX$ is skew-symmetric,
+and $\langle WM(X),Z\rangle_F=\langle M(X),W\T Z\rangle_F=0$
+for $Z\in T_W$ since symmetric and skew-symmetric matrices are orthogonal.
+
+\begin{theorem}
+For integers $m\ge 2n>0$ and $W,A_0\in\St(m,n)$, set, with the positive square root,
+\[
+  Y_k=PA_k,\qquad H_k=(Y_k\T Y_k)^{1/2},\qquad
+  A_{k+1}=Y_kH_k^{-1}\qquad(k\ge0).
+\]
+If $\rank Y_k=n$ for all $k\ge0$, then $A_k\to L$ for some $L\in\St(m,n)\cap T_W$.
+\end{theorem}
+
+Let $E_k=\norm{A_k-Y_k}_F^2$ be the squared distance to $T_W$.
+Figure~\ref{fig:fig1} illustrates how the drop in $E_k$ bounds the squared
+step length. The drop in $E_k^{1/4}$ will bound the step length itself.
+
+\begin{proof}
+Use Euclidean and induced operator norms unless marked $F$.
+Write $A=A_k$, $B=A_{k+1}$, $H=H_k$ and $Y=Y_k=BH$.
+Full rank gives $H>0$ and $B\T B=H^{-1}Y\T YH^{-1}=I_n$.
+
+First we bound the singular values of $Y$ away from zero.
+For a unit eigenvector $v$ of $M(A_0)$ with eigenvalue $s$,
+$\langle A_0v,Wv\rangle=s$, so $0<\norm{Y_0v}^2
+=\norm{A_0v-sWv}^2=1-s^2$. Thus $\rho=\norm{M(A_0)}<1$.
+
+If $Hv=tv$ with $\norm v=1$, then
+$|1-t|\le\norm{Av-Yv}\le\norm{M(A)}$ by the reverse triangle inequality.
+Since $M(Y)=0$ and $\norm{M(X)}\le\norm X$ by the triangle inequality,
+\[
+  \norm{M(B)}=\norm{M(B-Y)}\le\norm{B-Y}=\norm{I-H}\le\norm{M(A)}.
+\]
+Hence every eigenvalue of every $H_k$ lies in $[\delta,2]$,
+where $\delta=1-\rho>0$.
+
+Take an orthonormal eigenbasis $Hv_i=t_i v_i$ and put
+$D=B-A$, $d=\norm D_F$. As $Av_i$ and $Bv_i$ are unit vectors,
+$\norm{Av_i-t_iBv_i}^2=(1-t_i)^2+t_i\norm{Dv_i}^2$.
+Summing and using $A-Y\perp Y$ gives
+\begin{equation}\label{drop}
+ n-\sum_i t_i^2=E_k=\sum_i(1-t_i)^2+Q,\qquad
+ Q=\sum_i t_i\norm{Dv_i}^2\in[\delta d^2,2d^2].
+\end{equation}
+Since $Y\in T_W$, we have $\sum_i(1-t_i)^2=\norm{B-Y}_F^2\ge E_{k+1}$.
+Thus \eqref{drop} gives both
+\begin{equation}\label{balance}
+  E_k-E_{k+1}\ge\delta d^2,\qquad
+  \sum_i t_i(1-t_i)=Q/2\le d^2.
+\end{equation}
+
+To control the negative terms in \eqref{balance}, look perpendicular
+to the columns of $W$. There the tangent projection changes nothing,
+so for $Z=I-WW\T$ we have $ZA=ZY=ZBH$.
+
+If $Hv=tv$ with $\norm v=1$ and $t>1$, then
+$t\norm{W\T Bv}\le1$ since $W\T Y=\tfrac12(W\T A-A\T W)$
+has norm at most one. Thus $\norm{ZBv}^2=1-\norm{W\T Bv}^2\ge1-t^{-2}$. Since $t\le2$,
+\[
+ d^2\ge\norm{ZDv}^2=(t-1)^2\norm{ZBv}^2
+ \ge (t-1)^2(1-t^{-2})\ge\tfrac14(t-1)^3.
+\]
+
+Put $r=d^{2/3}$ and $S=\sum_i t_i(1-t_i)$. If $r\le1$, then
+$S\le r^3\le r^2\le r$ by \eqref{balance}. If $r\ge1$, then $S\le n$
+since each summand is at most one. Thus $S\le(1+n)r$ and $S\le(1+n)r^2$.
+
+Once the negative summands are controlled, the trace identity bounds each
+positive summand separately.
+The cubic bound gives $t_i-1\le2r$. Since $0<t_i\le2$, each
+$t_i(1-t_i)+4r$ is nonnegative and hence at most their sum
+$S+4nr\le(1+5n)r$. For $t_i\le1$, this gives $\delta(1-t_i)\le(1+5n)r$.
+Thus $(1-t_i)^2\le b^2r^2$ for all $i$, with $b=2+(1+5n)/\delta$.
+By \eqref{drop} and \eqref{balance},
+\[
+ E_k=\sum_i(1-t_i)^2+2S\le Cr^2,\qquad C=nb^2+2(1+n).
+\]
+Since $C\ge1$, we have $E_k^3\le C^3d^4\le(Cd)^4$, so $E_k^{3/4}\le Cd$.
+
+Set $x_k=E_k^{1/4}$. By \eqref{balance}, $x_k\ge x_{k+1}$ and
+\[
+ \delta d^2\le x_k^4-x_{k+1}^4
+ \le 4x_k^3(x_k-x_{k+1})\le 4Cd(x_k-x_{k+1}).
+\]
+Thus $d\le(4C/\delta)(x_k-x_{k+1})$ even if $d=0$.
+Summing gives finite length, so $(A_k)$ is Cauchy and $A_k\to L$.
+As $d\to0$, also $E_k\to0$, whence $PL=L$ and $L\T L=I_n$ by continuity.
+\end{proof}
+
+\begin{figure}[!ht]
+  \centering
+  \includegraphics[width=0.92\linewidth]{figures/fig1.pdf}
+  \caption{For $W=[e_1,e_2]$ and $A_0=[e_2,e_3]$ in $\R^4$,
+  (a) tracks the second columns through $A_{33}$, with the first three
+  tangent projections and polar updates. The limit is $L=[e_2,-e_1]$.
+  In (b) each energy drop exceeds half the squared step length.}
+  \label{fig:fig1}
+\end{figure}
+
+\noindent\textit{Example (Figure~\ref{fig:fig1}).}
+Write $A_k=[e_2,-xe_1+ye_3]$, starting at $(x,y)=(0,1)$.
+For $0\le x<1$ and $y=\sqrt{1-x^2}$, we have $Y_k=[se_2,-se_1+ye_3]$
+with $s=(1+x)/2$ and $H_k=\operatorname{diag}(s,t)$, where
+$t=\sqrt{s^2+y^2}>s\ge\tfrac12$. Thus $(x',y')=(s/t,y/t)$ satisfies
+$0<x'<1$, $y'>0$ and $(x')^2-x^2=(1-x)^2(1+3x)/(5-3x)>0$.
+Passing to the limit gives $x\uparrow1$ and $y\to0$, hence $L=[e_2,-e_1]$.
+Only the second column changes, so \eqref{drop} gives
+$E_k-E_{k+1}\ge Q=td^2>\tfrac12d^2$.
+
+\medskip
+\noindent The theorem was verified in Lean~4.
+
+\begin{thebibliography}{1}
+\bibitem{Cesista}
+F.~L. Cesista, \href{https://leloykun.github.io/ponder/steepest-descent-stiefel/}{\emph{Heuristic Solutions for Steepest Descent on the Stiefel Manifold}},
+July 18, 2025.
+\end{thebibliography}
+\end{document}

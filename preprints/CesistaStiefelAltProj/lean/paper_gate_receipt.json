@@ -1,0 +1,20 @@
+{
+  "schema": "astra-paper-gate-receipt/v1",
+  "certified_at": "2026-12-20T06:58:15Z",
+  "slug": "CesistaStiefelAltProj",
+  "statement_sha256": "e0eb02907306a38cb16b4ae5bc0574f1519af423ca141e7a040bc44e3ba3525f",
+  "final_tex_sha256": "104b62c056eec7559464f4550ac8a39bc9be6bf1e4ef299b9e8d04ca9ddd5f02",
+  "final_pdf_sha256": "ae4b43cc3e21b81476aea05ec7c2b4d61c9e407f97e09d34cbcf2bf2432c4112",
+  "final_figures_sha256": "e2a54ae158d67f896abb294c362f0cac7d3c9b519cb16612698d0345356d1c0d",
+  "doublecheck_status": "PASS",
+  "doublecheck_tex_sha256": "104b62c056eec7559464f4550ac8a39bc9be6bf1e4ef299b9e8d04ca9ddd5f02",
+  "doublecheck_pdf_sha256": "ae4b43cc3e21b81476aea05ec7c2b4d61c9e407f97e09d34cbcf2bf2432c4112",
+  "visual_check_status": "PASS",
+  "visual_programmatic_ok": true,
+  "visual_check_figures_sha256": "e2a54ae158d67f896abb294c362f0cac7d3c9b519cb16612698d0345356d1c0d",
+  "visual_check_pdf_sha256": "ae4b43cc3e21b81476aea05ec7c2b4d61c9e407f97e09d34cbcf2bf2432c4112",
+  "clarity_status": "PASS",
+  "clarity_rounds": 2,
+  "static_code_leaks": [],
+  "static_slop_flags": []
+}
