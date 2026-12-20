@@ -1,0 +1,127 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[hmargin=1in,vmargin=0.75in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,graphicx,booktabs,tabularx,xcolor}
+\definecolor{ink}{HTML}{162E42}
+\definecolor{bluekey}{HTML}{2866A2}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\heading}[1]{\par\medskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\lead}[1]{\textcolor{ink}{\sffamily\bfseries #1.}}
+\newcommand{\fc}{Fc$\gamma$R}
+\newcommand{\model}[1]{\ensuremath{\mathsf{#1}}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\begin{document}
+{\Large\sffamily\bfseries\color{ink}Trial constraints on a Boolean model of Sj\"ogren's disease\par}
+
+Of the $2^{16}=65{,}536$ assignments to the 54-node network's 16 binary hypotheses,
+\textbf{360 match all ten trials}. All 360 require BTK for germinal center (GC)
+B cell persistence and rule out five hypotheses. Ten hypotheses remain unresolved.
+
+\lead{Trial consistency}
+Each model keeps the same mechanism assignment and fixed inputs throughout.
+Each trial or regimen holds its targets off. At baseline, at least one fixed point must
+have both systemic ESSDAI activity and glandular inflammation. A failed trial requires
+systemic activity at some fixed point. A positive trial requires systemic activity to be
+off at every fixed point, with at least one such fixed point under that intervention.
+
+\medskip
+\includegraphics[width=\linewidth]{figures/fig1.pdf}
+\par
+\heading{Figure 1. Joint constraints and witness pairs}
+Letters $A$ through $J$ follow the unresolved hypotheses in Figure~1B.
+Each witness retains the six fixed values and lists only the true hypotheses among the ten.
+For example, \model{BE} sets $B$ and $E$ true and the other eight false.
+
+\smallskip
+{\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\linewidth}{@{}>{\color{bluekey}}c X c c@{}}
+\toprule
+& \textbf{Unresolved hypothesis} & \textbf{True witness} & \textbf{False witness}\\
+\midrule
+$A$ & GC B cells persist after CD20 loss & \model{ABE} & \model{BE}\\
+$B$ & Memory B cells persist after CD20 loss & \model{ABEG} & \model{AEG}\\
+$C$ & Long-lived plasma cells maintain an autonomous niche & \model{BCE} & \model{BE}\\
+$D$ & APRIL alone sustains TACI/BCMA & \model{BDE} & \model{BE}\\
+$E$ & Tfh activation bypasses CD28 & \model{BEF} & \model{BF}\\
+$F$ & Non-Tfh cells express CD40L & \model{BEF} & \model{BE}\\
+$G$ & \fc{} activates BTK & \model{BEG} & \model{BE}\\
+$H$ & \fc{} signaling requires BTK & \model{BEH} & \model{BE}\\
+$I$ & The interferon-stimulated gene module and STAT1 suffice for ESSDAI & \model{BEI} & \model{BE}\\
+$J$ & Th1 and Th17 together sustain glandular inflammation & \model{BEJ} & \model{BE}\\
+\bottomrule
+\end{tabularx}\par}
+\smallskip
+\lead{Joint constraints}
+With the six fixed values, consistency is equivalent to
+\[
+  \bigl(B\lor(A\land G)\bigr)\quad\land\quad(E\lor F)\quad\land\quad\neg(C\land I).
+\]
+The three disjoint groups allow five, three and three choices, respectively.
+The remaining hypotheses $D$, $H$ and $J$ vary freely, giving
+$5\cdot3\cdot3\cdot2^3=360$ assignments.
+
+\newpage
+{\Large\sffamily\bfseries\color{ink}Joint endpoint suppression and model identification\par}
+
+A regimen succeeds if both endpoints are off at every fixed point and at least one
+fixed point with systemic activity off exists under the same intervention.
+Of 18 regimens, only \textbf{telitacicept plus brepocitinib} succeeds in all 360 models.
+Thirteen succeed in some models and four in none.
+
+\includegraphics[width=\linewidth]{figures/fig2.pdf}
+\par
+\lead{Figure 2. Regimen witnesses}
+All 13 contingent regimens in Figure~2B succeed in \model{BE}.
+Those with 240 or 120 successes fail in \model{BCE}. Those with 180 or 150 successes fail in \model{BEJ}.
+
+\heading{Minimal readout panel}
+Three settings and ten binary readings distinguish all 360 models at every fixed point.
+With inputs unchanged, each node reports the value shown in parentheses.
+Invert the \fc{} reading to recover $H$.
+
+{\small\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\linewidth}{@{}c P{0.27\linewidth} P{0.20\linewidth} L@{}}
+\toprule
+& \textbf{Hold off} & \textbf{Hold on} & \textbf{Binary readings}\\
+\midrule
+1 & CD20, memory B cells & BTK, IFN-I & GC B cells ($A$)\\
+\addlinespace
+2 & CD20, BCR, GC B cells, Tfh activation & Immune complexes, \fc{}, CD40 &
+Memory B cells ($B$), long-lived plasma cells ($C$), CD40L ($F$), BTK ($G$), systemic ESSDAI ($I$)\\
+\addlinespace
+3 & BAFF, BTK, CD28, long-lived plasma cells & Immune complexes &
+TACI/BCMA ($D$), Tfh activation ($E$), \fc{}~($\neg H$), glandular inflammation ($J$)\\
+\bottomrule
+\end{tabularx}\par}
+
+\smallskip
+{\small
+Each reading agrees at the least and greatest fixed points, which bound all other fixed
+points by monotonicity. Any panel must distinguish the greatest fixed points alone.
+Order models coordinatewise with $H$ reversed. Then every node reading at the
+greatest fixed point is nondecreasing.
+
+\lead{Why three settings}
+Take $p=\model{ABEFGH}$. To distinguish \model{ABEFH} from \model{BEFH},
+the rules require memory B cells held off and either BTK or BCR held on.
+BTK cannot be held off. To detect a change in $G$ at $p$, BTK must be free and BCR
+cannot be held on. To detect a change in $H$ at $p$, BTK must be held off.
+The three tests require mutually incompatible settings.
+
+\lead{Why ten readings}
+Including $p$, 15 models lie at or below it and 24 at or above it.
+Nine readings would need four ones at $p$ to encode the lower set and five zeros to encode the upper set.
+The 15 lower models would use 15 of 16 patterns on the four active readings,
+each with seven or eight ones. The clamps needed to detect $A$ make that reading
+independent of $B$ and $G$. It is zero at \model{BEFH}, hence zero throughout the lower
+set for $A=0$ by monotonicity and independence. For $A=1$, ones occur in triples
+because all three allowed $(B,G)$ pairs give the same reading.
+Neither seven nor eight is divisible by three.\par}
+
+\lead{Interpretation}
+The bars count models. Agreement across models does not establish clinical efficacy.
+\end{document}

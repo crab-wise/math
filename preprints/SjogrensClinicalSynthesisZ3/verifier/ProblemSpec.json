@@ -1,0 +1,275 @@
+{
+  "schema_version": "sjogrens_clinical_synthesis_v2",
+  "verifier_mode": "z3_clinical_synthesis",
+  "id": "sj-net-phase23-trial-consistency-synthesis",
+  "slug": "SjogrensClinicalSynthesisZ3",
+  "title": "Formal Z3/SMT Consistency Synthesis & Universal Combination-Therapy Inference Across 10 Phase 2/3 Sjogren's Clinical Trials (54-Node IFN-BAFF-CD40-BTK-FcRn-JAK-Epithelial Network)",
+  "source": "Phase 2/3 Sjogren's Clinical Trial Record (NEPTUNUS-1/2 Ianalumab, OASIZ-301 Dazodalibep, TWINSS Iscalimab, Telitacicept Ph2/3, DAHLIAS Nipocalimab, LOUiSSe Remibrutinib, TEARS/TRACTISS Rituximab, ASAP-III Abatacept, TRIPSS Anti-TNF, ETAP Tocilizumab)",
+  "source_url": "https://doi.org/10.1038/s41591-024-03009-3",
+  "statement": "Given a frozen 54-node multi-pathway Sjogren's signaling skeleton spanning salivary gland epithelial stress, FcRn/IgG immune complexes, TLR7/9-IRF5-Type I IFN, JAK1/TYK2-STAT1/3, APC/CD28/ICOS-Tfh-CD40L-IL21, BAFF/APRIL-BAFFR/TACI, BCR-BTK-SYK-NFkB, ectopic germinal centers, and long-lived plasma cells with 16 open binary mechanistic hypotheses (2^16 = 65,536 candidate models), constrain the model space simultaneously against ALL 10 verified Phase 2/3 Sjogren's clinical trial outcomes (6 positive: ianalumab, dazodalibep, iscalimab, telitacicept, nipocalimab, remibrutinib; 4 failed primary endpoints: rituximab, abatacept, etanercept/infliximab, tocilizumab). Use exact Z3 SAT/SMT CEGAR synthesis to: (1) decide global consistency and count all trial-consistent mechanistic models (or emit a minimal UNSAT core if inconsistent), (2) classify ALL 16 open biological hypotheses into mathematically FORCED_TRUE, RULED_OUT, or UNDERDETERMINED (with concrete consistent witness pairs), (3) classify 14 untested monotherapies and dual-target combination therapies into UNIVERSAL_COLLAPSE (eliminating both systemic ESSDAI and glandular inflammation across 100% of trial-consistent models), CONTINGENT (with separating model witnesses), or UNIVERSALLY_INEFFECTIVE, and (4) identify minimal discriminating experimental readouts.",
+  "network_skeleton_file": "network_skeleton.json",
+  "network_skeleton_sha256": "44d84f4ec3cc458e62ad68666ba5fc1db289a545dc4d7991fa7a941642b9b289",
+  "n_nodes": 54,
+  "n_mechanism_bits": 16,
+  "require_healthy_preservation": true,
+  "clinical_trials": [
+    {
+      "name": "Ianalumab (NEPTUNUS-1/2 Phase 3)",
+      "drug": "Ianalumab (VAY736, anti-BAFF-R + ADCC)",
+      "target_clamps": {
+        "BAFFR": 0,
+        "CD20_Mature_B": 0,
+        "Memory_B": 0
+      },
+      "outcome": "positive_primary",
+      "endpoint_predicate": "Systemic_ESSDAI_Activity",
+      "citation": "Bowman et al. Lancet 2022; NEPTUNUS-1/2 Phase 3 (FDA approved)"
+    },
+    {
+      "name": "Dazodalibep (Phase 2 / OASIZ-301 Phase 3)",
+      "drug": "Dazodalibep (CD40L antagonist)",
+      "target_clamps": {
+        "CD40L": 0
+      },
+      "outcome": "positive_primary",
+      "endpoint_predicate": "Systemic_ESSDAI_Activity",
+      "citation": "St. Clair et al. Nature Medicine 2024; OASIZ-301 Phase 3"
+    },
+    {
+      "name": "Iscalimab (TWINSS Phase 2b)",
+      "drug": "Iscalimab (anti-CD40)",
+      "target_clamps": {
+        "CD40": 0
+      },
+      "outcome": "positive_primary",
+      "endpoint_predicate": "Systemic_ESSDAI_Activity",
+      "citation": "Fisher et al. Lancet Rheumatol 2020; TWINSS Lancet 2024"
+    },
+    {
+      "name": "Telitacicept (Phase 2 / China Phase 3)",
+      "drug": "Telitacicept (TACI-Fc dual BAFF + APRIL)",
+      "target_clamps": {
+        "BAFF_Ligand": 0,
+        "APRIL_Ligand": 0
+      },
+      "outcome": "positive_primary",
+      "endpoint_predicate": "Systemic_ESSDAI_Activity",
+      "citation": "Xu et al. Rheumatology 2024; China Phase 3 positive ESSDAI"
+    },
+    {
+      "name": "Nipocalimab (DAHLIAS Phase 2)",
+      "drug": "Nipocalimab (anti-FcRn)",
+      "target_clamps": {
+        "FcRn_Recycling": 0
+      },
+      "outcome": "positive_primary",
+      "endpoint_predicate": "Systemic_ESSDAI_Activity",
+      "citation": "DAHLIAS Phase 2 positive ClinESSDAI"
+    },
+    {
+      "name": "Remibrutinib (LOUiSSe Phase 2)",
+      "drug": "Remibrutinib (BTK inhibitor)",
+      "target_clamps": {
+        "BTK": 0
+      },
+      "outcome": "positive_primary",
+      "endpoint_predicate": "Systemic_ESSDAI_Activity",
+      "citation": "Dorner et al. Ann Rheum Dis 2024 (LOUiSSe Phase 2)"
+    },
+    {
+      "name": "Rituximab (TEARS & TRACTISS Phase 3)",
+      "drug": "Rituximab (anti-CD20)",
+      "target_clamps": {
+        "CD20_Mature_B": 0
+      },
+      "outcome": "failed_primary",
+      "endpoint_predicate": "Systemic_ESSDAI_Activity",
+      "citation": "Devauchelle-Pensec Ann Intern Med 2014; Bowman Arthritis Rheumatol 2017"
+    },
+    {
+      "name": "Abatacept (ASAP-III Phase 3)",
+      "drug": "Abatacept (CTLA4-Ig / CD28 blockade)",
+      "target_clamps": {
+        "CD28_Tcell": 0
+      },
+      "outcome": "failed_primary",
+      "endpoint_predicate": "Systemic_ESSDAI_Activity",
+      "citation": "van Nimwegen Lancet Rheumatol 2020; Baer Ann Rheum Dis 2021"
+    },
+    {
+      "name": "Etanercept / Infliximab (TRIPSS Phase 3)",
+      "drug": "Anti-TNF (etanercept/infliximab)",
+      "target_clamps": {
+        "TNFa": 0
+      },
+      "outcome": "failed_primary",
+      "endpoint_predicate": "Systemic_ESSDAI_Activity",
+      "citation": "Sankar Arthritis Rheum 2004; Mariette Arthritis Rheum 2004"
+    },
+    {
+      "name": "Tocilizumab (ETAP Phase 3)",
+      "drug": "Tocilizumab (anti-IL-6R)",
+      "target_clamps": {
+        "IL6_IL6R": 0
+      },
+      "outcome": "failed_primary",
+      "endpoint_predicate": "Systemic_ESSDAI_Activity",
+      "citation": "Felten et al. Ann Rheum Dis 2021 (ETAP Phase 3)"
+    }
+  ],
+  "combination_candidates": [
+    {
+      "name": "Belimumab (BAFF-only monotherapy)",
+      "target_clamps": {
+        "BAFF_Ligand": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "Anifrolumab (IFNAR monotherapy)",
+      "target_clamps": {
+        "IFNAR": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "Filgotinib/Upadacitinib (JAK1 monotherapy)",
+      "target_clamps": {
+        "JAK1": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "Deucravacitinib (TYK2 monotherapy)",
+      "target_clamps": {
+        "TYK2": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "Enpatoran (TLR7/8/9 inhibition)",
+      "target_clamps": {
+        "TLR7_9_pDC": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "CD40L + BAFF/APRIL (Dazodalibep + Telitacicept)",
+      "target_clamps": {
+        "CD40L": 0,
+        "BAFF_Ligand": 0,
+        "APRIL_Ligand": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "BTK + BAFF/APRIL (Remibrutinib + Telitacicept)",
+      "target_clamps": {
+        "BTK": 0,
+        "BAFF_Ligand": 0,
+        "APRIL_Ligand": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "CD40L + FcRn (Dazodalibep + Nipocalimab)",
+      "target_clamps": {
+        "CD40L": 0,
+        "FcRn_Recycling": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "BTK + FcRn (Remibrutinib + Nipocalimab)",
+      "target_clamps": {
+        "BTK": 0,
+        "FcRn_Recycling": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "Rituximab + Belimumab (CD20 + BAFF)",
+      "target_clamps": {
+        "CD20_Mature_B": 0,
+        "BAFF_Ligand": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "Ianalumab + JAK1 (BAFF-R ADCC + JAK1)",
+      "target_clamps": {
+        "BAFFR": 0,
+        "CD20_Mature_B": 0,
+        "Memory_B": 0,
+        "JAK1": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "CD40L + JAK1 (Dazodalibep + JAK1)",
+      "target_clamps": {
+        "CD40L": 0,
+        "JAK1": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "CD40L + IFNAR (Dazodalibep + Anifrolumab)",
+      "target_clamps": {
+        "CD40L": 0,
+        "IFNAR": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "Telitacicept + JAK1 (BAFF/APRIL + JAK1)",
+      "target_clamps": {
+        "BAFF_Ligand": 0,
+        "APRIL_Ligand": 0,
+        "JAK1": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "Dazodalibep + Brepocitinib (CD40L + Dual JAK1/TYK2)",
+      "target_clamps": {
+        "CD40L": 0,
+        "JAK1": 0,
+        "TYK2": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "Telitacicept + Brepocitinib (BAFF/APRIL + Dual JAK1/TYK2)",
+      "target_clamps": {
+        "BAFF_Ligand": 0,
+        "APRIL_Ligand": 0,
+        "JAK1": 0,
+        "TYK2": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "Ianalumab + Brepocitinib (BAFF-R ADCC + Dual JAK1/TYK2)",
+      "target_clamps": {
+        "BAFFR": 0,
+        "CD20_Mature_B": 0,
+        "Memory_B": 0,
+        "JAK1": 0,
+        "TYK2": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    },
+    {
+      "name": "Ianalumab + Dazodalibep (BAFF-R ADCC + CD40L)",
+      "target_clamps": {
+        "BAFFR": 0,
+        "CD20_Mature_B": 0,
+        "Memory_B": 0,
+        "CD40L": 0
+      },
+      "target_predicate": "Systemic_ESSDAI_Activity | Glandular_Inflammation"
+    }
+  ],
+  "biological_scope_note": "Formal Z3/SMT deductions hold strictly over the parameterized multi-pathway Boolean network skeleton constrained by the cited Phase 2/3 clinical trial record. Translating any forced mechanistic hypothesis or predicted combination therapy to patients requires experimental and clinical validation."
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "SjogrensClinicalSynthesisZ3",
+  "id": "sj-net-phase23-trial-consistency-synthesis",
+  "title": "Formal Z3/SMT Consistency Synthesis & Universal Combination-Therapy Inference Across 10 Phase 2/3 Sjogren's Clinical Trials (54-Node IFN-BAFF-CD40-BTK-FcRn-JAK-Epithelial Network)",
+  "paper_title": "Formal Z3/SMT Consistency Synthesis & Universal Combination-Therapy Inference Across 10 Phase 2/3 Sjogren's Clinical Trials (54-Node IFN-BAFF-CD40-BTK-FcRn-JAK-Epithelial Network)",
+  "category": "sjogrens",
+  "category_label": "Sjogren's Disease",
+  "verifier_label": "Z3 SMT + Exact Boolean Model Checker",
+  "source": "Phase 2/3 Sjogren's Clinical Trial Record (NEPTUNUS-1/2 Ianalumab, OASIZ-301 Dazodalibep, TWINSS Iscalimab, Telitacicept Ph2/3, DAHLIAS Nipocalimab, LOUiSSe Remibrutinib, TEARS/TRACTISS Rituximab, ASAP-III Abatacept, TRIPSS Anti-TNF, ETAP Tocilizumab)",
+  "source_url": "https://doi.org/10.1038/s41591-024-03009-3",
+  "abstract": "",
+  "direction": "formal_z3_clinical_synthesis",
+  "pdf_pages": 2,
+  "finished_at": "2026-12-20T04:20:06Z",
+  "published_at": "2026-12-20T04:20:12Z",
+  "release_tag": "proof-SjogrensClinicalSynthesisZ3",
+  "tar_name": "SjogrensClinicalSynthesisZ3_z3_bundle.tar.gz"
+}

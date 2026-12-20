@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-12-20T03:40:35Z",
+  "build_ok": true,
+  "solved": true,
+  "direction": "formal_z3_clinical_synthesis",
+  "spec_sha256_ok": true,
+  "actual_spec_sha256": "4753c28ac0bc6b0abcdc3db904eb1c65006e2b46099aa2da2d2258cab02c2f1e",
+  "progress_count": 4,
+  "progress_label": "Z3 obligations",
+  "incomplete_count": 0,
+  "incomplete_label": "failed checks",
+  "forbidden_hits": [],
+  "certificates": [
+    "/home/exedev/verifier-hub/loops/astra-lean-math-loop-1/categories/sjogrens_networks/work/SjogrensClinicalSynthesisZ3/attempt/certificate.json"
+  ],
+  "metrics": {
+    "n_nodes": 54,
+    "n_mechanism_bits": 16,
+    "parameter_space_size": 65536,
+    "n_clinical_trials": 10,
+    "global_consistency": "SAT",
+    "forced_true_hypotheses": 1,
+    "ruled_out_hypotheses": 5,
+    "underdetermined_hypotheses": 10,
+    "universal_collapse_regimens": 1,
+    "contingent_regimens": 13,
+    "universally_ineffective_regimens": 4
+  },
+  "output_tail": "[\n  {\n    \"check\": \"global_trial_consistency_sat\",\n    \"ok\": true,\n    \"consistent_models\": 360,\n    \"total_parameter_space\": 65536,\n    \"trials_enforced\": 10\n  },\n  {\n    \"check\": \"exhaustive_hypothesis_deduction\",\n    \"ok\": true,\n    \"total_bits\": 16,\n    \"forced_true\": 1,\n    \"ruled_out\": 5,\n    \"underdetermined\": 10\n  },\n  {\n    \"check\": \"universal_combination_therapy_inference\",\n    \"ok\": true,\n    \"regimens_verified\": 18,\n    \"universal_collapse\": 1,\n    \"contingent\": 13,\n    \"universally_ineffective\": 4\n  },\n  {\n    \"check\": \"scientific_scope_honesty\",\n    \"ok\": true\n  }\n]",
+  "elapsed_sec": 31.03,
+  "error": ""
+}

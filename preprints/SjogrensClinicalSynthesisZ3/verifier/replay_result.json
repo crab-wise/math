@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "rc": 0,
+  "elapsed_sec": 42.51,
+  "replay_label": "isolated Z3 SMT replay",
+  "output_tail": "{\"ok\": true, \"solved\": true, \"checks_passed\": 4, \"total_checks_required\": 4, \"checks\": [{\"check\": \"global_trial_consistency_sat\", \"ok\": true, \"consistent_models\": 360, \"total_parameter_space\": 65536, \"trials_enforced\": 10}, {\"check\": \"exhaustive_hypothesis_deduction\", \"ok\": true, \"total_bits\": 16, \"forced_true\": 1, \"ruled_out\": 5, \"underdetermined\": 10}, {\"check\": \"universal_combination_therapy_inference\", \"ok\": true, \"regimens_verified\": 18, \"universal_collapse\": 1, \"contingent\": 13, \"universally_ineffective\": 4}, {\"check\": \"scientific_scope_honesty\", \"ok\": true}], \"errors\": [], \"metrics\": {\"n_nodes\": 54, \"n_mechanism_bits\": 16, \"parameter_space_size\": 65536, \"n_clinical_trials\": 10, \"global_consistency\": \"SAT\", \"forced_true_hypotheses\": 1, \"ruled_out_hypotheses\": 5, \"underdetermined_hypotheses\": 10, \"universal_collapse_regimens\": 1, \"contingent_regimens\": 13, \"universally_ineffective_regimens\": 4}, \"elapsed_sec\": 42.129}",
+  "metrics": {},
+  "error": ""
+}

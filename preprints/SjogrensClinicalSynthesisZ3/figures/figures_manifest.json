@@ -1,0 +1,16 @@
+[
+  {
+    "id": "fig1",
+    "pdf": "figures/fig1.pdf",
+    "png": "figures/fig1.png",
+    "title": "Sjögren’s signaling network and mechanistic constraints",
+    "caption": "Arrows show 150 dependencies among 54 nodes, with one colored marker per hypothesis in each rule. All 360 models require BTK for germinal center B cell persistence, rule out 5 hypotheses and leave 10 unresolved."
+  },
+  {
+    "id": "fig2",
+    "pdf": "figures/fig2.pdf",
+    "png": "figures/fig2.png",
+    "title": "Trial consistency and joint endpoint suppression",
+    "caption": "Single and cumulative trial counts show how 10 outcomes narrow 65,536 models to 360. Of 18 simulated regimens, only telitacicept plus brepocitinib suppresses systemic ESSDAI activity and glandular inflammation in every consistent model."
+  }
+]

@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -euo pipefail
+python3 -c "import json, pathlib; from verifier_engine import verify_certificate_standalone, verify_clinical_synthesis_standalone; s=json.loads(pathlib.Path('ProblemSpec.json').read_text()); c=json.loads(pathlib.Path('attempt/certificate.json').read_text()); r=verify_clinical_synthesis_standalone(s, json.loads(pathlib.Path(s.get('network_skeleton_file','network_skeleton.json')).read_text()), c) if s.get('verifier_mode')=='z3_clinical_synthesis' else verify_certificate_standalone(s, pathlib.Path('model.bnet').read_text(), c); print(json.dumps(r, indent=2)); raise SystemExit(0 if r['solved'] else 1)"

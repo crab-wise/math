@@ -1,0 +1,131 @@
+{
+  "fixed_inputs": {
+    "In_GeneticRisk": 1,
+    "In_EpithelialTrigger": 1,
+    "In_SelfAntigen": 1
+  },
+  "mechanism_bits": [
+    {
+      "id": "m_gc_survives_cd20_depletion",
+      "description": "Ectopic GC B cells persist in salivary tertiary lymphoid niches under peripheral anti-CD20 via BAFFR+IL21R"
+    },
+    {
+      "id": "m_memory_b_persists_no_cd20",
+      "description": "Tissue-resident memory B cells persist under peripheral anti-CD20 via BAFFR+CD40"
+    },
+    {
+      "id": "m_llpc_niche_autonomous",
+      "description": "Long-lived plasma cells sustain autonomous TACI/BCMA survival niches without ongoing GC influx"
+    },
+    {
+      "id": "m_april_drives_taci",
+      "description": "APRIL independently sustains TACI/BCMA survival when BAFF alone is depleted"
+    },
+    {
+      "id": "m_local_ic_bypasses_fcrn",
+      "description": "Local glandular IgG forms TLR7/9 immune complexes independently of FcRn-recycled circulating IgG"
+    },
+    {
+      "id": "m_epi_ifn_autoloop",
+      "description": "Stressed salivary epithelial cells sustain Type I IFN independently of pDC TLR7/9"
+    },
+    {
+      "id": "m_tfh_bypasses_cd28",
+      "description": "Tfh cells sustain activation via ICOS/epithelial MHC-II despite CD28 blockade"
+    },
+    {
+      "id": "m_non_tfh_cd40l",
+      "description": "Non-Tfh CD4 T cells express CD40L directly on TCR engagement"
+    },
+    {
+      "id": "m_btk_in_fcgr_cascade",
+      "description": "BTK is activated by Fc-gamma-R myeloid signaling in addition to BCR"
+    },
+    {
+      "id": "m_btk_blocks_fcgr",
+      "description": "BTK is required for Fc-gamma-R myeloid activation"
+    },
+    {
+      "id": "m_gc_requires_btk",
+      "description": "Ectopic GC B-cell persistence requires BTK signaling"
+    },
+    {
+      "id": "m_extrafollicular_pb_bypasses_cd40",
+      "description": "Extrafollicular plasmablasts form via TLR7/9+BTK+Memory_B bypassing CD40/CD40L"
+    },
+    {
+      "id": "m_tnf_sufficient_essdai",
+      "description": "TNFa+Th1 axis alone suffices to drive systemic ESSDAI activity"
+    },
+    {
+      "id": "m_il6_sufficient_essdai",
+      "description": "IL6+Th17 axis alone suffices to drive systemic ESSDAI activity"
+    },
+    {
+      "id": "m_ifn_alone_essdai",
+      "description": "Type I IFN/STAT1 alone suffices to sustain ESSDAI without active plasmablast/autoAb axis"
+    },
+    {
+      "id": "m_tcell_alone_glandular",
+      "description": "Th1+Th17 infiltration sustains glandular inflammation even after B-cell/GC collapse"
+    }
+  ],
+  "rules": {
+    "SGEC_Stress": "In_EpithelialTrigger | TypeI_IFN | Th1_IFNG | Glandular_Inflammation",
+    "SGEC_Apoptosis": "SGEC_Stress & (TypeI_IFN | Th1_IFNG | Local_IgG_AutoAb)",
+    "Ro_La_AutoAg": "In_SelfAntigen & (SGEC_Apoptosis | SGEC_Stress)",
+    "Epithelial_BAFF": "SGEC_Stress & (TypeI_IFN | Th1_IFNG)",
+    "Epithelial_APRIL": "SGEC_Stress & (TypeI_IFN | Local_IgG_AutoAb)",
+    "Epithelial_CXCL13": "SGEC_Stress & (NFkB_Canonical | TypeI_IFN)",
+    "Epithelial_MHC_II": "SGEC_Stress & (Th1_IFNG | TypeI_IFN)",
+    "Epithelial_CD40": "SGEC_Stress & (Th1_IFNG | TypeI_IFN)",
+    "FcRn_Recycling": "1",
+    "Circulating_AutoAb_IgG": "FcRn_Recycling & (Plasmablast | LongLived_PlasmaCell)",
+    "Immune_Complex": "Ro_La_AutoAg & (Circulating_AutoAb_IgG | (m_local_ic_bypasses_fcrn & Local_IgG_AutoAb))",
+    "FcgR_Myeloid": "Immune_Complex & (BTK | !m_btk_blocks_fcgr)",
+    "TLR7_9_pDC": "Immune_Complex & (In_GeneticRisk | FcgR_Myeloid)",
+    "IRF5_IRF7": "TLR7_9_pDC & In_GeneticRisk",
+    "TypeI_IFN": "IRF5_IRF7 | (m_epi_ifn_autoloop & SGEC_Stress)",
+    "IFNAR": "TypeI_IFN",
+    "TYK2": "IFNAR | IL23R",
+    "JAK1": "IFNAR | IFNGR | IL6_IL6R | IL21R",
+    "STAT1": "(JAK1 & TYK2) | (JAK1 & IFNGR)",
+    "ISG_Module": "STAT1 & IFNAR",
+    "APC_Activation": "FcgR_Myeloid | TypeI_IFN | Epithelial_MHC_II",
+    "CD28_Tcell": "APC_Activation",
+    "TCR_Signal": "Ro_La_AutoAg & (APC_Activation | Epithelial_MHC_II)",
+    "ICOS_Axis": "APC_Activation | Epithelial_MHC_II | TypeI_IFN",
+    "Tfh_Activation": "TCR_Signal & (CD28_Tcell | (m_tfh_bypasses_cd28 & ICOS_Axis))",
+    "CD40L": "Tfh_Activation | (m_non_tfh_cd40l & TCR_Signal)",
+    "IL21": "Tfh_Activation",
+    "IL21R": "IL21",
+    "IL6_IL6R": "APC_Activation | SGEC_Stress | FcgR_Myeloid",
+    "IL23R": "APC_Activation | FcgR_Myeloid",
+    "STAT3": "(JAK1 & IL21R) | (JAK1 & IL6_IL6R) | (TYK2 & IL23R)",
+    "IFNGR": "Th1_IFNG",
+    "Th1_IFNG": "TCR_Signal & (STAT1 | IL21R)",
+    "Th17_IL17": "TCR_Signal & STAT3 & (IL6_IL6R | IL23R)",
+    "TNFa": "FcgR_Myeloid | Th1_IFNG | SGEC_Stress",
+    "BAFF_Ligand": "Epithelial_BAFF | FcgR_Myeloid | ISG_Module",
+    "APRIL_Ligand": "Epithelial_APRIL | FcgR_Myeloid",
+    "BAFFR": "BAFF_Ligand",
+    "TACI_BCMA": "BAFF_Ligand | (m_april_drives_taci & APRIL_Ligand)",
+    "CD40": "CD40L",
+    "CD20_Mature_B": "BAFFR",
+    "BCR": "Ro_La_AutoAg & (CD20_Mature_B | Memory_B)",
+    "SYK": "BCR | FcgR_Myeloid",
+    "BTK": "BCR | (m_btk_in_fcgr_cascade & FcgR_Myeloid)",
+    "NFkB_Canonical": "(CD40 & BTK) | (BCR & BTK) | (CD40 & !m_gc_requires_btk)",
+    "NFkB_NonCanonical": "BAFFR | CD40",
+    "Memory_B": "(CD20_Mature_B & NFkB_Canonical) | (m_memory_b_persists_no_cd20 & BAFFR & CD40)",
+    "Ectopic_GC_B": "Epithelial_CXCL13 & CD40 & NFkB_NonCanonical & (BTK | !m_gc_requires_btk) & (CD20_Mature_B | Memory_B | (m_gc_survives_cd20_depletion & BAFFR & IL21R))",
+    "Plasmablast": "(Ectopic_GC_B & (STAT3 | NFkB_Canonical)) | (m_extrafollicular_pb_bypasses_cd40 & Memory_B & BTK & TLR7_9_pDC)",
+    "LongLived_PlasmaCell": "(Plasmablast & TACI_BCMA) | (m_llpc_niche_autonomous & TACI_BCMA)",
+    "Local_IgG_AutoAb": "Plasmablast | LongLived_PlasmaCell",
+    "Systemic_ESSDAI_Activity": "(Plasmablast & (ISG_Module | Circulating_AutoAb_IgG)) | (Ectopic_GC_B & Circulating_AutoAb_IgG) | (m_tnf_sufficient_essdai & TNFa & Th1_IFNG) | (m_il6_sufficient_essdai & IL6_IL6R & Th17_IL17) | (m_ifn_alone_essdai & ISG_Module & STAT1)",
+    "Glandular_Inflammation": "(Ectopic_GC_B & Epithelial_CXCL13) | (SGEC_Apoptosis & Local_IgG_AutoAb) | (m_tcell_alone_glandular & Th1_IFNG & Th17_IL17)",
+    "Salivary_Dysfunction": "Glandular_Inflammation & (SGEC_Apoptosis | ISG_Module | Local_IgG_AutoAb)"
+  },
+  "baseline_predicate": "Systemic_ESSDAI_Activity & Glandular_Inflammation",
+  "healthy_predicate": "!Systemic_ESSDAI_Activity"
+}
