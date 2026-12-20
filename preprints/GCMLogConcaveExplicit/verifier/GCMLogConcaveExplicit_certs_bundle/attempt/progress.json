@@ -1,0 +1,7 @@
+{
+  "metric_label": "certified_subcases",
+  "certified_subcases": 1,
+  "verified_bound_gap": "35138041952001287356579399376922117827839635978174338792576857457112510437881/1684996666696914987166688442938726917102321526408785780068975640576",
+  "certified_order": 15,
+  "notes": "The frozen verifier certified global log-concavity and H^(15)(1/16384) > 20853478613. The gap is a lower bound on this positive derivative. Arb gives positive signed derivatives for orders 6 through 14 at the same measure and time. No global minimality claim."
+}

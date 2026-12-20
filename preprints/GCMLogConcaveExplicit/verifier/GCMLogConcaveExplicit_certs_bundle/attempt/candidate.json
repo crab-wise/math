@@ -1,0 +1,14 @@
+{
+  "problem_id": "openai-sellke-gcm-log-concave-explicit",
+  "verifier_mode": "arb_enclosure",
+  "status": "verified",
+  "artifact": "attempt/boxes.json",
+  "m": 15,
+  "t1": "8191/16384",
+  "s0": "1/16384",
+  "atom_count": 15,
+  "receipt": "attempt/receipt.json",
+  "lc_cells": 614,
+  "integration_panels": 48,
+  "precision_bits": 256
+}

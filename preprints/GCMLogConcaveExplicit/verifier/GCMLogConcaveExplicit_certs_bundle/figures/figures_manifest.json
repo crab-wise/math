@@ -1,0 +1,16 @@
+[
+  {
+    "id": "fig1",
+    "pdf": "figures/fig1.pdf",
+    "png": "figures/fig1.png",
+    "title": "Base measure, smoothed density, and certified log-concavity margin",
+    "caption": "The left panel shows the 15 atoms of mu and the density g_{t_1} at t_1 = 8191/16384. The right panel shows (log g_{t_1})''(x) on [0, 12] and R(I) < -10^{-6} on all 307 dyadic intervals. The dots mark the three sampled curvature peaks."
+  },
+  {
+    "id": "fig2",
+    "pdf": "figures/fig2.pdf",
+    "png": "figures/fig2.png",
+    "title": "Signed entropy derivative estimates and order-15 panel cancellation",
+    "caption": "The bars on the left show rounded estimates from certified enclosures of (-1)^m H_nu^(m)(s_0) at s_0 = 1/16384 on a symmetric log scale. The sign is positive through m = 14 and negative at m = 15. The right panel shows mirrored unit-panel contributions and their cumulative sum at order 15. The sum falls from about 6.1 x 10^13 to -2.27 x 10^10 on [0, 12] and reaches -2.085 x 10^10 over [0, 24]."
+  }
+]

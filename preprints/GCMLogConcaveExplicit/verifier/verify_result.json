@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-12-19T20:48:30Z",
+  "build_ok": true,
+  "solved": true,
+  "direction": "positive",
+  "spec_sha256_ok": true,
+  "actual_spec_sha256": "56dd8cd3ea6453d24e4ad415b1c6b3d0b8d7fecabdd8c0211daf9195e33c9c04",
+  "progress_count": 48,
+  "progress_label": "certified_boxes",
+  "incomplete_count": 0,
+  "incomplete_label": "unverified_gaps",
+  "forbidden_hits": [],
+  "certificates": [
+    "exact_rational_box_cover",
+    "flint:arb_strict_enclosure"
+  ],
+  "metrics": {
+    "verifier_mode": "arb_enclosure",
+    "verified_bound_gap": "35138041952001287356579399376922117827839635978174338792576857457112510437881/1684996666696914987166688442938726917102321526408785780068975640576",
+    "box_cover": {
+      "box_count": 48,
+      "dim": 1,
+      "total_volume": "48/1"
+    },
+    "arb_out": {
+      "certified_bound": "35138041952001287356579399376922117827839635978174338792576857457112510437881/1684996666696914987166688442938726917102321526408785780068975640576",
+      "ok": true,
+      "reason": "global log-concavity and strict GCM violation at m=15",
+      "strictly_beats_record": true
+    }
+  },
+  "output_tail": "{\"certified_bound\": \"35138041952001287356579399376922117827839635978174338792576857457112510437881/1684996666696914987166688442938726917102321526408785780068975640576\", \"ok\": true, \"reason\": \"global log-concavity and strict GCM violation at m=15\", \"strictly_beats_record\": true}",
+  "elapsed_sec": 2.89,
+  "error": ""
+}

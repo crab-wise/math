@@ -1,0 +1,3 @@
+DOUBLECHECK: PASS
+
+The heat kernel, sign convention, 15 rational atoms, and both times agree with the frozen specification and verified witness. Independent calculations confirmed strict log-concavity on all 307 positive-side intervals and both tails, with the largest interval bound below \(-10^{-6}\). The derivative recurrences, quadrature enclosures, and Gaussian tail bound confirm positive signed derivatives through order 14 and a signed derivative below \(-20\,853\,478\,613\) at order 15. Both embedded figures match the computed values, labels, thresholds, and captions in the four-page PDF. The prose is concise, with no code, shell commands, verifier identifiers or filenames, hashes, em dashes, unresolved references, or audit commentary.

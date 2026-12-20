@@ -1,0 +1,31 @@
+{
+  "schema": "astra-verifier-hub/certs-spec-v1",
+  "id": "openai-sellke-gcm-log-concave-explicit",
+  "slug": "GCMLogConcaveExplicit",
+  "title": "Explicit Log-Concave Counterexample to the Gaussian Completely Monotone Conjecture (Gu-Sellke Theorem 2)",
+  "domain": "Probability Theory / Information Theory / Analysis (math.PR, math.IT, math.CA)",
+  "verifier_mode": "arb_enclosure",
+  "statement": "Let P_t = exp(t * d^2/dx^2) be the 1D heat semigroup and H_nu(t) = integral_R (p_t * nu)(x) log((p_t * nu)(x)) dx be the negative differential entropy along the heat flow for a probability measure nu on R. The Gaussian completely monotone (GCM) conjecture asserts (-1)^m H_nu^(m)(t) >= 0 for all m >= 1 and t > 0. For log-concave probability measures on R, GCM holds for all m <= 5 (Zhang-Anantharam-Geng 2018; Wang 2025), while Gu and Sellke (2026, Theorem 2) proved non-constructively that some log-concave measure violates GCM at some unspecified order m >= 6. Construct an explicit log-concave probability measure nu on R, a rational time s_0 > 0, and an explicit integer order m >= 6 (minimizing m toward the sharp threshold m = 6) with a rigorous Arb ball-arithmetic certificate proving both global log-concavity of nu and (-1)^m H_nu^(m)(s_0) < 0.",
+  "exact_target_spec": "Provide exact rational parameters for a finite atomic base measure mu = sum_{i=1}^K w_i delta_{a_i} (w_i in Q_{>0}, sum w_i = 1, a_i in Q), a rational smoothing time t_1 in Q_{>0} defining nu = p_{t_1} * mu, a rational heat-flow time s_0 in Q_{>0}, and an integer order m >= 6 (target m = 6; any certified explicit m >= 6 solves the open gap, with smaller m strictly better). The frozen Arb verifier certifies two inequalities using python-flint arb/acb balls with zero float tolerances: (1) Global log-concavity of nu: d^2/dx^2 log(p_{t_1} * mu)(x) = -1/(2*t_1) + Var_{pi_x}(a)/(4*t_1^2) <= 0 for all x in R, certified either unconditionally by the exact rational Popoviciu check (max a_i - min a_i)^2 <= 8*t_1 or by rigorous Arb interval enclosures covering [-X_lc, X_lc] plus an exact analytic posterior-variance tail bound on |x| >= X_lc; and (2) Strict GCM violation: (-1)^m H_nu^(m)(s_0) = (-1)^m H_mu^(m)(t_1 + s_0) < 0, evaluated from the exact Hermite-Bell recursion G_m(x; t_0) = g_{t_0}(x) sum_{r=0}^m binom(m,r) K_r(x, t_0) L_{m-r}(x, t_0) at t_0 = t_1 + s_0 via rigorous Arb/Acb integration over a finite rational partition of [-X, X] plus an explicit closed-form Gaussian tail bound on |x| >= X.",
+  "spec_params": {
+    "problem_kind": "gcm_log_concave_counterexample",
+    "min_derivative_order": 6,
+    "target_optimal_order": 6,
+    "arb_precision_bits": 256,
+    "measure_family": "heat_smoothed_finite_atomic_rational",
+    "log_concavity_modes": [
+      "exact_rational_popoviciu",
+      "arb_interval_cover_with_tail"
+    ],
+    "required_sign_condition": "((-1)**m) * H_nu_deriv_m(s_0) < 0",
+    "tail_bound_method": "hermite_bell_gaussian_tail_eqs_5_12_arXiv_2605_11656",
+    "allow_floats_in_input": false
+  },
+  "prior_record": "",
+  "allow_counterexample": true,
+  "source": "Yuzhou Gu and Mark Sellke, A Counterexample to the Gaussian Completely Monotone Conjecture, arXiv:2605.11656v1 (May 12, 2026), Section 1 and Theorem 2",
+  "source_url": "https://arxiv.org/abs/2605.11656",
+  "frozen_companion_hashes": {
+    "spec_encoder.py": "e931090d378be302d8ee652bc15fa6942d628aab6ff47285ef9525b38395732e"
+  }
+}

@@ -1,37 +1,4 @@
-# All problems
+# Contents
 
-4 problems solved so far.
-
-## Minimal interventions and CD40 blockade in a Boolean model of B-cell terminal differentiation (`SjogrensBCellDiffZ3`)
-
-- Problem: Minimal interventions and CD40 blockade in a Boolean model of B-cell terminal differentiation
-- Source: Mendez & Mendoza (2016), PLoS Comput Biol, DOI 10.1371/journal.pcbi.1004696 (Biodivine id-022 / CellCollective #2394) (https://doi.org/10.1371/journal.pcbi.1004696)
-- Outcome: formal_z3_model_audit (4-page PDF)
-- Links: [folder](https://github.com/crab-wise/math/tree/main/preprints/SjogrensBCellDiffZ3) | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/SjogrensBCellDiffZ3/paper.pdf) | [verifier/](https://github.com/crab-wise/math/tree/main/preprints/SjogrensBCellDiffZ3/verifier) | [release](https://github.com/crab-wise/math/releases/tag/proof-SjogrensBCellDiffZ3) | [SjogrensBCellDiffZ3_z3_bundle.tar.gz](https://github.com/crab-wise/math/releases/download/proof-SjogrensBCellDiffZ3/SjogrensBCellDiffZ3_z3_bundle.tar.gz)
-
-With antigen, CD40 ligand and IL-21 present and IL-2 and IL-4 absent, the Mendez-Mendoza model has a unique fixed point with Blimp1 and XBP1 active. CD40 blockade leaves both active because ERK still suppresses Pax5 and Bcl6. Among interventions on at most three targets, exactly three pairs and eighteen triples are inclusion-minimal ways to eliminate all pathogenic minimal trap spaces while retaining a healthy one. None of four prespecified perturbations reduces the pathogenic trap count, a measure that cannot establish clinical benefit in Sjogren's disease.
-
-## A minimum 5-neighbor percolating set in the 8-cube (`HypercubePercolationQ8R5`)
-
-- Problem: A minimum 5-neighbor percolating set in the 8-cube
-- Source: 
-- Outcome: counterexample (3-page PDF)
-- Links: [folder](https://github.com/crab-wise/math/tree/main/preprints/HypercubePercolationQ8R5) | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/HypercubePercolationQ8R5/paper.pdf) | [verifier/](https://github.com/crab-wise/math/tree/main/preprints/HypercubePercolationQ8R5/verifier) | [release](https://github.com/crab-wise/math/releases/tag/proof-HypercubePercolationQ8R5)
-
-## An ensnaring wedge of two non-ensnaring graphs (`WedgeWinding`)
-
-- Problem: Does gluing two non-ensnaring graphs at one vertex preserve nonzero winding?
-- Source: Defant and Liu, Homology in Combinatorial Refraction Billiards, arXiv:2502.06013v2 (2025), Conjecture 5.3 and Proposition 2.4 (https://arxiv.org/abs/2502.06013)
-- Outcome: counterexample (3-page PDF)
-- Links: [folder](https://github.com/crab-wise/math/tree/main/preprints/WedgeWinding) | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/WedgeWinding/paper.pdf) | [lean/](https://github.com/crab-wise/math/tree/main/preprints/WedgeWinding/lean) | [release](https://github.com/crab-wise/math/releases/tag/proof-WedgeWinding) | [lean_package.tar.xz](https://github.com/crab-wise/math/releases/download/proof-WedgeWinding/lean_package.tar.xz)
-
-We disprove Conjecture 5.3 of Defant and Liu on combinatorial refraction billiards. A vertex of a nine-vertex graph makes eight net turns during a return, yet gluing two copies at a single vertex forces all winding numbers to vanish. The order in which the two copies interleave prevents either projection from completing a cycle with nonzero winding.
-
-## A uniform bound for extending partial isometries (`MetricIsometryBlowup`)
-
-- Problem: Finite vs. Infinite Blow-Up for Weakly Ultrahomogeneous Metric Extensions (Bubeck-Sellke Sec. 5)
-- Source: S. Bubeck, N. Buchbinder, C. Coester, and M. Sellke, Metrical Service Systems with Transformations, ITCS 2021 / arXiv:2009.08266 (Open Problem 2 / Sec. 5) (https://arxiv.org/abs/2009.08266)
-- Outcome: proof (4-page PDF)
-- Links: [folder](https://github.com/crab-wise/math/tree/main/preprints/MetricIsometryBlowup) | [paper.pdf](https://github.com/crab-wise/math/blob/main/preprints/MetricIsometryBlowup/paper.pdf) | [lean/](https://github.com/crab-wise/math/tree/main/preprints/MetricIsometryBlowup/lean) | [release](https://github.com/crab-wise/math/releases/tag/proof-MetricIsometryBlowup) | [lean_package.tar.gz](https://github.com/crab-wise/math/releases/download/proof-MetricIsometryBlowup/lean_package.tar.gz)
-
-Every n-point metric space embeds isometrically in a finite space of size bounded solely in terms of n, in which every partial isometry of the original space extends to a global isometry. This answers the finiteness question of Bubeck, Buchbinder, Coester, and Sellke (without giving an explicit quantitative formula for the bound). We decompose the metric into a positive linear combination of integer pseudometrics from a finite list depending only on n. Each summand preserves all equalities between the original distances, so partial isometries extend coordinatewise on a weighted product.
+- **An explicit log-concave counterexample to the Gaussian completely monotone conjecture at order 15** (`GCMLogConcaveExplicit`, Exact Certs) -- [README](preprints/GCMLogConcaveExplicit/README.md) | [paper.pdf](preprints/GCMLogConcaveExplicit/paper.pdf)
+- **A minimum 5-neighbor percolating set in the 8-cube** (`HypercubePercolationQ8R5`, Exact Certs) -- [README](preprints/HypercubePercolationQ8R5/README.md) | [paper.pdf](preprints/HypercubePercolationQ8R5/paper.pdf)

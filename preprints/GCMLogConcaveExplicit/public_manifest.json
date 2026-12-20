@@ -1,0 +1,13 @@
+{
+  "slug": "GCMLogConcaveExplicit",
+  "id": "openai-sellke-gcm-log-concave-explicit",
+  "title": "An explicit log-concave counterexample to the Gaussian completely monotone conjecture at order 15",
+  "category": "certificates",
+  "category_label": "Exact Certs",
+  "verifier_label": "Exact Certificate Verifier (SAT/LRAT + Flint Rational + Arb)",
+  "direction": "positive",
+  "pdf_pages": 4,
+  "finished_at": "2026-12-20T02:06:00Z",
+  "published_at": "2026-12-20T02:06:03Z",
+  "release_tag": "proof-GCMLogConcaveExplicit"
+}

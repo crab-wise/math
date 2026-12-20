@@ -1,0 +1,18 @@
+{
+  "schema": "astra-paper-gate-receipt/v1",
+  "certified_at": "2026-12-20T02:06:00Z",
+  "slug": "GCMLogConcaveExplicit",
+  "spec_sha256": "56dd8cd3ea6453d24e4ad415b1c6b3d0b8d7fecabdd8c0211daf9195e33c9c04",
+  "final_tex_sha256": "a40d9a072c8e5a34827f55524afaa4a58b90b9ae6287a78a6fdbdf5d1c56c11d",
+  "final_pdf_sha256": "8edc77accadc37e5aff60be3ade3d4f54df57e0136e5f5eecc7e939cdf6bafe4",
+  "final_figures_sha256": "fe83ee6a9e619c5c3ba95f884476d57f6698b5353bdd5b1601b81bf2f51f9e7f",
+  "doublecheck_status": "PASS",
+  "doublecheck_tex_sha256": "a40d9a072c8e5a34827f55524afaa4a58b90b9ae6287a78a6fdbdf5d1c56c11d",
+  "doublecheck_pdf_sha256": "8edc77accadc37e5aff60be3ade3d4f54df57e0136e5f5eecc7e939cdf6bafe4",
+  "visual_check_status": "PASS",
+  "visual_programmatic_ok": true,
+  "visual_check_figures_sha256": "fe83ee6a9e619c5c3ba95f884476d57f6698b5353bdd5b1601b81bf2f51f9e7f",
+  "visual_check_pdf_sha256": "8edc77accadc37e5aff60be3ade3d4f54df57e0136e5f5eecc7e939cdf6bafe4",
+  "clarity_status": "PASS",
+  "clarity_rounds": 2
+}

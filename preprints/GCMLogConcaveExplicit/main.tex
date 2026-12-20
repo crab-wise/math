@@ -1,0 +1,253 @@
+\documentclass[11pt]{amsart}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,graphicx}
+\usepackage[letterpaper,margin=0.98in,headheight=14pt]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={An explicit log-concave counterexample to the Gaussian completely monotone conjecture at order 15},
+  pdfsubject={Probability theory, information theory and analysis}}
+\newtheorem*{theorem}{Theorem}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+
+\title[A log-concave counterexample at order 15]{An explicit log-concave counterexample to the\\
+Gaussian completely monotone conjecture at order 15}
+\date{}
+
+\begin{document}
+\begin{abstract}
+We construct a strictly log-concave mixture of fifteen Gaussians on the real
+line. At heat time $1/16384$, the first fourteen derivatives of its negative
+differential entropy have the conjectured signs, but the fifteenth derivative
+exceeds $20\,853\,478\,613$. A bound on the conditional variance proves
+log-concavity, and rigorous quadrature determines the signs.
+\end{abstract}
+\maketitle
+
+\section{The example}
+For a probability measure $\rho$ on $\R$, write
+\[
+ P_t\rho=p_t*\rho,\qquad p_t(x)=\frac{e^{-x^2/(4t)}}{\sqrt{4\pi t}},
+ \qquad H_\rho(t)=\int_{\R} (P_t\rho)\log(P_t\rho)\,dx .
+\]
+We identify a measure with its density when one exists. The Gaussian
+completely monotone conjecture \cite{CG} asserts that
+\begin{equation}\label{sign}
+ (-1)^m H_\rho^{(m)}(t)\ge 0 \qquad (m\ge 1,\ t>0).
+\end{equation}
+For log-concave laws this holds through order five \cite{W,ZAG}.
+Gu and Sellke \cite[Theorem~2]{GS} proved that some log-concave law violates
+\eqref{sign}, leaving the order unspecified. Zou et al.~\cite{Z} gave a family
+of examples for all sufficiently large orders.
+
+Define the symmetric probability measure
+\[
+ \mu=\frac{1}{16384}\left(2320\,\delta_0+
+ \sum_{j=1}^7 b_j\bigl(\delta_{a_j/128}+\delta_{-a_j/128}\bigr)\right),
+ \qquad \sum_{j=1}^7 b_j=7032,
+\]
+where
+\[
+\begin{array}{c@{\qquad}rrrrrrr}
+\toprule
+ j &1&2&3&4&5&6&7\\
+\midrule
+ a_j&129&239&367&502&608&736&899\\
+ b_j&3089&2364&821&535&203&17&3\\
+\bottomrule
+\end{array}
+\]
+\begin{theorem}
+Let $t_1=8191/16384$, $\nu=P_{t_1}\mu$ and $s_0=1/16384$.
+Then $\nu$ has a strictly log-concave density on $\R$ and
+\[
+ (-1)^{15}H_\nu^{(15)}(s_0)<-20\,853\,478\,613.
+\]
+For this law at this time, $(-1)^m H_\nu^{(m)}(s_0)>0$ for $1\le m\le14$.
+\end{theorem}
+
+Thus the least order of failure for log-concave laws on $\R$ lies in
+$\{6,\ldots,15\}$. We check log-concavity at $t_1$. For the entropy
+calculation the semigroup law gives
+\begin{equation}\label{time}
+ H_\nu(s)=H_\mu(t_1+s),\qquad t_1+s_0=\tfrac12 .
+\end{equation}
+
+\pagebreak
+\section{Global log-concavity}
+Write $w_a=\mu(\{a\})$, $g_t=P_t\mu$ and $\sigma^2=2t_1$. For independent
+$U\sim\mu$ and $Z\sim\mathcal N(0,\sigma^2)$, the law of $U$ given $U+Z=x$ is
+\[
+ \pi_x(a)=\frac{w_a p_{t_1}(x-a)}{g_{t_1}(x)}.
+\]
+Let $\E_x$, $\Var_x$ and $\Cov_x$ denote expectation, variance and covariance
+under $\pi_x$. The identity $\partial_x\pi_x(a)=(a-\E_x U)\pi_x(a)/\sigma^2$ gives
+\[
+ (\log g_{t_1})'(x)=\frac{\E_x U-x}{\sigma^2},\qquad
+ (\log g_{t_1})''(x)=\frac{\Var_x U-\sigma^2}{\sigma^4}.
+\]
+By symmetry it suffices to bound the variance for $x\ge0$.
+
+On $I=[u-h,u+h]$ fix $c=\E_u U$ and put $d_a=a-c$,
+$q_a=d_a^2-\sigma^2$. For $x\in I$ the masses $\pi_x(a)$ are proportional
+to $\pi_u(a)e^{(x-u)d_a/\sigma^2}$. Thus $\Var_x U\le\E_x (U-c)^2<\sigma^2$
+throughout $I$ if
+\[
+ R(I)=\sum_a\pi_u(a)\max_{\epsilon=\pm1}
+       \left\{q_a e^{\epsilon h d_a/\sigma^2}\right\}<0.
+\]
+Indeed, multiplying $\E_x (U-c)^2-\sigma^2$ by the positive normalizing
+denominator gives at most $R(I)$.
+
+The proof calculations use exact rational inputs and 256-bit ball arithmetic
+with outward rounding. Starting with $[0,12]$, we bisect whenever the upper bound
+for $R(I)$ is nonnegative. This gives $307$ intervals with maximum bisection
+depth $14$ and $\max_I R(I)<-10^{-6}$ (Figure~\ref{fig:logconcave}).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.96\linewidth]{figures/fig1.pdf}
+  \caption{The left panel shows the $15$ atoms of $\mu$ and the density
+  $g_{t_1}$ at $t_1=8191/16384$. The right panel shows $(\log g_{t_1})''(x)$
+  on $[0,12]$ and $R(I)<-10^{-6}$ on all $307$ dyadic intervals.
+  The dots mark the three sampled curvature peaks.}
+  \label{fig:logconcave}
+\end{figure}
+
+Let $A=899/128$ be the rightmost atom. Substitution gives
+$\E_{12}(U-A)^2<0.00751$. For all $x\in\R$,
+\[
+ \frac{d}{dx}\E_x(U-A)^2
+ =\sigma^{-2}\Cov_x\bigl((U-A)^2,U\bigr)\le0,
+\]
+since $(a-A)^2$ decreases on the support. Thus $\Var_x U\le\E_x(U-A)^2<\sigma^2$
+for $x\ge12$, proving strict log-concavity.
+
+\section{Entropy derivatives}
+We rescale the Hermite and logarithm recurrences in \cite[Section~2]{GS}.
+Write $t=1/2$, $g=g_t$ and $y_a=(x-a)^2/(4t)$.
+The kernel ratio has the expansion
+\[
+ \frac{p_{t(1+z)}(x-a)}{p_t(x-a)}
+ =(1+z)^{-1/2}\exp\!\left(\frac{y_a z}{1+z}\right)
+ =\sum_{n\ge0}h_n(y_a)z^n .
+\]
+Differentiation in $z$ gives $h_{-1}=0$, $h_0=1$ and
+\begin{equation}\label{hermite}
+ 2(n+1)h_{n+1}(y)=(2y-4n-1)h_n(y)-(2n-1)h_{n-1}(y).
+\end{equation}
+Let $K_n,L_n$ be the coefficients of $z^n$ in $g_{t(1+z)}/g$ and
+$\log g_{t(1+z)}$, respectively. Comparing coefficients in
+$f'=f(\log f)'$ for $f=g_{t(1+z)}$ yields $L_0=\log g$ and
+\begin{equation}\label{bell}
+ K_n=\sum_a\frac{w_a p_t(x-a)}{g(x)}h_n(y_a),\qquad
+ L_n=K_n-\frac1n\sum_{r=1}^{n-1}rL_r K_{n-r}\quad(n\ge1).
+\end{equation}
+Since $K_0=1$ and the increment in time is $tz=z/2$, \eqref{time} gives
+\begin{equation}\label{product}
+ F_m=g\sum_{r=0}^m K_{m-r}L_r,\qquad
+ H_\nu^{(m)}(s_0)=D_m\int_\R F_m(x)\,dx,\qquad D_m=2^m m!.
+\end{equation}
+On compact time intervals in $(0,\infty)$, each $K_n$ averages polynomials
+in $x$ with bounded coefficients and $\lvert\log g_t\rvert=O(1+x^2)$ uniformly.
+Hence each time derivative of $g_t\log g_t$ is dominated by a polynomial
+times a Gaussian, justifying differentiation under the integral.
+
+\section{Bounds for the integrals}
+\textit{Finite interval.}
+By symmetry, $I_m=\int_{-24}^{24} F_m(x)\,dx=2\int_0^{24} F_m(x)\,dx$.
+On each of the $24$ unit intervals in $[0,24]$ choose the atom $a_*$ nearest the
+midpoint. With $N=(2\pi)^{-1/2}$, write
+\[
+ g(x)=N e^{-(x-a_*)^2/2} S(x),\qquad
+ S(x)=\sum_a w_a\exp\!\left((a-a_*)\left(x-\frac{a+a_*}{2}\right)\right).
+\]
+Thus $\log g=\log N-(x-a_*)^2/2+\log S$. The weights in \eqref{bell}
+are the terms of $S$ divided by $S$.
+
+We use adaptive Petras quadrature \cite[Section~2]{J} with absolute and
+relative error targets of $2^{-256}$. We map each subinterval affinely
+to $[-1,1]$ and try Bernstein ellipses with foci $\pm1$ and semimajor
+axes $2^{j+1}$ for $j=0,1,2,4,8,\ldots,128$. If the enclosure of $S$ on
+an ellipse's bounding rectangle meets $(-\infty,0]$, we reject that ellipse
+and all larger ones. Thus the principal logarithm of $S$ is analytic on
+every ellipse used for the error bound. If none certifies the target,
+we bisect the subinterval and repeat.
+
+In the 256-bit proof calculation for each $1\le m\le15$, we refine each
+unit interval until the enclosure of its integral has radius below $10^{-67}$.
+After summing and scaling by $2D_m$, the enclosure of $D_m I_m$ has radius
+below $10^{-50}$. These enclosures give
+\begin{equation}\label{values}
+ \begin{aligned}
+ 42 &<10^6\min_{1\le m\le14}(-1)^m I_m<43,\\
+ 0.03613 &< D_{15} I_{15}-20\,853\,478\,613 <0.03614 .
+ \end{aligned}
+\end{equation}
+For plotting we use 128 bits for Figure~\ref{fig:logconcave} and the
+order-$15$ panel integrals in Figure~\ref{fig:derivatives}, and 64 bits
+for the bars of orders $1$ through $5$.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.96\linewidth]{figures/fig2.pdf}
+  \caption{The bars on the left show rounded estimates from certified
+  enclosures of $(-1)^m H_\nu^{(m)}(s_0)$ at $s_0=1/16384$ on a symmetric
+  log scale. The sign is positive through $m=14$ and negative at $m=15$.
+  The right panel shows the mirrored contributions
+  $-2D_{15}\int_k^{k+1}F_{15}(x)\,dx$ (teal positive, red negative) and
+  their cumulative sum for $0\le k\le11$. The sum falls from about
+  $6.1\times 10^{13}$ to $-2.27\times 10^{10}$ on $[0,12]$ and reaches
+  $-2.085\times 10^{10}$ over $[0,24]$.}
+  \label{fig:derivatives}
+\end{figure}
+
+\textit{Both tails.}
+For $|x|\ge24$ let $B=24+A$, $Y=B^2/2$, $v=(|x|+A)/B\ge1$.
+Then $y_a\le Yv^2$. Set
+\begin{gather*}
+ k_{-1}=0,\quad k_0=1,\qquad
+ 2(n+1)k_{n+1}=(2Y+4n+1)k_n+|2n-1|k_{n-1}\quad(n\ge0),\\
+ \ell_0=|\log N|+Y,\qquad
+ \ell_n=k_n+\frac1n\sum_{r=1}^{n-1}r\ell_r k_{n-r}\quad(n\ge1),
+ \qquad Q_m=\sum_{r=0}^m k_{m-r}\ell_r .
+\end{gather*}
+Induction gives $|h_n(y_a)|,|K_n|\le k_nv^{2n}$ and
+$|L_n|\le\ell_n v^{2n}$ for $n\ge1$. Also $Ne^{-Yv^2}\le g\le N$,
+so $|L_0|\le\ell_0 v^2$. Consequently
+\[
+ |F_m|\le g Q_m v^{2m+2},\qquad
+ \max_{1\le m\le15}Q_m<6.12\cdot10^{41}.
+\]
+Write $b=24-A$ and $r=|x|-24$. Since $g\le N e^{-(b+r)^2/2}$ and
+$v=1+r/B\le e^{r/B}$, for every $1\le m\le15$ we obtain
+\[
+ D_m\int_{|x|\ge24}|F_m(x)|\,dx
+ \le D_{15} Q_m\,\frac{2N e^{-b^2/2}}{b-32/B}<4\cdot10^{-6}.
+\]
+Since $D_m\ge2$, \eqref{product} and \eqref{values} now give
+$(-1)^m H_\nu^{(m)}(s_0)>84\cdot10^{-6}-4\cdot10^{-6}>0$ for $1\le m\le14$.
+For $m=15$ we obtain
+$H_\nu^{(15)}(s_0)-20\,853\,478\,613>0.03613-0.000004>0$.
+\hfill$\square$
+
+\begin{thebibliography}{9}
+\bibitem{CG} F. Cheng and Y. Geng, \emph{Higher order derivatives in Costa's
+entropy power inequality}, IEEE Trans. Inform. Theory \textbf{61} (2015), 5892--5905.
+\bibitem{GS} Y. Gu and M. Sellke, \emph{A counterexample to the Gaussian
+completely monotone conjecture}, \arxiv{2605.11656v1} (2026).
+\bibitem{J} F. Johansson, \emph{Numerical integration in arbitrary-precision
+ball arithmetic}, \arxiv{1802.07942} (2018).
+\bibitem{W} G. Wang, \emph{A higher-order Otto calculus approach to the Gaussian
+completely monotone conjecture}, \href{https://arxiv.org/abs/2408.13957}{IEEE
+Trans. Inform. Theory \textbf{71} (2025), 9135--9162}.
+\bibitem{ZAG} X. Zhang, V. Anantharam and Y. Geng, \emph{Gaussian optimality for
+derivatives of differential entropy using linear matrix inequalities},
+\href{https://doi.org/10.3390/e20030182}{Entropy \textbf{20} (2018), 182}.
+\bibitem{Z} J. Zou, L. Fan, J. Gao and J. Wang, \emph{An explicit family of
+log-concave counterexamples to the Gaussian completely monotone conjecture},
+\arxiv{2608.30275} (2026).
+\end{thebibliography}
+\end{document}

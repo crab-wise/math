@@ -1,0 +1,11 @@
+{
+  "frozen_at": "2026-12-19T20:33:22Z",
+  "domain_id": "certs",
+  "verifier_mode": "arb_enclosure",
+  "combined_sha256": "56dd8cd3ea6453d24e4ad415b1c6b3d0b8d7fecabdd8c0211daf9195e33c9c04",
+  "spec_only_sha256": "ac4a31609816c54a40170e80649e3c3a7b90a401342cde2754f30041018d6b43",
+  "files": {
+    "ProblemSpec.json": "ac4a31609816c54a40170e80649e3c3a7b90a401342cde2754f30041018d6b43",
+    "spec_encoder.py": "e931090d378be302d8ee652bc15fa6942d628aab6ff47285ef9525b38395732e"
+  }
+}
