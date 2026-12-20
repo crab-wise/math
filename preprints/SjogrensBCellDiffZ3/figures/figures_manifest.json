@@ -1,0 +1,320 @@
+[
+  {
+    "id": "fig1",
+    "pdf": "figures/healthy_counts.pdf",
+    "png": "figures/healthy_counts.png",
+    "title": "Healthy trap counts for minimal interventions",
+    "caption": "Each cell combines the row and column clamps for one of the 21 minimal successes. All have at least one healthy trap and no pathogenic traps.",
+    "row_clamps": [
+      {
+        "v_CD40": 0
+      },
+      {
+        "v_NF_kB": 0
+      },
+      {
+        "v_AID": 0
+      }
+    ],
+    "column_clamps": [
+      {
+        "v_Pax5": 1
+      },
+      {
+        "v_BCR": 0,
+        "v_Blimp1": 0
+      },
+      {
+        "v_BCR": 0,
+        "v_Bcl6": 1
+      },
+      {
+        "v_BCR": 0,
+        "v_Bach2": 1
+      },
+      {
+        "v_ERK": 0,
+        "v_Blimp1": 0
+      },
+      {
+        "v_ERK": 0,
+        "v_Bcl6": 1
+      },
+      {
+        "v_ERK": 0,
+        "v_Bach2": 1
+      }
+    ],
+    "healthy_counts": [
+      [
+        2,
+        3,
+        1,
+        3,
+        3,
+        1,
+        3
+      ],
+      [
+        2,
+        3,
+        1,
+        3,
+        3,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "pathogenic_counts": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "success": {
+      "pathogenic_exactly": 0,
+      "healthy_at_least": 1
+    }
+  },
+  {
+    "id": "fig2",
+    "pdf": "figures/perturbation_states.pdf",
+    "png": "figures/perturbation_states.png",
+    "title": "Fixed points at baseline and under four perturbations",
+    "caption": "Each row shows one fixed point. Summing P and H separately within a group counts the pathogenic and healthy traps, including one with both labels under BCR blockade alone.",
+    "columns": [
+      "ERK",
+      "NF-κB",
+      "STAT3",
+      "Bcl6",
+      "IRF4",
+      "Bach2",
+      "Pax5",
+      "Blimp1",
+      "XBP1",
+      "AID",
+      "P",
+      "H"
+    ],
+    "groups": [
+      {
+        "clamps": {},
+        "label": "Baseline",
+        "criterion": null,
+        "verdict": null,
+        "pathogenic_count": 1,
+        "healthy_count": 0,
+        "rows": [
+          [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "clamps": {
+          "v_CD40": 0
+        },
+        "label": "CD40",
+        "criterion": "reduces_pathogenic",
+        "verdict": "CONTRADICTION",
+        "pathogenic_count": 1,
+        "healthy_count": 0,
+        "rows": [
+          [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "clamps": {
+          "v_BCR": 0
+        },
+        "label": "BCR",
+        "criterion": "reduces_pathogenic",
+        "verdict": "CONTRADICTION",
+        "pathogenic_count": 2,
+        "healthy_count": 1,
+        "rows": [
+          [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "clamps": {
+          "v_IL_21R": 0
+        },
+        "label": "IL-21R",
+        "criterion": "reduces_pathogenic",
+        "verdict": "CONTRADICTION",
+        "pathogenic_count": 1,
+        "healthy_count": 0,
+        "rows": [
+          [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "clamps": {
+          "v_CD40": 0,
+          "v_BCR": 0
+        },
+        "label": "CD40 + BCR",
+        "criterion": "eliminates_pathogenic",
+        "verdict": "CONTRADICTION",
+        "pathogenic_count": 1,
+        "healthy_count": 3,
+        "rows": [
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ],
+    "required_pathogenic_count": 0
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "rc": 0,
+  "elapsed_sec": 68.99,
+  "replay_label": "isolated Z3 SMT replay",
+  "output_tail": "{\"ok\": true, \"solved\": true, \"checks_passed\": 4, \"total_checks_required\": 4, \"checks\": [{\"check\": \"exact_fixed_points\", \"ok\": true, \"count\": 1}, {\"check\": \"exact_minimal_trap_spaces\", \"ok\": true, \"count\": 1}, {\"check\": \"exact_complete_mis\", \"ok\": true, \"mis_count\": 21, \"combos_checked\": 377}, {\"check\": \"clinical_concordance_audit\", \"ok\": true, \"benchmarks_verified\": 4}], \"errors\": [], \"metrics\": {\"n_vars\": 22, \"n_internal_vars\": 17, \"n_inputs\": 5, \"fixed_points_exact\": 1, \"minimal_trap_spaces_exact\": 1, \"baseline_pathogenic_mts\": 1, \"baseline_healthy_mts\": 0, \"mis_verified\": 21}, \"elapsed_sec\": 68.897}",
+  "metrics": {},
+  "error": ""
+}

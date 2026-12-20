@@ -1,0 +1,18 @@
+{
+  "slug": "SjogrensBCellDiffZ3",
+  "id": "sj-net-bcell-diff-mendez2016",
+  "title": "Minimal interventions and CD40 blockade in a Boolean model of B-cell terminal differentiation",
+  "paper_title": "Minimal interventions and CD40 blockade in a Boolean model of B-cell terminal differentiation",
+  "category": "sjogrens",
+  "category_label": "Sjogren's Disease",
+  "verifier_label": "Z3 SMT + Exact Boolean Model Checker",
+  "source": "Mendez & Mendoza (2016), PLoS Comput Biol, DOI 10.1371/journal.pcbi.1004696 (Biodivine id-022 / CellCollective #2394)",
+  "source_url": "https://doi.org/10.1371/journal.pcbi.1004696",
+  "abstract": "With antigen, CD40 ligand and IL-21 present and IL-2 and IL-4 absent, the Mendez-Mendoza model has a unique fixed point with Blimp1 and XBP1 active. CD40 blockade leaves both active because ERK still suppresses Pax5 and Bcl6. Among interventions on at most three targets, exactly three pairs and eighteen triples are inclusion-minimal ways to eliminate all pathogenic minimal trap spaces while retaining a healthy one. None of four prespecified perturbations reduces the pathogenic trap count, a measure that cannot establish clinical benefit in Sjogren's disease.",
+  "direction": "formal_z3_model_audit",
+  "pdf_pages": 4,
+  "finished_at": "2026-12-20T01:56:36Z",
+  "published_at": "2026-12-20T01:56:39Z",
+  "release_tag": "proof-SjogrensBCellDiffZ3",
+  "tar_name": "SjogrensBCellDiffZ3_z3_bundle.tar.gz"
+}

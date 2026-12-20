@@ -1,0 +1,288 @@
+{
+  "fixed_points": [
+    {
+      "v_AID": 0,
+      "v_BCR": 1,
+      "v_Bach2": 0,
+      "v_Bcl6": 0,
+      "v_Blimp1": 1,
+      "v_CD40": 1,
+      "v_ERK": 1,
+      "v_IL_21R": 1,
+      "v_IL_2R": 0,
+      "v_IL_4R": 0,
+      "v_Irf4": 1,
+      "v_NF_kB": 1,
+      "v_Pax5": 0,
+      "v_STAT3": 1,
+      "v_STAT5": 0,
+      "v_STAT6": 0,
+      "v_XBP1": 1,
+      "v_Ag": 1,
+      "v_CD40L": 1,
+      "v_IL_2": 0,
+      "v_IL_21": 1,
+      "v_IL_4": 0
+    }
+  ],
+  "minimal_trap_spaces": [
+    {
+      "subspace": {
+        "v_AID": "0",
+        "v_BCR": "1",
+        "v_Bach2": "0",
+        "v_Bcl6": "0",
+        "v_Blimp1": "1",
+        "v_CD40": "1",
+        "v_ERK": "1",
+        "v_IL_21R": "1",
+        "v_IL_2R": "0",
+        "v_IL_4R": "0",
+        "v_Irf4": "1",
+        "v_NF_kB": "1",
+        "v_Pax5": "0",
+        "v_STAT3": "1",
+        "v_STAT5": "0",
+        "v_STAT6": "0",
+        "v_XBP1": "1",
+        "v_Ag": "1",
+        "v_CD40L": "1",
+        "v_IL_2": "0",
+        "v_IL_21": "1",
+        "v_IL_4": "0"
+      }
+    }
+  ],
+  "minimal_intervention_sets": [
+    {
+      "clamps": {
+        "v_CD40": 0,
+        "v_Pax5": 1
+      },
+      "size": 2,
+      "explanation": "CD40=0 removes NF_kB input to AID. STAT6 is already off. Pax5=1 both represses Blimp1 and prevents XBP1 expression. Healthy trap count = 2. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_NF_kB": 0,
+        "v_Pax5": 1
+      },
+      "size": 2,
+      "explanation": "NF_kB=0 leaves AID without an activator because STAT6 is off. Pax5=1 both represses Blimp1 and prevents XBP1 expression. Healthy trap count = 2. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_AID": 0,
+        "v_Pax5": 1
+      },
+      "size": 2,
+      "explanation": "AID=0 directly excludes the AID-positive phenotype. Pax5=1 both represses Blimp1 and prevents XBP1 expression. Healthy trap count = 1. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_BCR": 0,
+        "v_Blimp1": 0,
+        "v_CD40": 0
+      },
+      "size": 3,
+      "explanation": "CD40=0 removes NF_kB input to AID. STAT6 is already off. BCR=0 turns off ERK, allowing Pax5 to stay on. Blimp1=0 also forces XBP1 off. Healthy trap count = 3. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_BCR": 0,
+        "v_Bcl6": 1,
+        "v_CD40": 0
+      },
+      "size": 3,
+      "explanation": "CD40=0 removes NF_kB input to AID. STAT6 is already off. BCR=0 turns off ERK, allowing Pax5 to stay on. Bcl6=1 blocks every activation term for Blimp1, keeping XBP1 off. Healthy trap count = 1. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_BCR": 0,
+        "v_Bach2": 1,
+        "v_CD40": 0
+      },
+      "size": 3,
+      "explanation": "CD40=0 removes NF_kB input to AID. STAT6 is already off. BCR=0 turns off ERK, allowing Pax5 to stay on. Bach2=1 blocks every activation term for Blimp1, keeping XBP1 off. Healthy trap count = 3. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_Blimp1": 0,
+        "v_CD40": 0,
+        "v_ERK": 0
+      },
+      "size": 3,
+      "explanation": "CD40=0 removes NF_kB input to AID. STAT6 is already off. ERK=0 removes an inhibitory input to Pax5. Blimp1=0 also forces XBP1 off. Healthy trap count = 3. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_Bcl6": 1,
+        "v_CD40": 0,
+        "v_ERK": 0
+      },
+      "size": 3,
+      "explanation": "CD40=0 removes NF_kB input to AID. STAT6 is already off. ERK=0 removes an inhibitory input to Pax5. Bcl6=1 blocks every activation term for Blimp1, keeping XBP1 off. Healthy trap count = 1. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_Bach2": 1,
+        "v_CD40": 0,
+        "v_ERK": 0
+      },
+      "size": 3,
+      "explanation": "CD40=0 removes NF_kB input to AID. STAT6 is already off. ERK=0 removes an inhibitory input to Pax5. Bach2=1 blocks every activation term for Blimp1, keeping XBP1 off. Healthy trap count = 3. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_BCR": 0,
+        "v_Blimp1": 0,
+        "v_NF_kB": 0
+      },
+      "size": 3,
+      "explanation": "NF_kB=0 leaves AID without an activator because STAT6 is off. BCR=0 turns off ERK, allowing Pax5 to stay on. Blimp1=0 also forces XBP1 off. Healthy trap count = 3. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_BCR": 0,
+        "v_Bcl6": 1,
+        "v_NF_kB": 0
+      },
+      "size": 3,
+      "explanation": "NF_kB=0 leaves AID without an activator because STAT6 is off. BCR=0 turns off ERK, allowing Pax5 to stay on. Bcl6=1 blocks every activation term for Blimp1, keeping XBP1 off. Healthy trap count = 1. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_BCR": 0,
+        "v_Bach2": 1,
+        "v_NF_kB": 0
+      },
+      "size": 3,
+      "explanation": "NF_kB=0 leaves AID without an activator because STAT6 is off. BCR=0 turns off ERK, allowing Pax5 to stay on. Bach2=1 blocks every activation term for Blimp1, keeping XBP1 off. Healthy trap count = 3. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_Blimp1": 0,
+        "v_ERK": 0,
+        "v_NF_kB": 0
+      },
+      "size": 3,
+      "explanation": "NF_kB=0 leaves AID without an activator because STAT6 is off. ERK=0 removes an inhibitory input to Pax5. Blimp1=0 also forces XBP1 off. Healthy trap count = 3. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_Bcl6": 1,
+        "v_ERK": 0,
+        "v_NF_kB": 0
+      },
+      "size": 3,
+      "explanation": "NF_kB=0 leaves AID without an activator because STAT6 is off. ERK=0 removes an inhibitory input to Pax5. Bcl6=1 blocks every activation term for Blimp1, keeping XBP1 off. Healthy trap count = 1. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_Bach2": 1,
+        "v_ERK": 0,
+        "v_NF_kB": 0
+      },
+      "size": 3,
+      "explanation": "NF_kB=0 leaves AID without an activator because STAT6 is off. ERK=0 removes an inhibitory input to Pax5. Bach2=1 blocks every activation term for Blimp1, keeping XBP1 off. Healthy trap count = 3. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_AID": 0,
+        "v_BCR": 0,
+        "v_Blimp1": 0
+      },
+      "size": 3,
+      "explanation": "AID=0 directly excludes the AID-positive phenotype. BCR=0 turns off ERK, allowing Pax5 to stay on. Blimp1=0 also forces XBP1 off. Healthy trap count = 1. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_AID": 0,
+        "v_BCR": 0,
+        "v_Bcl6": 1
+      },
+      "size": 3,
+      "explanation": "AID=0 directly excludes the AID-positive phenotype. BCR=0 turns off ERK, allowing Pax5 to stay on. Bcl6=1 blocks every activation term for Blimp1, keeping XBP1 off. Healthy trap count = 1. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_AID": 0,
+        "v_BCR": 0,
+        "v_Bach2": 1
+      },
+      "size": 3,
+      "explanation": "AID=0 directly excludes the AID-positive phenotype. BCR=0 turns off ERK, allowing Pax5 to stay on. Bach2=1 blocks every activation term for Blimp1, keeping XBP1 off. Healthy trap count = 1. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_AID": 0,
+        "v_Blimp1": 0,
+        "v_ERK": 0
+      },
+      "size": 3,
+      "explanation": "AID=0 directly excludes the AID-positive phenotype. ERK=0 removes an inhibitory input to Pax5. Blimp1=0 also forces XBP1 off. Healthy trap count = 1. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_AID": 0,
+        "v_Bcl6": 1,
+        "v_ERK": 0
+      },
+      "size": 3,
+      "explanation": "AID=0 directly excludes the AID-positive phenotype. ERK=0 removes an inhibitory input to Pax5. Bcl6=1 blocks every activation term for Blimp1, keeping XBP1 off. Healthy trap count = 1. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    },
+    {
+      "clamps": {
+        "v_AID": 0,
+        "v_Bach2": 1,
+        "v_ERK": 0
+      },
+      "size": 3,
+      "explanation": "AID=0 directly excludes the AID-positive phenotype. ERK=0 removes an inhibitory input to Pax5. Bach2=1 blocks every activation term for Blimp1, keeping XBP1 off. Healthy trap count = 1. No pathogenic trap remains. Every proper subset leaves a pathogenic trap or loses all healthy traps."
+    }
+  ],
+  "clinical_audit": [
+    {
+      "name": "Iscalimab / Dazodalibep (CD40/CD40L blockade)",
+      "target_clamps": {
+        "v_CD40": 0
+      },
+      "post_pathogenic_mts": 1,
+      "post_healthy_mts": 0,
+      "verdict": "CONTRADICTION",
+      "mechanistic_note": "CD40 loss turns off NF_kB. AID was already off. BCR keeps ERK active, which suppresses Pax5 and Bcl6. Bach2 consequently stays off, leaving Blimp1 and XBP1 on in the sole fixed point."
+    },
+    {
+      "name": "BCR / BTK-ERK axis inhibition",
+      "target_clamps": {
+        "v_BCR": 0
+      },
+      "post_pathogenic_mts": 2,
+      "post_healthy_mts": 1,
+      "verdict": "CONTRADICTION",
+      "mechanistic_note": "ERK turns off, but STAT3 and Irf4 sustain the plasma state. A second fixed point has Pax5=1 and Blimp1=XBP1=0. CD40 drives NF_kB and hence AID there, so this state satisfies both predicates. Clamping ERK=0 alone gives 2 pathogenic and 1 healthy traps."
+    },
+    {
+      "name": "IL-21R / STAT3 blockade",
+      "target_clamps": {
+        "v_IL_21R": 0
+      },
+      "post_pathogenic_mts": 1,
+      "post_healthy_mts": 0,
+      "verdict": "CONTRADICTION",
+      "mechanistic_note": "IL_21R loss removes STAT3 activation. ERK still represses Pax5 and Bcl6 and activates Blimp1 independently of STAT3. Irf4 remains active. Clamping STAT3=0 alone gives 1 pathogenic and 0 healthy traps."
+    },
+    {
+      "name": "Dual CD40 + BCR inhibition",
+      "target_clamps": {
+        "v_CD40": 0,
+        "v_BCR": 0
+      },
+      "post_pathogenic_mts": 1,
+      "post_healthy_mts": 3,
+      "verdict": "CONTRADICTION",
+      "mechanistic_note": "With ERK and NF_kB off, AID is off and three Pax5-positive states are possible. In a fourth state Pax5, Bach2 and Bcl6 are off, STAT3 drives Blimp1, and Blimp1 maintains Irf4 and XBP1. Elimination fails."
+    }
+  ],
+  "model_contradiction_analysis": "The baseline has one pathogenic plasma trap and no healthy trap. On total states the Blimp1 rule simplifies to (STAT3 | ERK | Irf4) & !(Bach2 | Pax5 | Bcl6). It requires neither CD40 nor NF_kB. Irf4 updates to NF_kB | ((Blimp1 | Irf4) & !Bcl6), so loss of NF_kB does not break the Blimp1-Irf4 feedback. With Ag on, BCR drives ERK independently of CD40 and IL_21R. ERK disables both Pax5 and Bcl6, and Bach2 requires Pax5. This suffices for Blimp1 and thus XBP1 even after either single blockade. Conversely, ERK loss leaves the IL_21R to STAT3 route intact, even with CD40 off. With STAT6 off, AID reduces to NF_kB & Pax5 & !Blimp1. BCR loss alone therefore permits an AID-positive trap that also counts as healthy. The audit compares absolute numbers of pathogenic minimal traps. These counts have no weights for cell abundance, basin size or clinical response. The [iscalimab](https://pubmed.ncbi.nlm.nih.gov/38263652/) and [dazodalibep](https://pubmed.ncbi.nlm.nih.gov/38839899/) trials assessed disease activity or symptoms. The BCR clamp is a proxy for BTK inhibition in the [remibrutinib trial](https://pubmed.ncbi.nlm.nih.gov/37932009/), since BTK is absent from the rules. The [IL-21 association](https://pubmed.ncbi.nlm.nih.gov/32963045/) motivates a biological expectation. Dual elimination is a benchmark assumption. A contradiction here concerns the specified model comparison only."
+}

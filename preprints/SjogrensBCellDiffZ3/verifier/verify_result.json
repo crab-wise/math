@@ -1,0 +1,29 @@
+{
+  "checked_at": "2026-12-20T01:24:37Z",
+  "build_ok": true,
+  "solved": true,
+  "direction": "formal_z3_model_audit",
+  "spec_sha256_ok": true,
+  "actual_spec_sha256": "d3c50b6aae4e3084a4f18514a11bf7247c4566abe8d9e0c7c37a459b960db53a",
+  "progress_count": 4,
+  "progress_label": "Z3 obligations",
+  "incomplete_count": 0,
+  "incomplete_label": "failed checks",
+  "forbidden_hits": [],
+  "certificates": [
+    "/home/exedev/verifier-hub/loops/astra-lean-math-loop-1/categories/sjogrens_networks/work/SjogrensBCellDiffZ3/attempt/certificate.json"
+  ],
+  "metrics": {
+    "n_vars": 22,
+    "n_internal_vars": 17,
+    "n_inputs": 5,
+    "fixed_points_exact": 1,
+    "minimal_trap_spaces_exact": 1,
+    "baseline_pathogenic_mts": 1,
+    "baseline_healthy_mts": 0,
+    "mis_verified": 21
+  },
+  "output_tail": "[\n  {\n    \"check\": \"exact_fixed_points\",\n    \"ok\": true,\n    \"count\": 1\n  },\n  {\n    \"check\": \"exact_minimal_trap_spaces\",\n    \"ok\": true,\n    \"count\": 1\n  },\n  {\n    \"check\": \"exact_complete_mis\",\n    \"ok\": true,\n    \"mis_count\": 21,\n    \"combos_checked\": 377\n  },\n  {\n    \"check\": \"clinical_concordance_audit\",\n    \"ok\": true,\n    \"benchmarks_verified\": 4\n  }\n]",
+  "elapsed_sec": 90.53,
+  "error": ""
+}

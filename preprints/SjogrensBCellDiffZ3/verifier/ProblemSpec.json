@@ -1,0 +1,162 @@
+{
+  "schema_version": "sjogrens_networks_v1",
+  "id": "sj-net-bcell-diff-mendez2016",
+  "slug": "SjogrensBCellDiffZ3",
+  "title": "Exact Z3 Attractor, Minimal Intervention Set & CD40-Blockade Contradiction Audit of B-Cell Terminal Differentiation (Mendez-Mendoza 2016)",
+  "source": "Mendez & Mendoza (2016), PLoS Comput Biol, DOI 10.1371/journal.pcbi.1004696 (Biodivine id-022 / CellCollective #2394)",
+  "source_url": "https://doi.org/10.1371/journal.pcbi.1004696",
+  "bnet_url": "https://raw.githubusercontent.com/sybila/biodivine-boolean-models/main/models/%5Bid-022%5D__%5Bvar-17%5D__%5Bin-5%5D__%5BB-CELL-DIFFERENTIATION%5D/model.bnet",
+  "model_bnet_file": "model.bnet",
+  "model_bnet_sha256": "cb63334c36022cbf0091578dff8e4018c236b6e079a328108c333ad3d1ecc1af",
+  "n_internal_vars": 17,
+  "n_inputs": 5,
+  "internal_vars": [
+    "v_AID",
+    "v_BCR",
+    "v_Bach2",
+    "v_Bcl6",
+    "v_Blimp1",
+    "v_CD40",
+    "v_ERK",
+    "v_IL_21R",
+    "v_IL_2R",
+    "v_IL_4R",
+    "v_Irf4",
+    "v_NF_kB",
+    "v_Pax5",
+    "v_STAT3",
+    "v_STAT5",
+    "v_STAT6",
+    "v_XBP1"
+  ],
+  "input_vars": [
+    "v_Ag",
+    "v_CD40L",
+    "v_IL_2",
+    "v_IL_21",
+    "v_IL_4"
+  ],
+  "fixed_inputs": {
+    "v_Ag": 1,
+    "v_CD40L": 1,
+    "v_IL_21": 1,
+    "v_IL_4": 0,
+    "v_IL_2": 0
+  },
+  "default_unpinned_inputs_zero": true,
+  "pathogenic_predicate": "(v_Blimp1 & v_XBP1) | v_AID",
+  "healthy_predicate": "v_Pax5 & !v_Blimp1 & !v_XBP1",
+  "require_healthy_preservation": true,
+  "candidate_drug_targets": [
+    {
+      "node": "v_CD40",
+      "allowed_values": [
+        0
+      ]
+    },
+    {
+      "node": "v_NF_kB",
+      "allowed_values": [
+        0
+      ]
+    },
+    {
+      "node": "v_BCR",
+      "allowed_values": [
+        0
+      ]
+    },
+    {
+      "node": "v_ERK",
+      "allowed_values": [
+        0
+      ]
+    },
+    {
+      "node": "v_IL_21R",
+      "allowed_values": [
+        0
+      ]
+    },
+    {
+      "node": "v_STAT3",
+      "allowed_values": [
+        0
+      ]
+    },
+    {
+      "node": "v_Irf4",
+      "allowed_values": [
+        0
+      ]
+    },
+    {
+      "node": "v_Blimp1",
+      "allowed_values": [
+        0
+      ]
+    },
+    {
+      "node": "v_AID",
+      "allowed_values": [
+        0
+      ]
+    },
+    {
+      "node": "v_Bcl6",
+      "allowed_values": [
+        0,
+        1
+      ]
+    },
+    {
+      "node": "v_Bach2",
+      "allowed_values": [
+        1
+      ]
+    },
+    {
+      "node": "v_Pax5",
+      "allowed_values": [
+        1
+      ]
+    }
+  ],
+  "max_mis_size": 3,
+  "clinical_perturbations": [
+    {
+      "name": "Iscalimab / Dazodalibep (CD40/CD40L blockade)",
+      "target_clamps": {
+        "v_CD40": 0
+      },
+      "published_clinical_effect": "reduces_pathogenic",
+      "citation": "Fisher et al. Lancet Rheumatol 2020 (iscalimab); St. Clair et al. Nature Medicine 2024 (dazodalibep)"
+    },
+    {
+      "name": "BCR / BTK-ERK axis inhibition",
+      "target_clamps": {
+        "v_BCR": 0
+      },
+      "published_clinical_effect": "reduces_pathogenic",
+      "citation": "Remibrutinib LOUiSSe Phase 2 (Dorner et al. Ann Rheum Dis 2024)"
+    },
+    {
+      "name": "IL-21R / STAT3 blockade",
+      "target_clamps": {
+        "v_IL_21R": 0
+      },
+      "published_clinical_effect": "reduces_pathogenic",
+      "citation": "IL-21/STAT3 ectopic germinal center axis in primary Sjogren's"
+    },
+    {
+      "name": "Dual CD40 + BCR inhibition",
+      "target_clamps": {
+        "v_CD40": 0,
+        "v_BCR": 0
+      },
+      "published_clinical_effect": "eliminates_pathogenic",
+      "citation": "Combined T-dependent costimulation and antigen-receptor blockade"
+    }
+  ],
+  "biological_scope_note": "Formal SAT/SMT theorems hold strictly with respect to the cited published Boolean network model under the specified microenvironment inputs. Translating any minimal intervention set to human Sjogren's disease requires wet-lab and clinical validation."
+}
